@@ -19,12 +19,11 @@
 
 **⚙️ Technik**
 - [[Architektur]]
-- [[Setup-Anleitung]]
-- [[API-Endpunkte]]
+
 
 **🏃 Sprints**
 - [[Sprint 1|Sprint-1]]
-- [[Entscheidungen]]
+
 
 **📝 Protokolle**
 - [[08.10.2026|Protokoll 2026-10-08]]
