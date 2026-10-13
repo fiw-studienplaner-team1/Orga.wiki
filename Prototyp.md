@@ -1,0 +1,28 @@
+> Stand: 13.10.2026 · verantwortlich: Anna
+
+# Prototyp
+
+**Figma-Prototyp:** [Link einfügen](https://www.figma.com/…)
+Grundlage: Paper Prototype vom 10.10.2026, besprochen am 11.10.2026
+
+## Seiten der App
+| Nr. | Seite | Zweck |
+|---|---|---|
+| 1 | Login | Anmelden mit E-Mail und Passwort |
+| 2 | Registrierung | Neues Konto anlegen (Name, Semester, Rolle, E-Mail) |
+| 3 | Startseite | Modulplan pro Semester, Module per Drag-and-drop oder „+“ hinzufügen |
+| 4 | Modulübersicht | Alle Module mit Kurzbeschreibung |
+| 5 | Mehr Info | Details zu einem Modul: Aufwand und Prüfung |
+| 6 | Profil | Eigene Daten |
+
+## Navigation
+Login → Startseite · Login ↔ Registrierung · Startseite ↔ Modulübersicht → Mehr Info · Navbar → Profil
+
+## Screenshots
+<!-- Bilder einfach per Drag-and-drop hier ins Bearbeitungsfeld ziehen -->
+
+## Offene Fragen
+- Brauchen Lehrende eine eigene Registrierung? → Nein, laut Herrn Freiheit als Rolle vorbereitet (siehe [[Entscheidungen]])
+- …
+
+> Design zählt im Review kaum, deshalb bleibt der Prototyp bewusst einfach.
