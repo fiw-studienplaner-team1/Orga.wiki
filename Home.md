@@ -25,5 +25,5 @@
 - [[Sprint 1|Sprint-1]]
 
 
-**📝 Protokolle**
+**📝 Agenda und Protokolle**
 - [[08.10.2026|Protokoll 2026-10-08]]
