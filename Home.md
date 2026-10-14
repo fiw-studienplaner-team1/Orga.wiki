@@ -4,7 +4,6 @@
 
 **📋 Projekt**
 - [[Projektaufgabe|Projekt]]
-- [[Agenda und Protokolle]]
 
 **🤝 Arbeitsweise**
 - [[Team-Vereinbarungen]]
