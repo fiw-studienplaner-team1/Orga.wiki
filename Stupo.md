@@ -8,7 +8,7 @@ Alle Module des Studiengangs, Grundlage für die Datenbank und die Modulübersic
 
 ## Module
 
-| Modul-Nr. | Modulname | Art | Form | SWS | ETCS | Vorrausseztung | Empfehlung | Halbjahr |
+| Modul-Nr. | Modulname | Art | Form   | SWS | ETCS | Vorraussetzung | Empfehlung | Halbjahr |
 |---|---|---|---|---|---|---|---|---|
  | B11 | Programmierung 1 | Pflicht | SL/PCÜ | 4/2 | 6 | - | - | WiSe | 
  | B12 | Rechnerarchitektur/ Betriebssysteme | Pflicht | SL/PCÜ | 2/2 | 5 | - | - | WiSe | 
