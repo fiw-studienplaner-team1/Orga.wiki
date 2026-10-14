@@ -27,4 +27,4 @@
 
 **📝 Agenda und Protokolle**
 - [[15.10.2026|Protokoll 2026-10-15]]
-- [[08.10.2026|Protokoll 2026-10-08]]
+- [[Meeting 2026 10 08]]
