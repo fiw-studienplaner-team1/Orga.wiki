@@ -3,7 +3,7 @@
 # Modulliste (FIW-StuPO 2024)
 
 Alle Module des Studiengangs, Grundlage für die Datenbank und die Modulübersicht in der App.
-**Quelle:** StuPO 2024 / Modulhandbuch FIW (Link einfügen)
+**Quelle:** [StuPO 2024 / Modulhandbuch FIW](https://www.htw-berlin.de/fileadmin/HTW/Zentral/Rechtsstelle/Amtliche_Mitteilungsblaetter/2024/08_24.pdf)
 **Datei zum Weiterverarbeiten:** [module_stupo2024.csv](../blob/main/docs/daten/module_stupo2024.csv)
 
 ## Module
