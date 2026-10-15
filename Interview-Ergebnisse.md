@@ -12,7 +12,7 @@ Protokoll: Janina Mitwalli
 
 ## Rückmeldungen im Gespräch 
 Typische Situation in denen Sie das Tool öffnen würden?
-* Aggregierte Daten erhalten zu einzelnen Jahrgängen, z.B.
+* Aggregierte Daten erhalten zu einzelnen Jahrgängen (Hinweis: ca. 30 ECTS pro Semester möglich), z.B.
 * * Wie viele haben Prog 1 bestanden oder nicht
 * * Wie sehen Median, Quartil, Durchschnitt für den Jahrgang aus?
 * * Wie viele beabsichtigen ein bestimmtes Modul erst später als empfohlen/vorgesehen abzulegen bzw. wie viele zielen darauf ab länger als sechs Semester zu studieren?
@@ -21,7 +21,7 @@ Typische Situation in denen Sie das Tool öffnen würden?
 * * Was ist die größte und die geringste bisher erreiche Punktzahl?
 * * Besteht eine Relation zum Studenverlauf im 1. und 2. Semester und dem erfolgreichen Abschluss des Studiums bzw. ist die Wahrscheinlichkeit des Studienerfolgs bereits nach zwei Semestern erkennbar?
 * Nice-to-Haves in diesem Zusammenhang: Durchschnittsnote eines Jahrgangs oder Anzahl von Studentinnen in Teilzeit
-(Hinweis: ca. 30 ECTS pro Semester möglich)
+
 
 Empfehlung
 *Anonymisierungskonzept entwickeln, z.B. K-Anonymität, etwa 3 oder 5 Studentinnen Mindestanzahl für Ausgabe einer Statistik, um Rückschlüsse auf Person zu vermeiden
