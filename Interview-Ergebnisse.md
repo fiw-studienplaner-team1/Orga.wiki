@@ -1,15 +1,28 @@
-> Stand: 15.10.2026 · verantwortlich: Protokollführende · **wird nach dem Interview ausgefüllt**
-
+> Stand: 15.10.2026 · verantwortlich: Protokollführende 
 # Interview-Ergebnisse
 
 **Kundeninterview am 15.10.2026, 10:00–10:45 Uhr**
 Mit: Prof. Dr. H. Mihaljevic (online), Prof. Dr. J. Freiheit (vor Ort)
-Protokoll: … · …
+Protokoll: Janina Mitwalli
 
 ## Wichtigste Wünsche (Top 3)
-1. …
-2. …
-3. …
+1. Anonymisierte, aggregierte Daten aus denen detaillierte Information zum Studienverlauf eines Jahrgangs entnommen werden können
+2. Datenbasierte Unterstützung bei der Planung und Organisation der Semester (z.B. Anzahl von Auftraggebern für die Projekte im 5. Semester)
+3. Rückschlüsse ermöglichen auf den Schwierigkeitsgrad einzlener Module oder die Wahrscheinlichkeit des Studienerfolgs
+
+## Rückmeldungen im Gespräch 
+Typische Situation in denen Sie das Tool öffnen würden?
+* Aggregierte Daten erhalten zu einzelnen Jahrgängen, z.B.
+* * wie viele haben Prog 1 bestanden oder nicht
+* * wie sehen Median, Quartil, Durchschnitt für den Jahrgang aus)?
+* * 
+* Nice-to-Haves in diesem Zusammenhang: Durchschnittsnote eines Jahrgangs oder Anzahl von Studentinnen in Teilzeit
+(Hinweis: Im Schnitt 30 ECTS pro Semester möglich)
+
+Empfehlung
+*Anonymisierungskonzept entwickeln, z.B. K-Anonymität, etwa 3 oder 5 Studentinnen Mindestanzahl für Ausgabe einer Statistik, um Rückschlüsse auf Person zu vermeiden
+
+
 
 ## Ausgangslage: Wie wird heute geplant, wo hakt es?
 - …
