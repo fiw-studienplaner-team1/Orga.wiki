@@ -13,9 +13,10 @@ Protokoll: Janina Mitwalli
 ## Rückmeldungen im Gespräch 
 Typische Situation in denen Sie das Tool öffnen würden?
 * Aggregierte Daten erhalten zu einzelnen Jahrgängen, z.B.
-* * wie viele haben Prog 1 bestanden oder nicht
-* * wie sehen Median, Quartil, Durchschnitt für den Jahrgang aus)?
-* * 
+ * wie viele haben Prog 1 bestanden oder nicht
+ * wie sehen Median, Quartil, Durchschnitt für den Jahrgang aus?
+ * wie viele beabsichtigen ein bestimmtes Modul erst später als empfohlen/vorgesehen abzulegen bzw. wie viele zielen darauf ab länger als sechs Semester zu studieren?
+ * wie viele beabsichtigen im 5. Semester das Projekt zu absolvieren? (WICHTIG: Beantwortung der Frage kann beim Einholen von Auftraggebern für die Profs enorm hilfreich sein) 
 * Nice-to-Haves in diesem Zusammenhang: Durchschnittsnote eines Jahrgangs oder Anzahl von Studentinnen in Teilzeit
 (Hinweis: Im Schnitt 30 ECTS pro Semester möglich)
 
