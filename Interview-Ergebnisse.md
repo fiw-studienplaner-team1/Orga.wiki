@@ -12,7 +12,7 @@ Protokoll: Janina Mitwalli
 
 ## Rückmeldungen im Gespräch 
 ### Typische Situation in denen Sie das Tool öffnen würden?
-* Aggregierte Daten erhalten zu einzelnen Jahrgängen (Hinweis: ca. 30 ECTS pro Semester möglich), z.B.
+* Aggregierte Daten erhalten zu einzelnen Jahrgängen (Hinweis: ca. 30 ECTS pro Semester möglich) - **Was sind Infos, die die Anwendung im Gegensatz tz LSF hergeben kann **z.B.
 * * Wie viele haben Prog 1 bestanden oder nicht
 * * Wie sehen Median, Quartil, Durchschnitt für den Jahrgang aus?
 * * Wie viele beabsichtigen ein bestimmtes Modul erst später als empfohlen/vorgesehen abzulegen bzw. wie viele zielen darauf ab länger als sechs Semester zu studieren?
@@ -23,12 +23,21 @@ Protokoll: Janina Mitwalli
 * Nice-to-Haves in diesem Zusammenhang: Durchschnittsnote eines Jahrgangs oder Anzahl von Studentinnen in Teilzeit
 
 ### Empfehlung
-*Anonymisierungskonzept entwickeln, z.B. K-Anonymität, etwa 3 oder 5 Studentinnen Mindestanzahl für Ausgabe einer Statistik (Hinweis: die Daten werden vorallem für interne, ggf. aber auch für externe Zwecke genutzt)
+* Anonymisierungskonzept entwickeln, z.B. K-Anonymität, etwa 3 oder 5 Studentinnen Mindestanzahl für Ausgabe einer Statistik (Hinweis: die Daten werden vorallem für interne, ggf. aber auch für externe Zwecke genutzt)
 
 ### Darstellungsweise der Statistiken
 * Fokus: Funktionalität implementieren, einfachste Darstellungsform wählen (z.B. einfach nur Zahlen)
 * Im Backend APIs bereitstellen, die Darstellungen ausliefern, z.B. als Drop-Down zum auswählen im Frontend
 * Über die einzelnen Sprints dann verfeinern 
+
+### Weiteres
+* Profs fänden einen Zugriff auf den Modulplaner, z.B. mittels Test-User hilfreich
+* Modulbewertung durch die Studentinnen wurde als positive, spannende Idee gewertet (Vorschlag: Sichtbarkeit der Kommentare auf Studis begrenzen)
+* Email der Profs könnte genutzt werden für Rollenzuweisung
+* Datenqualität: Profs würden Angaben der Studentinnen vertrauen; darüber hinaus Idee, dass Profs Ergebnisse von Prüfungen händisch eintragen wie aktuell auch in LSF
+* Anreize schaffen, dass Studentinnen die Anwendung nutzen (z.B. auf Tipp zu den Modulen hinweisen, Nutzung auf mobilen Endgeräten, etc.)
+* Es ist angedacht, dass die nächste Kohorte in ihrem 3. Semester die Anwendung weiterentwickelt (langfristige Perspektive, Erweiterungen mitdenken)
+
 
 ## Wünsche
 | Wunsch | Muss / Schön / Nicht nötig | Begründung |
