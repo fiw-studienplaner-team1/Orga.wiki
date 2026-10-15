@@ -8,17 +8,20 @@ Protokoll: Janina Mitwalli
 ## Wichtigste Wünsche (Top 3)
 1. Anonymisierte, aggregierte Daten aus denen detaillierte Information zum Studienverlauf eines Jahrgangs entnommen werden können
 2. Datenbasierte Unterstützung bei der Planung und Organisation der Semester (z.B. Anzahl von Auftraggebern für die Projekte im 5. Semester)
-3. Rückschlüsse ermöglichen auf den Schwierigkeitsgrad einzlener Module oder die Wahrscheinlichkeit des Studienerfolgs
+3. Mehrwert gegenüber LSF
 
 ## Rückmeldungen im Gespräch 
 Typische Situation in denen Sie das Tool öffnen würden?
 * Aggregierte Daten erhalten zu einzelnen Jahrgängen, z.B.
- * wie viele haben Prog 1 bestanden oder nicht
- * wie sehen Median, Quartil, Durchschnitt für den Jahrgang aus?
- * wie viele beabsichtigen ein bestimmtes Modul erst später als empfohlen/vorgesehen abzulegen bzw. wie viele zielen darauf ab länger als sechs Semester zu studieren?
- * wie viele beabsichtigen im 5. Semester das Projekt zu absolvieren? (WICHTIG: Beantwortung der Frage kann beim Einholen von Auftraggebern für die Profs enorm hilfreich sein) 
+* * Wie viele haben Prog 1 bestanden oder nicht
+* * Wie sehen Median, Quartil, Durchschnitt für den Jahrgang aus?
+* * Wie viele beabsichtigen ein bestimmtes Modul erst später als empfohlen/vorgesehen abzulegen bzw. wie viele zielen darauf ab länger als sechs Semester zu studieren?
+* * Wie viele beabsichtigen im 5. Semester das Projekt zu absolvieren? (WICHTIG: Beantwortung der Frage kann beim Einholen von Auftraggebern für die Profs enorm hilfreich sein) 
+* * Wie viele ECTS hat Jahrgang im Durchschnitt zu einem bestimmten Zeitpunkt?
+* * Was ist die größte und die geringste bisher erreiche Punktzahl?
+* * Besteht eine Relation zum Studenverlauf im 1. und 2. Semester und dem erfolgreichen Abschluss des Studiums bzw. ist die Wahrscheinlichkeit des Studienerfolgs bereits nach zwei Semestern erkennbar?
 * Nice-to-Haves in diesem Zusammenhang: Durchschnittsnote eines Jahrgangs oder Anzahl von Studentinnen in Teilzeit
-(Hinweis: Im Schnitt 30 ECTS pro Semester möglich)
+(Hinweis: ca. 30 ECTS pro Semester möglich)
 
 Empfehlung
 *Anonymisierungskonzept entwickeln, z.B. K-Anonymität, etwa 3 oder 5 Studentinnen Mindestanzahl für Ausgabe einer Statistik, um Rückschlüsse auf Person zu vermeiden
