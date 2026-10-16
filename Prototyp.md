@@ -104,9 +104,22 @@ FIW Modulplaner
         ├── Benachrichtigungseinstellungen
         └── Abmelden
 ```
-
 ## Screenshots
-<!-- Bilder einfach per Drag-and-drop hier ins Bearbeitungsfeld ziehen -->
+
+<img width="49%" alt="image" src="https://github.com/user-attachments/assets/e2a8d82e-6a1d-4044-98f7-ebbab3553c06" />
+<img width="49%" alt="image" src="https://github.com/user-attachments/assets/93198757-c9b4-49a6-b511-87e8283d5b15" />
+
+<img width="49%" alt="image" src="https://github.com/user-attachments/assets/e5ee8c6f-535e-4310-9455-e1731076a296" />
+<img width="49%" alt="image" src="https://github.com/user-attachments/assets/5ff50592-d4dd-43ed-a412-b08f26425b52" />
+
+<img width="49%" alt="image" src="https://github.com/user-attachments/assets/d76c00c8-071b-433d-829b-2c047ee8d442" />
+<img width="49%" alt="image" src="https://github.com/user-attachments/assets/57c0d1d8-0f96-466d-8bb5-076df760ec48" />
+
+<img width="49%" alt="image" src="https://github.com/user-attachments/assets/026a1176-490f-4000-9eb7-ebada573b4ea" />
+<img width="49%" alt="image" src="https://github.com/user-attachments/assets/2f3f4736-1cc8-4306-8adc-f8cbab65939a" />
+
+<img width="49%" alt="image" src="https://github.com/user-attachments/assets/4f95000b-31df-4b69-9443-0dfff7947702" />
+<img width="49%" alt="image" src="https://github.com/user-attachments/assets/7980303c-e8e0-4651-a96d-b31839e41ac3" />
 
 ## Offene Fragen
 - Brauchen Lehrende eine eigene Registrierung? → Nein, laut Herrn Freiheit als Rolle vorbereitet (siehe [[Entscheidungen]])
