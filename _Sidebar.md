@@ -12,13 +12,14 @@
 
 **Produkt**
 - [Projektaufgabe](Projektaufgabe)
+- [[Vision und Produktziel]]
 - [Stakeholderanalyse](Stakeholderanalyse)
 - [[Use‐Case‐Diagramme]]
 - [[Feature Ideen]]
 - [[FIW‐StuPo und Modulliste]]
 - [Interview-Ergebnisse](Interview-Ergebnisse)
 - [Prototyp](Prototyp)
-- [[Vision und Produktziel]]
+
 
 **Technik**
 - [Architektur](Architektur)
