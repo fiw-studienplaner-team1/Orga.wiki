@@ -1,7 +1,5 @@
 > Stand: 13.10.2026 · verantwortlich: Anna
 
-# Sprint 1
-
 | | |
 |---|---|
 | **Zeitraum** | 02.10. – 22.10.2026 |
