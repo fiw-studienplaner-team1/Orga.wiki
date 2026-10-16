@@ -78,7 +78,7 @@ Aufgeteilt in drei Teile:
 **Wer befüllt das Sprint Backlog?** Das ganze Team im Sprint Planning. Brenda priorisiert, die Entwicklerinnen entscheiden über die Menge. Es kommen nur Stories rein, die die **Definition of Ready** erfüllen.
 
 ### 2. Daily / Check-in
-- **Dienstag:** kurzer Check-in online
+- **Dienstag:** kurzer Check-in in der Mittagspause
 - **Donnerstag:** zu Beginn des Projekttags
 
 Drei Fragen pro Person, max. 1 Minute:
