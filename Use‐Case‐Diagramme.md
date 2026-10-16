@@ -4,7 +4,7 @@
 
 Welche Akteurinnen was mit dem Studienplaner machen können. Aufgeteilt in Must-haves und Nice-to-haves.
 
-Quelle: [Miro-Board](LINK)
+Quelle: [Miro-Board](https://miro.com/app/board/uXjVEcLIv_c=/?moveToWidgets=AQAvztr6_4OFgIAwAQEBAwEBAQQDAQEDAQIBtbkJ_9wBwgOCkdoKzPUF8YIDn_4It-oc8-kF9QHp_RQBAQEBAQEBAQEBAQMBAQEEAbqCIZK8xQQv)
 
 ---
 
