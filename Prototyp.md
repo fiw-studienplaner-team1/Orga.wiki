@@ -16,6 +16,10 @@ Grundlage: Paper Prototype vom 10.10.2026, besprochen am 11.10.2026
 ## Navigation
 Login → Startseite · Login ↔ Registrierung · Startseite ↔ Modulübersicht → Mehr Info · Navbar → Profil
 
+## Site-Map
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/389f8be6-0f9f-4b26-ad25-b18a62de4f9d" />
+
+
 ## Screenshots
 <!-- Bilder einfach per Drag-and-drop hier ins Bearbeitungsfeld ziehen -->
 
