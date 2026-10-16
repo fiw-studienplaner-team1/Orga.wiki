@@ -67,15 +67,15 @@ Aggregierte Daten zu einzelnen Jahrgängen erhalten (Hinweis: ca. 30 ECTS pro Se
 
 ## Wünsche
 
-| Wunsch | Muss / Schön / Nicht nötig | Begründung |
+| Wunsch | Wunderbar / Schön / Nicht nötig | Begründung |
 |---|---|---|
-| Anonymisierte, aggregierte Jahrgangsstatistiken (z. B. bestanden/nicht bestanden, Median, Quartile, Durchschnitt, Min/Max) | **Muss** | Top-1-Wunsch; zentraler Mehrwert gegenüber LSF |
-| Planungsdaten für Semester, z. B. Anzahl der Studierenden, die im 5. Semester das Projekt belegen wollen | **Muss** | Top-2-Wunsch; hilft enorm beim Einholen von Auftraggebern |
-| Auswertung geplanter Abweichungen (Modul später als empfohlen, Studium länger als sechs Semester) | **Muss** | Basis für Semesterplanung und Organisation |
-| Durchschnittliche ECTS eines Jahrgangs zu einem Zeitpunkt | **Muss** | Konkret genannte Kennzahl; ergänzt den Studienverlauf |
+| Anonymisierte, aggregierte Jahrgangsstatistiken (z. B. bestanden/nicht bestanden, Median, Quartile, Durchschnitt, Min/Max) | **Wunderbar** | Top-1-Wunsch; zentraler Mehrwert gegenüber LSF |
+| Planungsdaten für Semester, z. B. Anzahl der Studierenden, die im 5. Semester das Projekt belegen wollen | **Wunderbar** | Top-2-Wunsch; hilft enorm beim Einholen von Auftraggebern |
+| Auswertung geplanter Abweichungen (Modul später als empfohlen, Studium länger als sechs Semester) | **Wunderbar** | Basis für Semesterplanung und Organisation |
+| Durchschnittliche ECTS eines Jahrgangs zu einem Zeitpunkt | **Wunderbar** | Konkret genannte Kennzahl; ergänzt den Studienverlauf |
 | Zusammenhang zwischen Studienverlauf im 1./2. Semester und Studienerfolg | **Schön** | Fachlich spannend, aber analytisch aufwendiger und abhängig von Datenmenge |
-| Anonymisierungskonzept (K-Anonymität, Mindestanzahl 3 oder 5) | **Muss** | Datenschutz-Voraussetzung, da Daten auch extern genutzt werden könnten |
-| Einfache Darstellung der Statistiken (zunächst nur Zahlen), APIs im Backend, Auswahl per Drop-down | **Muss** | Fokus liegt auf Funktionalität; Verfeinerung über Sprints |
+| Anonymisierungskonzept (K-Anonymität, Mindestanzahl 3 oder 5) | **Wunderbar** | Datenschutz-Voraussetzung, da Daten auch extern genutzt werden könnten |
+| Einfache Darstellung der Statistiken (zunächst nur Zahlen), APIs im Backend, Auswahl per Drop-down | **Wunderbar** | Fokus liegt auf Funktionalität; Verfeinerung über Sprints |
 | Durchschnittsnote eines Jahrgangs | **Schön** | Als Nice-to-have genannt |
 | Anzahl Studierender in Teilzeit | **Schön** | Als Nice-to-have genannt |
 | Test-User-Zugang zum Modulplaner für Profs | **Schön** | Hilfreich, aber nicht zwingend für die Kernfunktion |
