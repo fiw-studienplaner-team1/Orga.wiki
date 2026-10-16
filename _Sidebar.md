@@ -1,4 +1,4 @@
-**[🏠 Home](Home)**
+**[Home](Home)**
 
 **Arbeitsweise**
 - [Team-Vereinbarungen](Team-Vereinbarungen)
@@ -8,6 +8,7 @@
 - [Git-Workflow](Git-Workflow)
 - [Entscheidungslog](Entscheidungslog)
 - [Glossar](Glossar)
+- [[How-to Wiki]]
 
 **Produkt**
 - [Projektaufgabe](Projektaufgabe)
