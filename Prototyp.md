@@ -16,9 +16,94 @@ Grundlage: Paper Prototype vom 10.10.2026, besprochen am 11.10.2026
 ## Navigation
 Login → Startseite · Login ↔ Registrierung · Startseite ↔ Modulübersicht → Mehr Info · Navbar → Profil
 
-## Site-Map
-<img width="500"  alt="image" src="https://github.com/user-attachments/assets/389f8be6-0f9f-4b26-ad25-b18a62de4f9d" />
+## Seitenstruktur
 
+### Übersicht
+
+```mermaid
+flowchart TD
+    R[Registrierung] --> H[Home / Dashboard]
+    L[Login] --> H
+    H --> MP[Modulplaner]
+    H --> MK[Modulkatalog]
+    H --> S[Statistiken]
+    H --> P[Profil]
+    MK --> MD[Moduldetailansicht]
+
+    classDef einstieg fill:#f3f7ff,stroke:#7eb3f7,color:#000
+    classDef bereich fill:#f4faf0,stroke:#8ccf55,color:#000
+    class R,L,H einstieg
+    class MP,MK,S,P,MD bereich
+```
+
+### Detailstruktur
+
+```
+FIW Modulplaner
+│
+├── Authentifizierung
+│   ├── Login
+│   │   ├── Hochschul-E-Mail
+│   │   ├── Passwort
+│   │   ├── Eingeloggt bleiben
+│   │   └── Passwort vergessen? [ohne eigene Zielseite]
+│   │
+│   └── Registrierung
+│       ├── Vor- und Nachname
+│       ├── Hochschul-E-Mail
+│       └── Passwort
+│
+└── Angemeldeter Bereich
+    │
+    ├── Übersicht / Dashboard
+    │   ├── Leistungskennzahlen
+    │   │   ├── Notendurchschnitt
+    │   │   ├── ECTS-Punkte
+    │   │   └── Abgeschlossene Module
+    │   ├── Wichtige Termine
+    │   └── Aktuelles Semester
+    │
+    ├── Modulplaner
+    │   ├── Wintersemester 2024/25
+    │   ├── Sommersemester 2025
+    │   ├── Wintersemester 2025/26
+    │   ├── Modulkatalog
+    │   ├── Module per Drag-and-drop einplanen
+    │   └── Modul über Auswahldialog hinzufügen
+    │
+    ├── Alle Module
+    │   ├── Modulsuche
+    │   ├── Filter
+    │   │   ├── Alle
+    │   │   ├── Pflicht
+    │   │   ├── Wahlpflicht
+    │   │   └── Vertiefung
+    │   └── Moduldetail
+    │       ├── Modulbeschreibung
+    │       ├── ECTS und Wochenstunden
+    │       ├── Angebot und Prüfungsform
+    │       ├── Modulinhalte und Lernziele
+    │       ├── Lehrveranstaltungen
+    │       ├── Modulverantwortung
+    │       ├── Voraussetzungen
+    │       └── Im Modulplaner einplanen
+    │
+    ├── Studienstatistiken
+    │   ├── ECTS-Gesamtstand
+    │   ├── Notendurchschnitt
+    │   ├── Erfolgsquote
+    │   ├── Regelstudienzeit
+    │   ├── Notenverlauf
+    │   ├── Notenverteilung
+    │   └── Studienmeilensteine
+    │
+    └── Mein Profil
+        ├── Profilübersicht
+        ├── Persönliche Informationen
+        ├── Passwort und Sicherheit
+        ├── Benachrichtigungseinstellungen
+        └── Abmelden
+```
 
 ## Screenshots
 <!-- Bilder einfach per Drag-and-drop hier ins Bearbeitungsfeld ziehen -->
