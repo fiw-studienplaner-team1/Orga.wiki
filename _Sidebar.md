@@ -25,7 +25,7 @@
 **Sprints**
 - [Sprint-Übersicht](Sprint-Übersicht)
 - [Sprint 1](Sprint-1)
-  - [15.10. Agenda & Protokoll](Sprint-1-–-2026-10-15-Agenda-&-Protokoll)
+  - [[15.10. Agenda & Protokoll]]
   - [[08.10. Agenda & Protokoll]]
 
 **Vorlagen**
