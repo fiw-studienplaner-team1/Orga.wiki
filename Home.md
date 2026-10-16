@@ -76,10 +76,23 @@ Semesterprojekt Wintersemester 2026/27.
 | Weekly 1 | Do, 09:30 bis 15:30 | 577a |
 | Weekly 2 | Di, Mittagspause | Mensa |
 | Weekly 3 | So, 12:00 | Remote |
-| Sprint Review mit Profs | alle 3 Wochen, Ende des Sprints | 577a |
+| Sprint Review mit Profs | 22.10.2026 · 12.11.2026 · 03.12.2026 · 07.01.2027 · 28.01.2027 | 577a |
 | Retrospektive | am Tag des Reviews | 577a |
 | Sprint Planning | am Tag des Reviews | 577a |
 | Refinement | TAG, UHRZEIT | 577a |
+
+### Wichtige Termine
+
+| Datum | Was |
+|---|---|
+| 22.10.2026 | Review 1 |
+| 12.11.2026 | Review 2 |
+| 26.11.2026 | Einzelgespräche Zwischenreflexion |
+| 03.12.2026 | Review 3 |
+| 07.01.2027 | Review 4 |
+| 28.01.2027 | Review 5 |
+| 09.02.2027 | Abgabe Webseite über das Projekt |
+| 10.02.2027 | Projektmesse (Abschlussveranstaltung) |
 
 Wer nicht kann, trägt sich bitte unter [Abwesenheiten](https://miro.com/app/board/uXjVEcLIv_c=/?moveToWidgets=AQADno2o_YOFgIAw27Izgf0C) ein und sagt im Chat bescheid.
 
