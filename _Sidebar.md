@@ -18,6 +18,7 @@
 - [[FIW‐StuPo und Modulliste]]
 - [Interview-Ergebnisse](Interview-Ergebnisse)
 - [Prototyp](Prototyp)
+- [[Vision und Produktziel]]
 
 **Technik**
 - [Architektur](Architektur)
