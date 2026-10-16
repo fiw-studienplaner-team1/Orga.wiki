@@ -79,21 +79,23 @@ Semesterprojekt Wintersemester 2026/27.
 
 | Was | Wann | Wo |
 |---|---|---|
-| Daily | TAG, UHRZEIT | ORT / ONLINE |
-| Sprint Review mit Profs | alle 3 Wochen, Ende des Sprints | ORT |
-| Retrospektive | am Tag des Reviews | ORT |
-| Sprint Planning | am Tag des Reviews | ORT |
-| Refinement | TAG, UHRZEIT | ORT |
+| Weekly 1 | Do, 09:30 bis 15:30 | 577a |
+| Weekly 2 | Di, Mittagspause | Mensa |
+| Weekly 3 | So, 12:00 | Remote |
+| Sprint Review mit Profs | alle 3 Wochen, Ende des Sprints | 577a |
+| Retrospektive | am Tag des Reviews | 577a |
+| Sprint Planning | am Tag des Reviews | 577a |
+| Refinement | TAG, UHRZEIT | 577a |
 
-Wer nicht kann, trägt sich bitte unter [Abwesenheiten](LINK-MIRO-ABWESENHEITEN) ein.
+Wer nicht kann, trägt sich bitte unter [Abwesenheiten](https://miro.com/app/board/uXjVEcLIv_c=/?moveToWidgets=AQADno2o_YOFgIAw27Izgf0C) ein und sagt im Chat bescheid.
 
 ## Links
 
 | | |
 |---|---|
-| **Board** | [Project Board](LINK) · [Aktueller Sprint](LINK) |
-| **Repositories** | [Frontend](LINK) · [Backend](LINK) · [Übungsrepo](LINK) |
-| **Miro** | [Board](LINK) · [Abwesenheiten](LINK) |
+| **Board** | [Project Board](https://github.com/orgs/fiw-studienplaner-team1/projects/2) · [Aktueller Sprint](https://github.com/orgs/fiw-studienplaner-team1/projects/2/views/1?filterQuery=sprint%3A%40current) |
+| **Repositories** | [Frontend](https://github.com/fiw-studienplaner-team1/frontend) · [Backend](https://github.com/fiw-studienplaner-team1/backend) · [Orga](https://github.com/fiw-studienplaner-team1/Orga) · [Übungsrepo](https://github.com/fiw-studienplaner-team1/git-uebung) |
+| **Miro** | [Board](https://miro.com/app/board/uXjVEcLIv_c=/?share_link_id=609199834762) · [Abwesenheiten](https://miro.com/app/board/uXjVEcLIv_c=/?moveToWidgets=AQADno2o_YOFgIAw27Izgf0C) |
 | **Kommunikation** | [KANAL](LINK) |
 | **Kurs** | [Moodle](LINK) |
 
