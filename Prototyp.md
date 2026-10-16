@@ -1,8 +1,6 @@
 > Stand: 13.10.2026 · verantwortlich: Anna
 
-# Prototyp
-
-**Figma-Prototyp:** [Link einfügen](https://www.figma.com/…)
+[**Figma-Prototyp**](https://www.figma.com/make/EcJZGKXVN7uphv08EV3CCt/Semester-Module-Planning-Website?p=f&t=lYnTMQMAaW2gvka5-0)
 Grundlage: Paper Prototype vom 10.10.2026, besprochen am 11.10.2026
 
 ## Seiten der App
