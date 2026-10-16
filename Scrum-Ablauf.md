@@ -1,131 +1,63 @@
-> Stand: 15.10.2026 · verantwortlich: Anna und Brenda · **Entwurf, bitte bis Di, 20.10. kommentieren**
+> Stand: 16.10.2026 · verantwortlich: Anna und Brenda
 
-# Unser Scrum-Ablauf
+# Unser Scrum-Prozess im Überblick
 
-So arbeiten wir in Team 1 mit Scrum. Grundlage sind die Folien der Betreuenden („Organisatorisches“) und der Scrum Guide.
+<!-- Hier das ausgefüllte Miro-Bild per Drag-and-drop einfügen -->
 
----
+## Der Ablauf in einem Satz
+**Stakeholder → Product Owner (Vision) → Product Backlog → Refinement → Sprint Planning → Sprint Backlog → Sprint mit Daily → Review (Inkrement) → Retrospektive → nächster Sprint**
 
-## Überblick: ein Sprint
 ```
-Produktvision → Product Backlog → Sprint Planning → Sprint Backlog → Sprint (3 Wochen) → Review → Retro → nächster Sprint
-                     ▲                                                    │
-                     └──────────────── Refinement ◀───────────────────────┘
+Stakeholder ──▶ Product Owner ──▶ Product Backlog
+                                        │
+                                        ▼
+                                  ① Refinement
+                                        │
+                                        ▼
+                                ② Sprint Planning ──▶ Sprint Backlog
+                                        │
+                                        ▼
+                         ③ Sprint (3 Wochen) ⟲ Daily Scrum
+                                        │
+                                        ▼
+                    ④ Sprint Review ──▶ Produktinkrement
+                                        │
+                                        ▼
+                             ⑤ Retrospektive ──▶ zurück zum Backlog
 ```
-
-| Sprint | Zeitraum | Review |
-|---|---|---|
-| Sprint 1 | 02.10. – 22.10. | Do, 22.10. |
-| Sprint 2 | 23.10. – 12.11. | Do, 12.11. |
-| Sprint 3 | 13.11. – 03.12. | Do, 03.12. |
-| Sprint 4 | 04.12. – 07.01. (inkl. Weihnachtspause) | Do, 07.01. |
-| Sprint 5 | 08.01. – 28.01. | Do, 28.01. |
-
-Weitere Termine: Zwischenprüfung **26.11.** · Release **03.02.2027** · Abschlusspräsentation und Messe **10.02.2027**
 
 ---
 
 ## Rollen
-| Rolle | Wer | Aufgaben |
+| Rolle | Wer bei uns | Aufgabe |
 |---|---|---|
-| **Product Owner** | Brenda | verantwortlich für das **Was**: priorisiert das Backlog, koordiniert User Stories und Refinement, nimmt fertige Stories ab, moderiert das Review (vorzugsweise) |
-| **Scrum Master** | Anna | verantwortlich für den **Prozess**: hat das Board im Blick, Kontakt zu den Betreuenden, achtet auf Timeboxen, dokumentiert die Retro, achtet auf unsere Vereinbarungen |
-| **Entwicklerinnen** | alle | verantwortlich für das **Wie**: Refinement, Tasks, Umsetzung; selbstorganisiert, jede nimmt sich ihre Tasks selbst |
-| **Betreuende** | Prof. Freiheit, Prof. Mihaljevic, Prof. Kristan | bei allen Reviews dabei, verschieben Karten nach „Done“ |
-
-PO und SM arbeiten ganz normal im Team mit.
+| **Stakeholder / Kund\*innen** | Prof. Freiheit, Prof. Mihaljevic, Prof. Kristan; später die FIW-Studentinnen als Nutzerinnen | sagen, was sie brauchen; geben im Review Feedback |
+| **Product Owner** | Brenda | hat die Produktvision, entscheidet **was** gebaut wird, sortiert das Product Backlog |
+| **Scrum Master** | Anna | achtet auf den **Prozess**, räumt Hindernisse aus dem Weg, Kontakt zu den Betreuenden |
+| **Entwicklerinnen** | alle | entscheiden **wie** gebaut wird, nehmen sich ihre Tasks selbst |
 
 ---
 
-## Unser Board
-| Spalte | Bedeutung | Wer verschiebt |
+## Artefakte
+| Artefakt | Wo bei uns | Was es ist |
 |---|---|---|
-| **Backlog** | alle Ideen und Stories, sortiert nach Priorität (oben = wichtigste) | Brenda sortiert |
-| **Sprint Backlog** | im Sprint Planning beschlossen, bereit zum Bearbeiten | Team im Sprint Planning |
-| **In progress** | jemand arbeitet gerade daran | wer die Karte übernimmt |
-| **Ready for Review** | Definition of Done erfüllt, wartet aufs Review | wer die Karte fertig hat |
-| **Done** | im Review abgenommen | **nur die Betreuenden** |
+| **Product Backlog** | Spalte „Backlog“ auf dem GitHub-Board | alle User Stories, sortiert nach Priorität (oben = wichtigste) |
+| **Sprint Backlog** | Spalte „Sprint Backlog“ | die Stories, die wir uns für diesen Sprint vorgenommen haben |
+| **Task Board** | GitHub Project | zeigt, wer woran arbeitet und wie der Stand ist |
+| **Produktinkrement** | `main`-Branch | was am Sprintende fertig ist und funktioniert |
 
 ---
 
-## Labels und Nummern
-| Label | Wofür |
-|---|---|
-| `user-story` | Funktion aus Sicht der Nutzerinnen („Als … möchte ich …, um …“) |
-| `epic` | großes Thema, das in mehrere Stories aufgeteilt wird |
-| `task` | technische Teilaufgabe einer Story |
-| `orga` | Organisation, Doku, Planung |
-| `bug` | Fehler |
-| `nfa` | nicht-funktionale Anforderung, z. B. Barrierefreiheit, Mobile first |
-
-- **Nummern vergibt GitHub automatisch** (#12, #13 …). Diese Nummer nutzen wir in Branch-Namen und Commits (ohne `#`), siehe [[Team-Vereinbarungen]].
-- **Nicht-funktionale Anforderungen** wie Barrierefreiheit und Mobile first kommen als eigene Karten mit Label `nfa` ins Backlog und werden bei den passenden Stories als Akzeptanzkriterium mitgedacht.
-- **Frontend-Issues:** im `frontend`-Repo anlegen (Issues → New issue) und danach von Hand zum Board hinzufügen (rechts „Projects“).
+## Ereignisse
+| Nr. | Ereignis | Wer | Wann bei uns | Was passiert |
+|---|---|---|---|---|
+| ① | **Backlog Refinement** | Entwicklerinnen + Brenda | laufend, vor dem Sprint Planning | Stories schärfen, Akzeptanzkriterien ergänzen, Definition of Ready prüfen |
+| ② | **Sprint Planning** | ganzes Team | Projekttag nach dem Review | **SP I Warum:** Sprintziel · **SP II Was:** Stories auswählen · **SP III Wie:** in Tasks aufteilen |
+| ③ | **Sprint** | ganzes Team | 3 Wochen | die eigentliche Arbeit |
+| ⟲ | **Daily Scrum** | ganzes Team | Di online, Do zu Beginn | Was habe ich geschafft? Was mache ich als Nächstes? Was hält mich auf? |
+| ④ | **Sprint Review** | Team + Betreuende | Sprintende, 30 Min. | Inkrement auf GitHub zeigen, Feedback holen, Betreuende verschieben nach „Done“ |
+| ⑤ | **Sprint Retrospektive** | ganzes Team + Gjylijete Gashi | nach dem Review | Was lief gut? Was verbessern wir? Eine Maßnahme für den nächsten Sprint |
 
 ---
 
-## Die Termine im Sprint
-
-### 1. Sprint Planning (Sprintbeginn, Projekttag)
-Aufgeteilt in drei Teile:
-
-| Teil | Frage | Wer führt |
-|---|---|---|
-| **SP I** | **Warum?** → Sprintziel | Brenda schlägt vor, Team beschließt |
-| **SP II** | **Was?** → welche Stories kommen ins Sprint Backlog | Brenda nennt die Reihenfolge, **die Entwicklerinnen entscheiden, wie viel sie schaffen** |
-| **SP III** | **Wie?** → Stories in Tasks aufteilen | Entwicklerinnen |
-
-**Wer befüllt das Sprint Backlog?** Das ganze Team im Sprint Planning. Brenda priorisiert, die Entwicklerinnen entscheiden über die Menge. Es kommen nur Stories rein, die die **Definition of Ready** erfüllen.
-
-### 2. Daily / Check-in
-- **Dienstag:** kurzer Check-in in der Mittagspause
-- **Donnerstag:** zu Beginn des Projekttags
-
-Drei Fragen pro Person, max. 1 Minute:
-1. Was habe ich seit dem letzten Mal geschafft?
-2. Was mache ich als Nächstes?
-3. Was hält mich auf?
-
-### 3. Refinement (laufend)
-Brenda bereitet die Stories für den nächsten Sprint vor, das Team schärft sie gemeinsam: Akzeptanzkriterien ergänzen, zu große Stories teilen, offene Fragen klären. Ziel: Die obersten Stories im Backlog erfüllen die Definition of Ready.
-
-### 4. Sprint-Review (Sprintende, 30 Min.)
-Gezeigt wird der Stand auf GitHub (Board und `main`), keine Folien.
-- **Teil 1, ca. 20 Min.:** Sprintziel, dann pro Story im Wechsel Board und Anwendung: Formulierung, Akzeptanzkriterien, Ergebnis, Test. Danach verschieben die Betreuenden nach „Done“ oder in den nächsten Sprint.
-- **Teil 2, ca. 10 Min.:** Blitzlicht reihum, jede Person stellt ihre erledigten Tasks vor.
-
-Vorher: **Code-Freeze ab Mittwoch, 18 Uhr.**
-
-### 5. Retrospektive
-Mit Gjylijete Gashi (Konfliktmanagement), Termin pro Team. Fragen: Was lief gut? Was verbessern wir? Welche Maßnahme nehmen wir in den nächsten Sprint mit? Anna dokumentiert die Ergebnisse auf der jeweiligen Sprint-Seite im Wiki.
-
----
-
-## Definition of Ready (Vorschlag)
-Eine Story darf ins Sprint Backlog, wenn:
-- [ ] sie im Format „Als … möchte ich …, um …“ geschrieben ist
-- [ ] sie **Akzeptanzkriterien** hat
-- [ ] sie **klein genug für einen Sprint** ist
-- [ ] alle verstehen, was zu tun ist, und keine offenen Fragen blockieren
-- [ ] Brenda sie priorisiert hat
-
-Das Gegenstück dazu, wann eine Story fertig ist, steht in der [[Definition of Done]].
-
----
-
-## Wo was hingehört
-| Wo | Was |
-|---|---|
-| **GitHub-Board** | Stories, Tasks, Status: was zu tun ist und wer es macht |
-| **GitHub-Wiki** | Point of Truth: Doku, Regeln, Protokolle, Agenda |
-| **Miro** | Übersicht, Brainstorming, Prozesse, aber **nie Point of Truth** |
-| **Matrix** | Kommunikation im Team |
-
----
-
-## Offene Fragen
-- To-dos als Draft-Issues oder in einem eigenen Orga-Repo? → Anna fragt Herrn Freiheit
-- Wann und wie kleinteilig mergen wir? → besprechen, sobald die ersten Stories fertig sind
-- Wird die Definition of Ready so beschlossen?
-
-Siehe auch: [[Team-Vereinbarungen]] · [[Definition of Done]] · [[Git-Workflow]] · [[Sprint 1]]
+Mehr Details: [[Scrum-Ablauf]] · [[Definition of Done]] · [[Team-Vereinbarungen]]
