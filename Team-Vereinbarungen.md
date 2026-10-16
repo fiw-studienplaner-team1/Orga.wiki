@@ -1,7 +1,5 @@
 > Stand: 15.10.2026 · verantwortlich: Anna · beschlossen am 15.10.2026
 
-# Team-Vereinbarungen
-
 So arbeiten wir in Team 1 zusammen. Änderungen nur nach Teambeschluss.
 
 Regeln zu Branches, Commits und Pull Requests stehen im [[Git-Workflow]].
