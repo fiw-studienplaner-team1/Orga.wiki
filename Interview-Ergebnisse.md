@@ -1,6 +1,6 @@
 > Stand: 15.10.2026 · verantwortlich: Protokollführende 
 
-**Kundeninterview am 15.10.2026, 10:00–10:45 Uhr**
+**Kundeninterview am 15.10.2026, 10:00–10:45 Uhr**<br>
 Mit: Prof. Dr. H. Mihaljevic (online), Prof. Dr. J. Freiheit (vor Ort)
 Protokoll: Janina Mitwalli
 
