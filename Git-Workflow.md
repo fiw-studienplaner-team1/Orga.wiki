@@ -1,6 +1,5 @@
 > Stand: 16.10.2026 · verantwortlich: Anna · beschlossen am 15.10.2026
 
-# Git-Workflow
 
 Unsere Regeln für Branches, Commits und Pull Requests. Änderungen nur nach Teambeschluss.
 
