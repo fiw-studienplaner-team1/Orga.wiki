@@ -97,12 +97,12 @@ Wer nicht kann, trägt sich bitte unter [Abwesenheiten](https://miro.com/app/boa
 | **Repositories** | [Frontend](https://github.com/fiw-studienplaner-team1/frontend) · [Backend](https://github.com/fiw-studienplaner-team1/backend) · [Orga](https://github.com/fiw-studienplaner-team1/Orga) · [Übungsrepo](https://github.com/fiw-studienplaner-team1/git-uebung) |
 | **Miro** | [Board](https://miro.com/app/board/uXjVEcLIv_c=/?share_link_id=609199834762) · [Abwesenheiten](https://miro.com/app/board/uXjVEcLIv_c=/?moveToWidgets=AQADno2o_YOFgIAw27Izgf0C) |
 | **Kommunikation** | [Matrix Element](https://matrix.to/#/!xzRwissePyHtt9GwrGxL1cJHkCVppAtAM9XRWqhdXOc?via=gointern.f4.htw-berlin.de&via=matrix.org) |
+| **Online-Meetings** | [Jitsy](https://meet.jit.si/fiw-studienplaner-team1) |
 | **Kurs** | [Moodle](https://moodle.htw-berlin.de/course/view.php?id=61721) |
 
 <details>
 <summary><b>Weitere Links</b></summary>
 
-- [Link](URL)
 - [Link](URL)
 
 </details>
