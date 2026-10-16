@@ -13,7 +13,7 @@
 - [Projektaufgabe](Projektaufgabe)
 - [Stakeholderanalyse](Stakeholderanalyse)
 - [Use Cases](Use-Cases)
-- [Feature Ideen](Feature Ideen)
+- [[Feature Ideen]]
 - [StuPO](Stupo)
 - [Interview-Ergebnisse](Interview-Ergebnisse)
 - [Prototyp](Prototyp)
