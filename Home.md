@@ -1,32 +1,116 @@
-**[[🏠 Start|Home]]**
+<div align="center">
 
----
-**Scrum-Ablauf**
-- [[Scrum-Ablauf]]
+# Arbeitstitel FIW-Modulplaner
 
-**📋 Projekt**
-- [[Projektaufgabe|Projekt]]
+Web-App zur Studienverlaufsplanung für FIW-Studierende an der HTW Berlin.
+Semesterprojekt Wintersemester 2026/27.
 
-**🤝 Arbeitsweise**
-- [[Team-Vereinbarungen]]
-- [[Definition of Done]]
-- [[Git-Workflow]]
-- [[Nützliche Links]]
+</div>
 
-**🎯 Produkt**
-- [[Interview-Ergebnisse]]
-- [[Features]]
-- [[Prototyp]]
-- [[Glossar]]
+> [!NOTE]
+> **Aktueller Sprint:** [Sprint 1](Sprint-1) · bis 22.10.2026<br>
+> **Sprintziel:** HIER DAS SPRINTZIEL<br>
+> [Aktueller Sprint auf dem Board](https://github.com/orgs/fiw-studienplaner-team1/projects/2/views/1?filterQuery=sprint%3A%40current)<br>
 
-**⚙️ Technik**
-- [[Architektur]]
+<div align="center">
 
+<table>
+  <tr>
+    <td align="center" valign="top" width="180">
+      <img src="https://github.com/annaakosuastepper-del.png" width="80"><br>
+      <b><a href="Notizen-–-Anna">Anna</a></b><br>
+      Scrum Master<br>
+      <a href="https://github.com/annaakosuastepper-del">@annaodeibea</a><br><br>
+      <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
+    </td>
+    <td align="center" valign="top" width="180">
+      <img src="https://github.com/bngapinsi.png" width="80"><br>
+      <b><a href="Notizen-–-Brenda">Brenda</a></b><br>
+      Product Owner<br>
+      <a href="https://github.com/bngapinsi">@bngapinsi</a><br><br>
+      <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
+    </td>
+    <td align="center" valign="top" width="180">
+      <img src="https://github.com/elwirakarlin.png" width="80"><br>
+      <b><a href="Notizen-–-Elwira">Elwira</a></b><br>
+      Developer<br>
+      <a href="https://github.com/elwirakarlin">@Elwira</a><br><br>
+      <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
+    </td>
+    <td align="center" valign="top" width="180">
+      <img src="https://github.com/miwajn.png" width="80"><br>
+      <b><a href="Notizen-–-Janina">Janina</a></b><br>
+      Developer<br>
+      <a href="https://github.com/miwajn">@J.Mitwalli</a><br><br>
+      <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
+    </td>
+  </tr>
+</table>
 
-**🏃 Sprints**
-- [[Sprint 1|Sprint-1]]
+<table>
+  <tr>
+    <td align="center" valign="top" width="180">
+      <img src="https://github.com/DEflatCB.png" width="80"><br>
+      <b><a href="Notizen-–-Jesse">Jesse</a></b><br>
+      Developer<br>
+      <a href="https://github.com/DEflatCB">@Jesse</a><br><br>
+      <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
+    </td>
+    <td align="center" valign="top" width="180">
+      <img src="https://github.com/k-rexin.png" width="80"><br>
+      <b><a href="Notizen-–-Kassandra">Kassandra</a></b><br>
+      Developer<br>
+      <a href="https://github.com/k-rexin">@k-rexin</a><br><br>
+      <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
+    </td>
+    <td align="center" valign="top" width="180">
+      <img src="https://github.com/lucija-phl.png" width="80"><br>
+      <b><a href="Notizen-–-Lucija">Lucija</a></b><br>
+      Developer<br>
+      <a href="https://github.com/lucija-phl">@lucija</a><br><br>
+      <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
+    </td>
+  </tr>
+</table>
 
+</div>
 
-**📝 Agenda und Protokolle**
-- [[Meeting 2026 10 15]]
-- [[Meeting 2026 10 08]]
+## Termine
+
+| Was | Wann | Wo |
+|---|---|---|
+| Daily | TAG, UHRZEIT | ORT / ONLINE |
+| Sprint Review mit Profs | alle 3 Wochen, Ende des Sprints | ORT |
+| Retrospektive | am Tag des Reviews | ORT |
+| Sprint Planning | am Tag des Reviews | ORT |
+| Refinement | TAG, UHRZEIT | ORT |
+
+Wer nicht kann, trägt sich bitte unter [Abwesenheiten](LINK-MIRO-ABWESENHEITEN) ein.
+
+## Links
+
+| | |
+|---|---|
+| **Board** | [Project Board](LINK) · [Aktueller Sprint](LINK) |
+| **Repositories** | [Frontend](LINK) · [Backend](LINK) · [Übungsrepo](LINK) |
+| **Miro** | [Board](LINK) · [Abwesenheiten](LINK) |
+| **Kommunikation** | [KANAL](LINK) |
+| **Kurs** | [Moodle](LINK) |
+
+<details>
+<summary><b>Weitere Links</b></summary>
+
+- [Link](URL)
+- [Link](URL)
+
+</details>
+
+## Wo finde ich was?
+
+- **Arbeitsweise:** wie wir zusammenarbeiten, z.B. Team-Vereinbarungen, Definition of Done, Git-Workflow, wie man ein Issue anlegt
+- **Produkt:** was wir bauen, z.B. Projektaufgabe, Stakeholder, Use Cases, Features
+- **Technik:** wie wir es bauen, z.B. Architektur und Backend
+- **Sprints:** pro Sprint das Sprintziel und alle Agenden und Protokolle
+- **Persönlich:** eigene Notizen jedes Teammitglieds
+
+Die Navigation findest du rechts in der Sidebar.
