@@ -40,5 +40,10 @@
 - [Vorlage – Agenda & Protokoll](Vorlage-–-Agenda-&-Protokoll)
 
 **Persönlich**
-- [Lucija](Notizen-–-Lucija)
 - [Anna](Notizen-–-Anna)
+- [Brenda](Notizen-–-Brenda)
+- [Elwira](Notizen-–-Elwira)
+- [Janina](Notizen-–-Janina)
+- [Jesse](Notizen-–-Jesse)
+- [Kassandra](Notizen-–-Kassandra)
+- [Lucija](Notizen-–-Lucija)
