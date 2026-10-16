@@ -16,32 +16,28 @@ Semesterprojekt Wintersemester 2026/27.
 
 <table>
   <tr>
-    <td align="center" valign="top" width="180">
-      <img src="https://github.com/annaakosuastepper-del.png" width="80"><br>
+    <td align="left" valign="top" width="180">
+      <p align="center"><img src="https://github.com/annaakosuastepper-del.png" width="80"></p>
       <b><a href="Notizen-–-Anna">Anna</a></b><br>
-      Scrum Masterin<br>
-      <a href="https://github.com/annaakosuastepper-del">@annaodeibea</a><br><br>
+      <sub>Scrum Masterin<br><a href="https://github.com/annaakosuastepper-del">@annaakosuastepper-del</a></sub><br><br>
       <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
     </td>
-    <td align="center" valign="top" width="180">
-      <img src="https://github.com/bngapinsi.png" width="80"><br>
+    <td align="left" valign="top" width="180">
+      <p align="center"><img src="https://github.com/bngapinsi.png" width="80"></p>
       <b><a href="Notizen-–-Brenda">Brenda</a></b><br>
-      Product Ownerin<br>
-      <a href="https://github.com/bngapinsi">@bngapinsi</a><br><br>
+      <sub>Product Ownerin<br><a href="https://github.com/bngapinsi">@bngapinsi</a></sub><br><br>
       <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
     </td>
-    <td align="center" valign="top" width="180">
-      <img src="https://github.com/elwirakarlin.png" width="80"><br>
+    <td align="left" valign="top" width="180">
+      <p align="center"><img src="https://github.com/elwirakarlin.png" width="80"></p>
       <b><a href="Notizen-–-Elwira">Elwira</a></b><br>
-      Developerin<br>
-      <a href="https://github.com/elwirakarlin">@Elwira</a><br><br>
+      <sub>Developerin<br><a href="https://github.com/elwirakarlin">@elwirakarlin</a></sub><br><br>
       <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
     </td>
-    <td align="center" valign="top" width="180">
-      <img src="https://github.com/miwajn.png" width="80"><br>
+    <td align="left" valign="top" width="180">
+      <p align="center"><img src="https://github.com/miwajn.png" width="80"></p>
       <b><a href="Notizen-–-Janina">Janina</a></b><br>
-      Developerin<br>
-      <a href="https://github.com/miwajn">@J.Mitwalli</a><br><br>
+      <sub>Developerin<br><a href="https://github.com/miwajn">@miwajn</a></sub><br><br>
       <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
     </td>
   </tr>
@@ -49,31 +45,29 @@ Semesterprojekt Wintersemester 2026/27.
 
 <table>
   <tr>
-    <td align="center" valign="top" width="180">
-      <img src="https://github.com/DEflatCB.png" width="80"><br>
+    <td align="left" valign="top" width="180">
+      <p align="center"><img src="https://github.com/DEflatCB.png" width="80"></p>
       <b><a href="Notizen-–-Jesse">Jesse</a></b><br>
-      Developerin<br>
-      <a href="https://github.com/DEflatCB">@Jesse</a><br><br>
+      <sub>Developerin<br><a href="https://github.com/DEflatCB">@DEflatCB</a></sub><br><br>
       <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
     </td>
-    <td align="center" valign="top" width="180">
-      <img src="https://github.com/k-rexin.png" width="80"><br>
+    <td align="left" valign="top" width="180">
+      <p align="center"><img src="https://github.com/k-rexin.png" width="80"></p>
       <b><a href="Notizen-–-Kassandra">Kassandra</a></b><br>
-      Developerin<br>
-      <a href="https://github.com/k-rexin">@k-rexin</a><br><br>
+      <sub>Developerin<br><a href="https://github.com/k-rexin">@k-rexin</a></sub><br><br>
       <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
     </td>
-    <td align="center" valign="top" width="180">
-      <img src="https://github.com/lucija-phl.png" width="80"><br>
+    <td align="left" valign="top" width="180">
+      <p align="center"><img src="https://github.com/lucija-phl.png" width="80"></p>
       <b><a href="Notizen-–-Lucija">Lucija</a></b><br>
-      Developerin<br>
-      <a href="https://github.com/lucija-phl">@lucija</a><br><br>
-      <sub><b>Frag mich zu:</b><br>Java, Datenbanken<br><br><b>Mag gerne:</b><br>Ordnen und Strukturieren</b><br>Kochen und Hunde</b></sub>
+      <sub>Developerin<br><a href="https://github.com/lucija-phl">@lucija-phl</a></sub><br><br>
+      <sub><b>Frag mich zu:</b><br>Java, Datenbanken<br><br><b>Mag gerne:</b><br>Ordnen und Strukturieren<br>Kochen und Hunde</sub>
     </td>
   </tr>
 </table>
 
 </div>
+
 
 ## Termine
 
