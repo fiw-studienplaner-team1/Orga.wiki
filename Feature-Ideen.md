@@ -1,7 +1,5 @@
 > Stand: 08.10.2026 · verantwortlich: Brenda (PO)
 
-# Feature Ideen
-
 Ergebnis der Feature-Sammlung vom 08.10.2026. Bewertung: Punkteabfrage, 0–5 Punkte. Details auf dem Miro-Board.
 
 ## Must-haves (Pflicht)
