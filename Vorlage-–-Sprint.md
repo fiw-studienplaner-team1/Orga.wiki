@@ -3,27 +3,27 @@
 | | |
 |---|---|
 | **Zeitraum** | TT.MM. – TT.MM.JJJJ |
-| **Review mit Profs** | ja / nein – Milestone: Review X |
-| **Board** | [Sprint X auf dem Board](LINK-MIT-SPRINT-FILTER) |
+| **Review** | TT.MM.JJJJ |
+| **Board** | [Sprint X auf dem Board](LINK) |
 
-## 🎯 Sprintziel
+## Sprintziel
 > Ein Satz: Was soll am Ende des Sprints funktionieren / erreicht sein?
 
-## 👥 Kapazität
+## Kapazität
 - Abwesenheiten: [Miro – Abwesenheiten](LINK)
 - Besonderheiten (Klausuren, Feiertage, …):
 
-## 📅 Meetings
+## Meetings
 - [TT.MM. Agenda & Protokoll](LINK)
 
-## 📝 Daily-Notizen / Blocker
+## Daily-Notizen / Blocker
 | Datum | Wer | Blocker / Notiz | Gelöst? |
 |---|---|---|---|
 | | | | |
 
 ---
 
-## ✅ Sprint-Abschluss
+## Sprint-Abschluss
 *Wird im Review / in der Retro ausgefüllt.*
 
 **Sprintziel erreicht?** ja / teilweise / nein – kurze Begründung:
