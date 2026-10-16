@@ -68,7 +68,7 @@ Semesterprojekt Wintersemester 2026/27.
       <b><a href="Notizen-–-Lucija">Lucija</a></b><br>
       Developerin<br>
       <a href="https://github.com/lucija-phl">@lucija</a><br><br>
-      <sub><b>Frag mich zu:</b><br>Java, Datenbanken<br><br><b>Mag gerne:</b>Ordnen und Strukturieren<br>…</sub>
+      <sub><b>Frag mich zu:</b><br>Java, Datenbanken<br><br><b>Mag gerne:</b><br>Ordnen und Strukturieren</sub>
     </td>
   </tr>
 </table>
