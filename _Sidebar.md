@@ -12,7 +12,7 @@
 **Produkt**
 - [Projektaufgabe](Projektaufgabe)
 - [Stakeholderanalyse](Stakeholderanalyse)
-- [Use Cases](Use-Cases)
+- [[Use‐Case‐Diagramme]]
 - [[Feature Ideen]]
 - [[FIW‐StuPo und Modulliste]]
 - [Interview-Ergebnisse](Interview-Ergebnisse)
