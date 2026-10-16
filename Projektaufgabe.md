@@ -1,7 +1,5 @@
 > Stand: 13.10.2026 · verantwortlich: Anna
 
-# Projektaufgabe
-
 Softwareentwicklungsprojekt (B34.1) · WiSe 2026/27 · HTW Berlin · FIW
 
 ## Worum es geht
