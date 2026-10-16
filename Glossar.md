@@ -1,6 +1,5 @@
 > Stand: 13.10.2026 · verantwortlich: ganzes Team, jede Person ergänzt
 
-# Glossar
 
 Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 
