@@ -4,7 +4,7 @@
 - [Team-Vereinbarungen](Team-Vereinbarungen)
 - [Scrum-Ablauf](Scrum-Ablauf)
 - [Definition of Done](Definition-of-Done)
-- [Issue anlegen](Issue-anlegen)
+- [How To Issues anlegen](How-To-Issue-anlegen)
 - [Git-Workflow](Git-Workflow)
 - [Entscheidungslog](Entscheidungslog)
 - [Glossar](Glossar)
