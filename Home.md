@@ -19,28 +19,28 @@ Semesterprojekt Wintersemester 2026/27.
     <td align="center" valign="top" width="180">
       <img src="https://github.com/annaakosuastepper-del.png" width="80"><br>
       <b><a href="Notizen-–-Anna">Anna</a></b><br>
-      Scrum Master<br>
+      Scrum Masterin<br>
       <a href="https://github.com/annaakosuastepper-del">@annaodeibea</a><br><br>
       <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
     </td>
     <td align="center" valign="top" width="180">
       <img src="https://github.com/bngapinsi.png" width="80"><br>
       <b><a href="Notizen-–-Brenda">Brenda</a></b><br>
-      Product Owner<br>
+      Product Ownerin<br>
       <a href="https://github.com/bngapinsi">@bngapinsi</a><br><br>
       <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
     </td>
     <td align="center" valign="top" width="180">
       <img src="https://github.com/elwirakarlin.png" width="80"><br>
       <b><a href="Notizen-–-Elwira">Elwira</a></b><br>
-      Developer<br>
+      Developerin<br>
       <a href="https://github.com/elwirakarlin">@Elwira</a><br><br>
       <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
     </td>
     <td align="center" valign="top" width="180">
       <img src="https://github.com/miwajn.png" width="80"><br>
       <b><a href="Notizen-–-Janina">Janina</a></b><br>
-      Developer<br>
+      Developerin<br>
       <a href="https://github.com/miwajn">@J.Mitwalli</a><br><br>
       <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
     </td>
@@ -52,21 +52,21 @@ Semesterprojekt Wintersemester 2026/27.
     <td align="center" valign="top" width="180">
       <img src="https://github.com/DEflatCB.png" width="80"><br>
       <b><a href="Notizen-–-Jesse">Jesse</a></b><br>
-      Developer<br>
+      Developerin<br>
       <a href="https://github.com/DEflatCB">@Jesse</a><br><br>
       <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
     </td>
     <td align="center" valign="top" width="180">
       <img src="https://github.com/k-rexin.png" width="80"><br>
       <b><a href="Notizen-–-Kassandra">Kassandra</a></b><br>
-      Developer<br>
+      Developerin<br>
       <a href="https://github.com/k-rexin">@k-rexin</a><br><br>
       <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
     </td>
     <td align="center" valign="top" width="180">
       <img src="https://github.com/lucija-phl.png" width="80"><br>
       <b><a href="Notizen-–-Lucija">Lucija</a></b><br>
-      Developer<br>
+      Developerin<br>
       <a href="https://github.com/lucija-phl">@lucija</a><br><br>
       <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
     </td>
