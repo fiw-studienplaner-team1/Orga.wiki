@@ -1,4 +1,4 @@
-> Stand: 16.10.2026 · verantwortlich: NAME
+> Stand: 16.10.2026
 
 # Use Cases
 
