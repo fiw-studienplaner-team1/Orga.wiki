@@ -41,4 +41,4 @@
 
 **Persönlich**
 - [Lucija](Notizen-–-Lucija)
-- [[Notizen-–-Anna]] (Notizen-–-Anna)
+- [Anna](Notizen-–-Anna)
