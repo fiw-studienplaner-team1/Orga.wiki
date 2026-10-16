@@ -24,10 +24,9 @@
 
 **Sprints**
 - [Sprint-Übersicht](Sprint-Übersicht)
-- [Sprint 0 / Kick-off](Sprint-0)
-  - [08.10. Agenda & Protokoll](Sprint-0-–-2026-10-08-Agenda-&-Protokoll)
 - [Sprint 1](Sprint-1)
   - [15.10. Agenda & Protokoll](Sprint-1-–-2026-10-15-Agenda-&-Protokoll)
+  - [08.10. Agenda & Protokoll](Sprint-1-–-2026-10-15-Agenda-&-Protokoll)
 
 **Vorlagen**
 - [Vorlage – Sprint](Vorlage-–-Sprint)
