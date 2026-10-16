@@ -8,10 +8,13 @@ Grundlage: Paper Prototype vom 10.10.2026, besprochen am 11.10.2026
 |---|---|---|
 | 1 | Login | Anmelden mit E-Mail und Passwort |
 | 2 | Registrierung | Neues Konto anlegen (Name, Semester, Rolle, E-Mail) |
-| 3 | Startseite | Modulplan pro Semester, Module per Drag-and-drop oder „+“ hinzufügen |
-| 4 | Modulübersicht | Alle Module mit Kurzbeschreibung |
-| 5 | Mehr Info | Details zu einem Modul: Aufwand und Prüfung |
-| 6 | Profil | Eigene Daten |
+| 3 | Home / Dashboard |  |
+| 4 | Modulkatalog | Alle Module mit Kurzbeschreibung |
+| 5 | Moduldetailansicht | Details zu einem Modul: Aufwand und Prüfung |
+| 6 | Modulplanner | Modulplan pro Semester, Module per Drag-and-drop oder „+“ hinzufügen |
+| 7 | Statistiken |  |
+| 8 | Profil | Eigene Daten verwalten |
+
 
 ## Navigation
 Login → Startseite · Login ↔ Registrierung · Startseite ↔ Modulübersicht → Mehr Info · Navbar → Profil
