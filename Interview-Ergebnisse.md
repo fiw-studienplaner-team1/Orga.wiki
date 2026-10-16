@@ -6,7 +6,8 @@
 
 | | |
 |---|---|
-| **Teilnehmende** | Prof. Dr. H. Mihaljevic (online), Prof. Dr. J. Freiheit (vor Ort) |
+| **Teilnehmende Profs** | Prof. Dr. H. Mihaljevic (online), Prof. Dr. J. Freiheit (vor Ort) |
+| **Teilnehmende Studentinnen** | Anna Stepper, Brenda Ngapinsi, Elwira Karlin, Jessica Stolzenburg, Janina Mitwalli, Kassandra Rexin, Lucija Pöhlmann |
 | **Protokoll** | Janina Mitwalli |
 
 ---
