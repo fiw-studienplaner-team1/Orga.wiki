@@ -7,7 +7,7 @@ Semesterprojekt Wintersemester 2026/27.
 
 </div>
 
-> [!NOTE]
+> [!Note]
 > **Aktueller Sprint:** [Sprint 1](Sprint-1) · bis 22.10.2026<br>
 > **Sprintziel:** HIER DAS SPRINTZIEL<br>
 > [Aktueller Sprint auf dem Board](https://github.com/orgs/fiw-studienplaner-team1/projects/2/views/1?filterQuery=sprint%3A%40current)<br>
