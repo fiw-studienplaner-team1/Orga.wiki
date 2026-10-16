@@ -1,6 +1,6 @@
 <div align="center">
 
-# Arbeitstitel FIW-Modulplaner
+# Arbeitstitel FIW-Studienplaner
 
 Web-App zur Studienverlaufsplanung für FIW-Studierende an der HTW Berlin.
 Semesterprojekt Wintersemester 2026/27.
