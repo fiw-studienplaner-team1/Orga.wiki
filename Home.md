@@ -76,7 +76,7 @@ Semesterprojekt Wintersemester 2026/27.
 | Weekly 1 | Do, 09:30 bis 15:30 | 577a |
 | Weekly 2 | Di, Mittagspause | Mensa |
 | Weekly 3 | So, 12:00 | Remote |
-| Sprint Review mit Profs | 22.10.2026 · 12.11.2026 · 03.12.2026 · 07.01.2027 · 28.01.2027 je 09:15 – 09:45 | 577a |
+| Sprint Review mit Profs | 22.10.2026 · 12.11.2026 · 03.12.2026 · 07.01.2027 · 28.01.2027 · je 09:15 – 09:45 | 577a |
 | Retrospektive | am Tag des Reviews | 577a |
 | Sprint Planning | am Tag des Reviews | 577a |
 | Refinement | TAG, UHRZEIT | 577a |
