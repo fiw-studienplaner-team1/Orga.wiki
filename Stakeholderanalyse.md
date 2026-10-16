@@ -4,7 +4,7 @@
 
 Methode: Zwiebelmodell, von innen (direkt am System beteiligt) nach außen (indirekt betroffen).
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/71af5b8c-5e19-4b9d-a9be-ed82cd6ea846" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/24426b87-1ed3-47a6-919a-7939e194b5b0" />
 
 Quelle: [Miro-Board](https://miro.com/app/board/uXjVEcLIv_c=/?moveToWidgets=AQARwPex_4OFgIAwAQEBAQEBAQEBAQEBAQEBAQ)
 
