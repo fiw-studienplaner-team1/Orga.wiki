@@ -14,7 +14,7 @@
 - [Stakeholderanalyse](Stakeholderanalyse)
 - [Use Cases](Use-Cases)
 - [[Feature Ideen]]
-- [StuPO](Stupo)
+- [[FIW-StuPo und Modulliste]]
 - [Interview-Ergebnisse](Interview-Ergebnisse)
 - [Prototyp](Prototyp)
 
