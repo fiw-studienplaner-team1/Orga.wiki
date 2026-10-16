@@ -83,16 +83,6 @@ Semesterprojekt Wintersemester 2026/27.
 
 Wer nicht kann, trägt sich bitte unter [Abwesenheiten](https://miro.com/app/board/uXjVEcLIv_c=/?moveToWidgets=AQADno2o_YOFgIAw27Izgf0C) ein und sagt im Chat bescheid.
 
-## Links
-
-| | |
-|---|---|
-| **Board** | [Project Board](https://github.com/orgs/fiw-studienplaner-team1/projects/2) · [Aktueller Sprint](https://github.com/orgs/fiw-studienplaner-team1/projects/2/views/1?filterQuery=sprint%3A%40current) |
-| **Repositories** | [Frontend](https://github.com/fiw-studienplaner-team1/frontend) · [Backend](https://github.com/fiw-studienplaner-team1/backend) · [Orga](https://github.com/fiw-studienplaner-team1/Orga) · [Übungsrepo](https://github.com/fiw-studienplaner-team1/git-uebung) |
-| **Miro** | [Board](https://miro.com/app/board/uXjVEcLIv_c=/?share_link_id=609199834762) · [Abwesenheiten](https://miro.com/app/board/uXjVEcLIv_c=/?moveToWidgets=AQADno2o_YOFgIAw27Izgf0C) |
-| **Kommunikation** | [Matrix Element](https://matrix.to/#/!xzRwissePyHtt9GwrGxL1cJHkCVppAtAM9XRWqhdXOc?via=gointern.f4.htw-berlin.de&via=matrix.org) |
-| **Online-Meetings** | [Jitsy](https://meet.jit.si/fiw-studienplaner-team1) |
-| **Kurs** | [Moodle](https://moodle.htw-berlin.de/course/view.php?id=61721) |
 
 ## Tools & Links
 
