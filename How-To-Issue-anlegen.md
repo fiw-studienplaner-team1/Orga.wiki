@@ -1,5 +1,6 @@
 > Stand: 16.10.2026
 
+# Work in Progress, bitte ergänzen
 # Issue anlegen
 
 Diese Seite erklärt Schritt für Schritt, wie ein neues Issue im Projekt-Board **Studienplaner Team1** angelegt wird und welche Felder dabei ausgefüllt werden.
