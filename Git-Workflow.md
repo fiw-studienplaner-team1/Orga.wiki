@@ -200,6 +200,7 @@ Kurz vor einem Review kommt nichts Neues mehr auf `main`. So zeigen wir im Revie
 ## Offene Fragen
 - Wofür steht das **B** im Branch-Namen (Backend)? Wie heißen Frontend-Branches, z. B. `F-US-…`?
 - Werden Commits beim Merge zusammengefasst („squash“)? Davon hängt ab, wie wichtig die einzelnen Commit-Nachrichten sind. → Klären, sobald die ersten Stories fertig sind.
+- Ob wir nicht doch die Nummern mit # schreiben um die Issues direkt zu verlinken
 ---
  
 Siehe auch: [[Definition of Done]] · [[Team-Vereinbarungen]] · [[Git-Übung]]
