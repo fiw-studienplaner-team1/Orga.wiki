@@ -89,7 +89,6 @@ Unter der Beschreibung befindet sich eine Leiste mit weiteren Feldern. Diese bit
 | **Priority** | Priorität | *(Konvention ergänzen)* |
 | **Effort** | Aufwand (erscheint, sobald ein Issue type gewählt ist) | *(Konvention ergänzen)* |
 | **Studienplaner Team1** | Projekt-Board, auf dem das Issue landet – ist bereits gesetzt | muss gesetzt sein |
-| **Milestone** | Zu welchem Review das Issue gehört (Review 1, Review 2, …) | *(Konvention ergänzen)* |
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/1b0fda45-aa16-49f1-9947-231c84e1e75a" />
 
@@ -140,6 +139,5 @@ Im Verlauf unter der Beschreibung wird jede Änderung am Issue protokolliert.
 - [ ] Label gesetzt
 - [ ] Issue type gesetzt
 - [ ] Priority und Effort gesetzt
-- [ ] Milestone gesetzt
 - [ ] Status, Gewichtung, Estimate und Sprint im Projekt gesetzt
 - [ ] Parent issue verknüpft (falls vorhanden)
