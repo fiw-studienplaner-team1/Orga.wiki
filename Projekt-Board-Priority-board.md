@@ -23,4 +23,3 @@ Das **Priority board** zeigt dieselben Issues wie das Backlog board, aber nach *
  
 - Wird eine Karte hier in eine andere Spalte gezogen, ändert sich die Priorität des Issues, nicht sein Status.
  
-Claude hat die Antwort abgeschlossen
