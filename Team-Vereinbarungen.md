@@ -1,5 +1,7 @@
 > Stand: 15.10.2026 · verantwortlich: Anna · beschlossen am 15.10.2026
 
+<img width="1300" alt="image" src="https://github.com/user-attachments/assets/67b04feb-a51d-4bc0-b5a7-d7429ee820d9" />
+
 So arbeiten wir in Team 1 zusammen. Änderungen nur nach Teambeschluss.
 
 Regeln zu Branches, Commits und Pull Requests stehen im [[Git-Workflow]].
