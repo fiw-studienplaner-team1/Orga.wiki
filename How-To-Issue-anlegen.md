@@ -104,7 +104,8 @@ Unter der Beschreibung befindet sich eine Leiste mit weiteren Feldern. Diese bit
 
 Nach dem Erstellen öffnet sich das Issue. Rechts in der Seitenleiste können alle Angaben nachträglich geändert und weitere ergänzt werden:
 
-![Fertiges Issue mit Seitenleiste](bilder/issue-anlegen-04-fertiges-issue.png)
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/fa839caa-1c80-4036-bbf7-0032a416fc68" />
+
 
 | Bereich | Was einstellen | Bei uns |
 |---|---|---|
