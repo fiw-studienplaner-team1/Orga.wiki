@@ -51,7 +51,7 @@ Stakeholder ──▶ Product Owner ──▶ Product Backlog
 ## Ereignisse
 | Nr. | Ereignis | Wer | Wann bei uns | Was passiert |
 |---|---|---|---|---|
-| ① | **Backlog Refinement** | Entwicklerinnen + Brenda | laufend, vor dem Sprint Planning | Stories schärfen, Akzeptanzkriterien ergänzen, Definition of Ready prüfen |
+| ① | **Backlog Refinement** | Entwicklerinnen + Brenda | laufend, vor dem Sprint Planning | Stories schärfen, Akzeptanzkriterien definieren und/oder ergänzen, Definition of Ready prüfen |
 | ② | **Sprint Planning** | ganzes Team | Projekttag nach dem Review | **SP I Warum:** Sprintziel · **SP II Was:** Stories auswählen · **SP III Wie:** in Tasks aufteilen |
 | ③ | **Sprint** | ganzes Team | 3 Wochen | die eigentliche Arbeit |
 | ⟲ | **Daily Scrum** | ganzes Team | Di online, Do zu Beginn | Was habe ich geschafft? Was mache ich als Nächstes? Was hält mich auf? |
