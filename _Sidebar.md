@@ -3,12 +3,13 @@
 **Arbeitsweise**
 - [Team-Vereinbarungen](Team-Vereinbarungen)
 - [Scrum-Ablauf](Scrum-Ablauf)
-- [Definition of Done](Definition-of-Done)
-- [How-to Issues anlegen](How-To-Issue-anlegen)
 - [Git-Workflow](Git-Workflow)
+- [How-to Issues anlegen](How-To-Issue-anlegen)
+- [[How-to Wiki]]
+- [Definition of Done](Definition-of-Done)
 - [Entscheidungslog](Entscheidungslog)
 - [Glossar](Glossar)
-- [[How-to Wiki]]
+
 
 **Produkt**
 - [Projektaufgabe](Projektaufgabe)
