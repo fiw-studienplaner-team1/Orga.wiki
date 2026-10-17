@@ -41,13 +41,13 @@
 **Sprints**
 - [Sprint-Übersicht](Sprint-Übersicht)
 - [Sprint 1](Sprint-1)
-  - [[26.10.08 Agenda & Protokoll]]
-  - [[26.10.15 Agenda & Protokoll]]
-  - [[26.10.22 Review]]
-  - [[26.10.22 Retrospektive]]
-  - [[26.10.22 Daily und Refinement]]
+  - [[08.10.26 Agenda & Protokoll]]
+  - [[15.10.26 Agenda & Protokoll]]
+  - [[22.10.26 Review]]
+  - [[22.10.26 Retrospektive]]
+  - [[22.10.26 Daily und Refinement]]
 - [Sprint 2](Sprint-2)
-  - [[26.10.22 Sprint Planning]]
+  - [[22.10.26 Sprint Planning]]
 
 
 **Vorlagen**
