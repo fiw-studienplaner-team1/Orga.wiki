@@ -23,8 +23,9 @@ Das Fundament steht: Rollen, Tools, Produktvision und priorisiertes Backlog. All
 | Developer-Zugang für Betreuende | ⏳ |
 
 ## Meetings
-- [[08.10. Agenda & Protokoll]]
-- [[15.10. Agenda & Protokoll]]
+- [[26.10.08 Agenda & Protokoll]]
+- [[26.10.15 Agenda & Protokoll]]
+
 
 ## Review (22.10.)
 - Ergebnisse: …
