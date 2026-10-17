@@ -3,12 +3,21 @@
 **Arbeitsweise**
 - [Team-Vereinbarungen](Team-Vereinbarungen)
 - [Scrum-Ablauf](Scrum-Ablauf)
-- [Git-Workflow](Git-Workflow)
-- [How-to Issues anlegen](How-To-Issue-anlegen)
-- [[How-to Wiki]]
 - [Definition of Done](Definition-of-Done)
 - [Entscheidungslog](Entscheidungslog)
 - [Glossar](Glossar)
+
+**How-to GitHub**
+
+* [Git-Workflow](Git-Workflow)
+* [How-to Issues anlegen](How-to-Issues-anlegen)
+* [How-to Projekt-Board](How-to-Projekt-Board)
+  * [Backlog board](Projekt-Board-Backlog-board)
+  * [Priority board](Projekt-Board-Priority-board)
+  * [Team items](Projekt-Board-Team-items)
+  * [Roadmap](Projekt-Board-Roadmap)
+  * [My items](Projekt-Board-My-items)
+* [How-to Wiki](How-to-Wiki)
 
 
 **Produkt**
