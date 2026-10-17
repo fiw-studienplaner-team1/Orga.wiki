@@ -32,7 +32,7 @@ Semesterprojekt Wintersemester 2026/27.
       <p align="center"><img src="https://github.com/elwirakarlin.png" width="80"></p>
       <b><a href="Notizen-–-Elwira">Elwira</a></b><br>
       <sub>Developerin<br><a href="https://github.com/elwirakarlin">@elwirakarlin</a></sub><br><br>
-      <sub><b>Frag mich zu:</b><br> UX und Prozess <br><br><b>Mag gerne:</b><br> Tanzen und Choreografieren </sub>
+      <sub><b>Frag mich zu:</b><br> UX, Prozess <br><br><b>Mag gerne:</b><br> Tanzen und Choreografieren </sub>
     </td>
     <td align="left" valign="top" width="180">
       <p align="center"><img src="https://github.com/miwajn.png" width="80"></p>
