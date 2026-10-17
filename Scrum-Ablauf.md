@@ -41,8 +41,8 @@ Stakeholder ──▶ Product Owner ──▶ Product Backlog
 ## Artefakte
 | Artefakt | Wo bei uns | Was es ist |
 |---|---|---|
-| **Product Backlog** | Spalte „Backlog“ auf dem GitHub-Projekt | alle User Stories, sortiert nach Priorität (oben = wichtigste) |
-| **Sprint Backlog** | Spalte „Sprint Backlog“ auf dem GitHub-Projekt| die Stories, die wir uns für diesen Sprint vorgenommen haben |
+| **Product Backlog** | Spalte „Backlog“ auf dem GitHub Project | alle User Stories, sortiert nach Priorität (oben = wichtigste) |
+| **Sprint Backlog** | Spalte „Sprint Backlog“ auf dem GitHub Project| die Stories, die wir uns für diesen Sprint vorgenommen haben |
 | **Task Board** | GitHub Project | zeigt, wer woran arbeitet und wie der Stand ist |
 | **Produktinkrement** | `main`-Branch | was am Sprintende fertig ist und funktioniert |
 
