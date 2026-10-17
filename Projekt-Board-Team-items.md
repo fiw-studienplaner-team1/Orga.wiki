@@ -28,4 +28,3 @@ Zurück zu [How-to Projekt-Board](How-to-Projekt-Board)
 - Mit **Group by → Parent issue** sieht man, welche User Stories und Tasks zu welchem Epic gehören.
 - Mehrere Zeilen markieren und Werte auf einmal ändern spart Zeit, z. B. um mehreren Issues denselben Sprint zu geben.
  
-Claude hat die Antwort abgeschlossen
