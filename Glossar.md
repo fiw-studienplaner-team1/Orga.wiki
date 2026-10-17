@@ -9,7 +9,7 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 | StuPO | Studien- und Prüfungsordnung, legt Module und Regeln fest | `StudyRegulation` |
 | ECTS | Leistungspunkte, die man für ein bestandenes Modul bekommt | `credits` |
 | SWS | Semesterwochenstunden, Aufwand pro Woche | `weeklyHours` |
-| Fachsemester | Semester, in dem sich eine Person im Studium befindet | `semester` |
+| Fachsemester | Semester, in dem sich eine Person in diesem Studium befindet | `semester` |
 | Jahrgang | Alle, die im selben Semester angefangen haben | `cohort` |
 | Studienplan | Die Module, die eine Person pro Semester einplant | `StudyPlan` |
 | Fortschritt | Status pro Modul: belegt, nicht bestanden, bestanden mit Note | `ModuleProgress` |
