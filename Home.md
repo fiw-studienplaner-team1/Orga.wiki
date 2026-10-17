@@ -124,7 +124,7 @@ Wer nicht kann, trägt sich bitte unter [Abwesenheiten](https://miro.com/app/boa
 
 - **Arbeitsweise:** wie wir zusammenarbeiten, z.B. Team-Vereinbarungen, Definition of Done, Git-Workflow, wie man ein Issue anlegt
 - **Produkt:** was wir bauen, z.B. Projektaufgabe, Stakeholder, Use Cases, Features
-- **Technik:** wie wir es bauen, z.B. Architektur und Backend
+- **Systemdesign:** wie wir es bauen, z.B. Architektur und Backend
 - **Sprints:** pro Sprint das Sprintziel und alle Agenden und Protokolle
 - **Persönlich:** eigene Notizen jedes Teammitglieds
 
