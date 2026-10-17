@@ -49,7 +49,7 @@ Semesterprojekt Wintersemester 2026/27.
       <p align="center"><img src="https://github.com/DEflatCB.png" width="80"></p>
       <b><a href="Notizen-–-Jesse">Jesse</a></b><br>
       <sub>Developerin<br><a href="https://github.com/DEflatCB">@DEflatCB</a></sub><br><br>
-      <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
+      <sub><b>Frag mich zu:</b><br>Logik, Java<br><br><b>Mag gerne:</b><br>Creatives Chaos, Wind um die Nase, **Kaffee**</sub>
     </td>
     <td align="left" valign="top" width="180">
       <p align="center"><img src="https://github.com/k-rexin.png" width="80"></p>
