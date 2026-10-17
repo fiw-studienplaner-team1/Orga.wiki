@@ -24,7 +24,10 @@ Das Fundament steht: Rollen, Tools, Produktvision und priorisiertes Backlog. All
 
 ## Meetings
 - [[26.10.08 Agenda & Protokoll]]
+- 26.10.10 12:00 online
+- 26.10.13 in der Mittagspause
 - [[26.10.15 Agenda & Protokoll]]
+- 26.10.16 während der langen Pause
 
 
 ## Review (22.10.)
