@@ -57,15 +57,16 @@ Die Namensregel zeigt sofort, wofür ein Branch da ist. Die Nummer verknüpft ih
  
 **Unsere Regel:**
 ```
-B-US-<nr>/<typ>-<kurzbeschreibung>
+B/F/O-US-<nr>/<typ>-<kurzbeschreibung>
 ```
+- `B oder F oder O` = Welches Repo: Backend, Frontend, Orga
 - `<nr>` = Nummer der User Story (ohne `#`)
 - `<typ>` = `feature`, `bug` oder `test`
 - `<kurzbeschreibung>` = wenige Wörter, klein, mit Bindestrichen
 **Beispiele:**
-- `B-US-12/feature-login` = neue Funktion zu User Story 12, dem Login
-- `B-US-27/bug-falsche-ects` = Fehlerbehebung zu User Story 27, ECTS werden falsch berechnet
-- `B-US-12/test-login` = Tests zu User Story 12
+- `B/F/O-US-12/feature-login` = neue Funktion zu User Story 12, dem Login
+- `B/F/O-US-27/bug-falsche-ects` = Fehlerbehebung zu User Story 27, ECTS werden falsch berechnet
+- `B/F/O-US-12/test-login` = Tests zu User Story 12
 ---
  
 ## Commit-Nachrichten
