@@ -55,7 +55,7 @@ Semesterprojekt Wintersemester 2026/27.
       <p align="center"><img src="https://github.com/k-rexin.png" width="80"></p>
       <b><a href="Notizen-–-Kassandra">Kassandra</a></b><br>
       <sub>Developerin<br><a href="https://github.com/k-rexin">@k-rexin</a></sub><br><br>
-      <sub><b>Frag mich zu:</b><br>Java, meiner Meinung<br><br><b>Mag gerne:</b><br>Effizienz, Rätsel, <br>Spicy Tantan Ramen</sub>
+      <sub><b>Frag mich zu:</b><br>Java, meiner Meinung<br><br><b>Mag gerne:</b><br>Effizienz, Rätsel, <br>Spicy Tantanmen</sub>
     </td>
     <td align="left" valign="top" width="180">
       <p align="center"><img src="https://github.com/lucija-phl.png" width="80"></p>
