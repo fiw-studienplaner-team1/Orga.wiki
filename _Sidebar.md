@@ -17,8 +17,8 @@
 - [[Use‐Case‐Diagramme]]
 - [[Feature Ideen]]
 - [[Qualitätsanforderungen]]
-- [[FIW‐StuPo und Modulliste]]
-  -[[Module und ihre Abhängigkeiten]]
+- [[FIW‐StuPo und Modulliste]]<br>
+  - [[Module und ihre Abhängigkeiten]]
 - [Interview-Ergebnisse](Interview-Ergebnisse)
 - [Prototyp](Prototyp)
 
