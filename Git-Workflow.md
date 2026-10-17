@@ -87,6 +87,14 @@ Ein **Commit** ist ein gespeicherter Zwischenstand deiner Arbeit mit einer kurze
  
 > Die Task-Nummer schreiben wir **ohne `#`**.<br>
 > Die Qualität der Commits fließt in die Note ein.
+
+> [!IMPORTANT]
+> mit # wäre es besser. Wenn in der Commit-Nachricht (#34) steht, verknüpft GitHub den Commit mit Issue 34: Nach dem Push taucht er im Verlauf des Issues auf, und in der Commit-Ansicht ist die Nummer klickbar. Ohne # ist die 34 nur Text.
+>Einen Haken gibt es aber: Issue-Nummern gelten pro Repo. #34 in einem Commit im backend-Repo verweist immer auf backend#34. Bei euch liegen Issues in backend, frontend und Orga, und jedes Repo zählt ab 1. Liegt der Task in einem anderen Repo als der Code, verlinkt #34 also das falsche Issue. Das ist schlimmer als gar kein Link. In dem Fall bräuchte man die volle Schreibweise, also fiw-studienplaner-team1/Orga#34.
+>Solange Code-Tasks im selben Repo liegen wie der Code (Backend-Tasks in backend, Frontend-Tasks in frontend), funktioniert (#34) aber problemlos.
+>Zwei Kleinigkeiten:
+>Nur #34 verknüpft. Das Issue geschlossen wird erst durch Schlüsselwörter wie Closes #34. Das wollt ihr laut eurer Regel aber im PR haben, nicht im Commit, und das passt so.
+Wer einen Commit nachträglich ändert (amend/rebase) und erneut pusht, erzeugt einen zweiten Verweis im Issue-Verlauf. Das ist nur etwas Rauschen, kein echtes Problem.
  
 ---
  
