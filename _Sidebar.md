@@ -33,7 +33,7 @@
 - [Prototyp](Prototyp)
 
 
-**Technik**
+**Systemdesign**
 - [Architektur](Architektur)
 - [Backend-Schichten](Backend-Schichten-(Spring-Boot))
 
