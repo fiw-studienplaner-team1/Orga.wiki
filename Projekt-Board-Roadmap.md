@@ -24,4 +24,5 @@ Die **Roadmap** zeigt die Issues auf einer **Zeitleiste**.
  
 - Oben rechts kann zwischen Monats-, Quartals- und Jahresansicht gewechselt werden.
 - Issues ohne Sprint bzw. Datum tauchen auf der Zeitleiste nicht auf.
+- Die eingestellten Views können gespeichert werden
  
