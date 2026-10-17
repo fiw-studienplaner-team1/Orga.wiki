@@ -23,11 +23,11 @@ Das Fundament steht: Rollen, Tools, Produktvision und priorisiertes Backlog. All
 | Developer-Zugang für Betreuende | ⏳ |
 
 ## Meetings
-- [[26.10.08 Agenda & Protokoll]]
-- 26.10.10 12:00 online
-- 26.10.13 in der Mittagspause
-- [[26.10.15 Agenda & Protokoll]]
-- 26.10.16 während der langen Pause
+- [[08.10.26 Agenda & Protokoll]]
+- 10.10.26 12:00 online
+- 13.10.26 in der Mittagspause
+- [[15.10.26 Agenda & Protokoll]]
+- 16.10.26 während der langen Pause
 
 
 ## Review (22.10.)
