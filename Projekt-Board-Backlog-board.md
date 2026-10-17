@@ -6,7 +6,7 @@ Zurück zu [How-to Projekt-Board](How-to-Projekt-Board)
  
 Das **Backlog board** ist unsere Hauptarbeitsansicht. Die Issues sind hier als Karten in Spalten nach ihrem **Status** angeordnet.
  
-![Backlog board](bilder/projekt-board-01-uebersicht.png)
+<img width="1300" alt="image" src="https://github.com/user-attachments/assets/5f11133f-24ae-41b6-9216-1c8cf1f099ce" />
  
 ## Wofür benutzen wir es?
  
