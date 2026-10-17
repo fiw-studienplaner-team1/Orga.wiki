@@ -147,8 +147,10 @@ Kurz vor einem Review kommt nichts Neues mehr auf `main`. So zeigen wir im Revie
 | `git merge main` | Stand von main in den eigenen Branch holen |
 | `git log --oneline` | Liste der letzten Commits anzeigen |
  
-**Ohne Befehle:** In VS Code links die **Quellcodeverwaltung** öffnen (Strg + Umschalt + G). Bei der Datei auf **+** klicken (= `git add`), oben eine Nachricht eingeben, **Commit** klicken, dann **Publish Branch** bzw. **Sync** (= `git push`).
- 
+**Ohne Befehle:** Alle IDEs können Git auch über Menüs:
+- **IntelliJ:** Fenster **Commit** (Alt + 0 bzw. Cmd + 0), Datei anhaken (= `git add`), Nachricht eingeben, **Commit and Push**
+- **Eclipse:** **Window → Show View → Git Staging**, Datei nach „Staged Changes“ ziehen, Nachricht eingeben, **Commit and Push**
+- **VS Code:** **Quellcodeverwaltung** (Strg + Umschalt + G), bei der Datei auf **+** klicken, Nachricht eingeben, **Commit**, dann **Publish Branch** bzw. **Sync**
 ---
  
 ## Merge-Konflikt lösen
@@ -163,7 +165,7 @@ Kurz vor einem Review kommt nichts Neues mehr auf `main`. So zeigen wir im Revie
    >>>>>>> main
 ```
    Oben (`HEAD`) steht deine Version, unten die aus `main`.
-4. In VS Code die markierte Stelle auswählen (**Accept Current** = deine / **Incoming** = aus main / **Both** = beide) oder den Text von Hand so ändern, wie er sein soll
+4. Den Text von Hand so ändern, wie er sein soll, oder das Merge-Werkzeug der IDE nutzen (IntelliJ: **Git → Resolve Conflicts** · Eclipse: **Team → Merge Tool** · VS Code: **Accept Current / Incoming / Both**)
 5. Alle `<<<<<<<`, `=======`, `>>>>>>>` müssen weg sein
 6. `git add <datei>` → `git commit` → `git push`
  
@@ -176,7 +178,7 @@ Kurz vor einem Review kommt nichts Neues mehr auf `main`. So zeigen wir im Revie
 ## Wenn etwas nicht klappt
 | Fehlermeldung | Lösung |
 |---|---|
-| `git` wird nicht erkannt / command not found | Git installieren (git-scm.com) und VS Code komplett neu starten. |
+| `git` wird nicht erkannt / command not found | Git installieren (git-scm.com) und Terminal bzw. IDE komplett neu starten. |
 | Author identity unknown | Name und E-Mail für dieses Repo einstellen, siehe [Name und E-Mail einrichten](#name-und-e-mail-einrichten-in-jedem-repo). |
 | Permission denied / 403 / Repository not found | Einladung in die Organisation noch nicht angenommen oder keine Write-Rechte. |
 | rejected … (fetch first) / non-fast-forward | Auf GitHub gibt es neuere Änderungen. Erst `git pull`, dann wieder `git push`. |
@@ -192,4 +194,3 @@ Kurz vor einem Review kommt nichts Neues mehr auf `main`. So zeigen wir im Revie
 ---
  
 Siehe auch: [[Definition of Done]] · [[Team-Vereinbarungen]] · [[Git-Übung]]
- 
