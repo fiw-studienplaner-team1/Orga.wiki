@@ -10,6 +10,7 @@
 **How-to GitHub**
 
 * [Git-Workflow](Git-Workflow)
+  *[[Git-Übung]]
 * [How-to Issues anlegen](How-to-Issues-anlegen)
 * [How-to Projekt-Board](How-to-Projekt-Board)
   * [Backlog board](Projekt-Board-Backlog-board)
