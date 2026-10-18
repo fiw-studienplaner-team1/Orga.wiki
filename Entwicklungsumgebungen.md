@@ -12,7 +12,7 @@ Bitte tragt hier euer Betriebssystem, eure IDEs und eure installierten Versionen
 | Janina    |                |              |             |                    |              |
 | Jesse     |                |              |             |                    |              |
 | Kassandra |                |              |             |                    |              |
-| Lucija    |                |              |             |                    |              |
+| Lucija    |                |              |             |     21.0.10        |              |
 
 ### So findet ihr eure Versionen heraus
 
