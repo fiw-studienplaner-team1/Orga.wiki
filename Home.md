@@ -61,7 +61,7 @@ Semesterprojekt Wintersemester 2026/27.
       <p align="center"><img src="https://github.com/lucija-phl.png" width="80"></p>
       <b><a href="Notizen-–-Lucija">Lucija</a></b><br>
       <sub>Developerin<br><a href="https://github.com/lucija-phl">@lucija-phl</a></sub><br><br>
-      <sub><b>Frag mich zu:</b><br>Java, Datenbanken<br><br><b>Mag gerne:</b><br>Ordnen und Strukturieren<br>Kochen und Hunde</sub>
+      <sub><b>Frag mich zu:</b><br>Java, Datenbanken<br><br><b>Betriebssystem und IDE:</b><br>MacOS, IntelliJ<br><br><b>Mag gerne:</b><br>Ordnen und Strukturieren<br>Kochen und Hunde</sub>
     </td>
   </tr>
 </table>
