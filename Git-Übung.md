@@ -137,15 +137,26 @@ Inhalt, z. B.:
 ```
 Speichern nicht vergessen. Jede Person hat eine eigene Datei, deshalb kommt sich hier niemand in die Quere.
  
-### Schritt 8: Änderung ansehen und vormerken
-```
-git status
-git add team/<vorname>.md
-```
-`git status` zeigt die neue Datei unter „Untracked files“ an. Nach `git add` steht sie unter „Changes to be committed“, ist also für den nächsten Commit vorgemerkt.
- 
+## Schritt 8: Änderung ansehen und vormerken
+
+Zuerst den aktuellen Stand ansehen:
+
+    git status
+
+Die neue Datei `team/<vorname>.md` steht unter „Untracked files“, Git kennt sie also noch nicht.
+
+Dann die Datei für den nächsten Commit vormerken und nochmal prüfen:
+
+    git add team/<vorname>.md
+    git status
+
+Jetzt steht die Datei unter „Changes to be committed“.
+
 > [!NOTE]
 > Manche IDEs fragen beim Anlegen einer Datei, ob sie zu Git hinzugefügt werden soll. Das ist dasselbe wie `git add`. Für die Übung einfach ablehnen und den Befehl verwenden.
+
+> [!NOTE]
+> Unter „Untracked files“ können noch weitere Einträge auftauchen, z. B. `.idea/` (IntelliJ) oder `.vscode/` (VS Code). Das sind lokale Einstellungen deiner IDE und gehören nicht ins Repository. Deshalb immer nur die eigene Datei angeben und nicht `git add .` verwenden.
  
 ### Schritt 9: Commit erstellen
 ```
