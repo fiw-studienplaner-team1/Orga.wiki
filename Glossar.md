@@ -11,7 +11,7 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 | SWS | Semesterwochenstunden, Aufwand pro Woche | `weeklyHours` |
 | Fachsemester | Semester, in dem sich eine Person in diesem Studium befindet | `semester` |
 | Jahrgang | Alle, die im selben Semester angefangen haben | `cohort` |
-| Studienplan | Die Module, die eine Person pro Semester einplant | `StudyPlan` |
+| Modulplan | Die Module, die eine Person pro Semester einplant | `ModulePlan` |
 | Fortschritt | Status pro Modul: belegt, nicht bestanden, bestanden mit Note | `ModuleProgress` |
 | Rolle | Studierende, Lehrende oder Admin | `Role` |
 | AWE | Allgemeinwissenschaftliches Ergänzungsfach | `GeneralElective` |
