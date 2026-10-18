@@ -11,7 +11,7 @@ Bitte tragt hier euer Betriebssystem, eure IDEs und eure installierten Versionen
 | Elwira    |                |              |             |                    |              |
 | Janina    |                |              |             |                    |              |
 | Jesse     |                |              |             |                    |              |
-| Kassandra |    Windows     |   Webstorm   |  IntelliJ   |       25           |   v24.16.0   |
+| Kassandra |    Windows     |   WebStorm   |  IntelliJ   |       25           |   v24.16.0   |
 | Lucija    |     MacOS      |              |  IntelliJ   |     21.0.10        |   v24.16.0   |
 
 ### So findet ihr eure Versionen heraus
