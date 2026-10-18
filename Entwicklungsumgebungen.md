@@ -1,6 +1,6 @@
 
 
-Bitte tragt hier euer Betriebssystem, eure IDEs und eure installierten Versionen ein. Das hilft uns, Probleme schneller zu finden, wenn etwas bei einer Person läuft und bei einer anderen nicht.
+Bitte tragt hier euer Betriebssystem, eure IDEs und eure installierten Versionen ein. Das hilft Probleme schneller zu finden, wenn etwas bei einer Person läuft und bei einer anderen nicht.
 
 ### Übersicht
 
