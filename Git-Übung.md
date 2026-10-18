@@ -101,6 +101,18 @@ git switch -c feature/<vorname>
 # Kontrolle, auf welchem Branch du bist:
 git branch
 ```
+```
+git switch
+# auf einen Branch wechseln
+```
+```
+-c
+# create 
+```
+```
+feature/<vorname>
+# der Name des neuen Branches, nach unserer Namenskonvention
+```
 Du arbeitest jetzt auf deinem eigenen Branch, `main` bleibt unverändert. Der aktuelle Branch ist mit `*` markiert. Die meisten IDEs zeigen ihn auch unten in der Statusleiste bzw. oben in der Titelleiste an.
  
 ### Schritt 7: Eigene Datei anlegen
