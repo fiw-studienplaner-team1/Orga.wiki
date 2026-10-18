@@ -61,6 +61,7 @@
 - [Brenda](Notizen-–-Brenda)
 - [Elwira](Notizen-–-Elwira)
   - [[Elwira Git‐Katalog]]
+  - [[GitHub Actions: Checks]]
 - [Janina](Notizen-–-Janina)
 - [Jesse](Notizen-–-Jesse)
 - [Kassandra](Notizen-–-Kassandra)
