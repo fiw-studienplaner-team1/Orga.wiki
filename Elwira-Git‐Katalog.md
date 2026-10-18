@@ -2,25 +2,7 @@
 <p>Alle Befehle gibst du im <strong>Terminal</strong> ein (in IntelliJ: unten links <strong>Terminal</strong>, oder <code>Alt+F12</code>).
 Text in spitzen Klammern wie <code>&lt;branch&gt;</code> ersetzt du durch deinen eigenen Wert, ohne die Klammern.</p>
 <p>Im echten Projekt gelten zuerst die Regeln aus dem <strong>Git-Workflow</strong> im Team-Wiki (Branch-Namen, Commit-Nachrichten, Merge-Art).</p>
-<h2>Inhalt</h2>
-<ol>
-<li><a href="https://claude.ai/chat/0b11bf18-b847-430a-9db7-5eaaa0652dfb#1-der-standard-ablauf-in-10-zeilen">Der Standard-Ablauf in 10 Zeilen</a></li>
-<li><a href="https://claude.ai/chat/0b11bf18-b847-430a-9db7-5eaaa0652dfb#2-wo-bin-ich-im-terminal-navigieren">Wo bin ich? Im Terminal navigieren</a></li>
-<li><a href="https://claude.ai/chat/0b11bf18-b847-430a-9db7-5eaaa0652dfb#3-einmal-pro-repo-einrichten">Einmal pro Repo einrichten</a></li>
-<li><a href="https://claude.ai/chat/0b11bf18-b847-430a-9db7-5eaaa0652dfb#4-%C3%A4nderungen-ansehen">Änderungen ansehen</a></li>
-<li><a href="https://claude.ai/chat/0b11bf18-b847-430a-9db7-5eaaa0652dfb#5-branches">Branches</a></li>
-<li><a href="https://claude.ai/chat/0b11bf18-b847-430a-9db7-5eaaa0652dfb#6-commit-und-push">Commit und Push</a></li>
-<li><a href="https://claude.ai/chat/0b11bf18-b847-430a-9db7-5eaaa0652dfb#7-pull-neuen-stand-von-github-holen">Pull: neuen Stand von GitHub holen</a></li>
-<li><a href="https://claude.ai/chat/0b11bf18-b847-430a-9db7-5eaaa0652dfb#8-pull-request-erstellen-pr%C3%BCfen-mergen-schlie%C3%9Fen">Pull Request: erstellen, prüfen, mergen, schließen</a></li>
-<li><a href="https://claude.ai/chat/0b11bf18-b847-430a-9db7-5eaaa0652dfb#9-aufr%C3%A4umen-nach-dem-merge-oder-schlie%C3%9Fen">Aufräumen nach dem Merge oder Schließen</a></li>
-<li><a href="https://claude.ai/chat/0b11bf18-b847-430a-9db7-5eaaa0652dfb#10-merge-konflikte-l%C3%B6sen">Merge-Konflikte lösen</a></li>
-<li><a href="https://claude.ai/chat/0b11bf18-b847-430a-9db7-5eaaa0652dfb#11-r%C3%BCckg%C3%A4ngig-machen">Rückgängig machen</a></li>
-<li><a href="https://claude.ai/chat/0b11bf18-b847-430a-9db7-5eaaa0652dfb#12-gitignore">.gitignore</a></li>
-<li><a href="https://claude.ai/chat/0b11bf18-b847-430a-9db7-5eaaa0652dfb#13-github-action-einbauen">GitHub Action einbauen</a></li>
-<li><a href="https://claude.ai/chat/0b11bf18-b847-430a-9db7-5eaaa0652dfb#14-fehlermeldungen-und-was-hilft">Fehlermeldungen und was hilft</a></li>
-<li><a href="https://claude.ai/chat/0b11bf18-b847-430a-9db7-5eaaa0652dfb#15-vorlagen-commit-nachricht-und-pr-beschreibung">Vorlagen: Commit-Nachricht und PR-Beschreibung</a></li>
-<li><a href="https://claude.ai/chat/0b11bf18-b847-430a-9db7-5eaaa0652dfb#16-begriffe-kurz-erkl%C3%A4rt">Begriffe kurz erklärt</a></li>
-</ol>
+
 <hr>
 <h2>1. Der Standard-Ablauf in 10 Zeilen</h2>
 <p>So arbeitest du an jeder Aufgabe:</p>
