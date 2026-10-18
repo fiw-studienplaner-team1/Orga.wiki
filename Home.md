@@ -107,7 +107,7 @@ Wer nicht kann, trägt sich bitte unter [Abwesenheiten](https://miro.com/app/boa
 | **Miro** | Visualisieren und Brainstormen | [Board](https://miro.com/app/board/uXjVEcLIv_c=/?share_link_id=609199834762) · [Abwesenheiten](https://miro.com/app/board/uXjVEcLIv_c=/?moveToWidgets=AQADno2o_YOFgIAw27Izgf0C) |
 | **Figma** | Prototyp | [Prototyp](https://www.figma.com/make/EcJZGKXVN7uphv08EV3CCt/Semester-Module-Planning-Website?p=f&t=ILiz0O9wBXyKuI3B-0) |
 | **Element** (Matrix) | Kommunikation im Team | [Matrix Element](https://matrix.to/#/!xzRwissePyHtt9GwrGxL1cJHkCVppAtAM9XRWqhdXOc?via=gointern.f4.htw-berlin.de&via=matrix.org) |
-| **Meet** | Online-Meetings | [Meet](https://meet.mailbox.org/room/1e26ed9c-7e77-4d87-b23c-50ebef28111b?invite=62be125a-71c5-4d7b-93aa-61bac9d9188e) |
+| **Meet** | Online-Meetings | [Meet](https://meet.mailbox.org/) |
 | **Moodle** | Kurs | [Moodle](https://moodle.htw-berlin.de/course/view.php?id=61721) |
 
 > [!IMPORTANT]
