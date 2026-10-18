@@ -456,74 +456,10 @@ echo ".idea/" >> .git/info/exclude
 
 ---
 
-## 13. GitHub Action einbauen
-
-Eine GitHub Action ist ein automatischer Check, der bei einem Pull Request startet. Das Ergebnis ist ein grüner Haken oder ein rotes Kreuz.
-
-Die Datei muss genau hier liegen:
-
-```
-.github/workflows/<name>.yml
-```
-
-Beispiel: Steckbriefe im Ordner `team` prüfen.
-
-```bash
-mkdir -p .github/workflows
-cat > .github/workflows/steckbrief-check.yml << 'EOF'
-name: Steckbrief-Check
-on: pull_request
-
-jobs:
-  check:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - name: Steckbriefe prüfen
-        run: |
-          for f in team/*.md; do
-            if [ ! -s "$f" ]; then echo "Datei ist leer: $f"; exit 1; fi
-            if ! head -n 1 "$f" | grep -q '^# '; then
-              echo "Erste Zeile muss mit '# Name' beginnen: $f"; exit 1
-            fi
-          done
-          echo "Alle Steckbriefe sind in Ordnung"
-EOF
-```
-
-Dann wie immer: eigener Branch, `git add .github/workflows/steckbrief-check.yml`, Commit, Push, Pull Request.
-
-Ergebnis ansehen: im PR unten, im Reiter **Checks** oder im Repo unter **Actions**.
-
-Beispiele für echte Projekte (nur der `run`-Teil ändert sich):
-
-```yaml
-# Backend (Java, Maven)
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '21'
-      - run: mvn test
-```
-
-```yaml
-# Frontend (Node)
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-      - run: npm ci
-      - run: npm test
-```
-
-Wichtig:
-
-- YAML ist empfindlich bei Einrückungen.
-- Eine Action im gemeinsamen Repo betrifft alle PRs, sobald sie in `main` ist. Vorher im Team absprechen. Zum Ausprobieren den PR **nicht mergen**, sondern schließen.
-- Zum Testen des roten Falls eine leere Datei `team/test.md` anlegen und pushen, danach wieder entfernen.
 
 ---
 
-## 14. Fehlermeldungen und was hilft
+## 13. Fehlermeldungen und was hilft
 
 | Meldung | Bedeutung | Lösung |
 | --- | --- | --- |
@@ -540,7 +476,7 @@ Wichtig:
 
 ---
 
-## 15. Vorlagen: Commit-Nachricht und PR-Beschreibung
+## 14. Vorlagen: Commit-Nachricht und PR-Beschreibung
 
 ### Commit-Nachricht
 
@@ -593,7 +529,7 @@ Kästchen nur abhaken, wenn es wirklich geprüft ist.
 
 ---
 
-## 16. Begriffe kurz erklärt
+## 15. Begriffe kurz erklärt
 
 | Begriff | Bedeutung |
 | --- | --- |
