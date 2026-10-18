@@ -43,6 +43,7 @@
 - [Sprint 1](Sprint-1)
   - [[08.10.26 Agenda & Protokoll]]
   - [[15.10.26 Agenda & Protokoll]]
+  - [[18.10.26 Online-Meeting]]
   - [[22.10.26 Review]]
   - [[22.10.26 Retrospektive]]
   - [[22.10.26 Daily und Refinement]]
