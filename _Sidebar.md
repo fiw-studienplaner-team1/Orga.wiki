@@ -60,6 +60,7 @@
 - [Anna](Notizen-–-Anna)
 - [Brenda](Notizen-–-Brenda)
 - [Elwira](Notizen-–-Elwira)
+  - [[Elwira Git‐Katalog]]
 - [Janina](Notizen-–-Janina)
 - [Jesse](Notizen-–-Jesse)
 - [Kassandra](Notizen-–-Kassandra)
