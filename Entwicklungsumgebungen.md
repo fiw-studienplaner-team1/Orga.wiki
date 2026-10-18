@@ -12,7 +12,7 @@ Bitte tragt hier euer Betriebssystem, eure IDEs und eure installierten Versionen
 | Janina    |                |              |             |                    |              |
 | Jesse     |                |              |             |                    |              |
 | Kassandra |                |              |             |                    |              |
-| Lucija    |                |              |             |     21.0.10        |              |
+| Lucija    |     MacOS      |              |  IntelliJ   |     21.0.10        |     v24.16.0 |
 
 ### So findet ihr eure Versionen heraus
 
