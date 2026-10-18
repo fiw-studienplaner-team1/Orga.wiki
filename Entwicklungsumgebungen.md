@@ -8,7 +8,7 @@ Bitte tragt hier euer Betriebssystem, eure IDEs und eure installierten Versionen
 |-----------|----------------|--------------|-------------|--------------------|--------------|
 | Anna      |                |              |             |                    |              |
 | Brenda    |                |              |             |                    |              |
-| Elwira    |                |              |             |                    |              |
+| Elwira    |    MacOs       |              |  IntelliJ   |       26           |   v24.16.0   |
 | Janina    |                |              |             |                    |              |
 | Jesse     | Linux (Debian) |   VSCodium   |   Eclipse   |     25.0.4.1       |   v24.16.0   |
 | Kassandra |    Windows     |   WebStorm   |  IntelliJ   |       25           |   v24.16.0   |
