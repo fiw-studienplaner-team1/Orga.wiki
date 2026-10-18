@@ -116,7 +116,7 @@ Wer nicht kann, trägt sich bitte unter [Abwesenheiten](https://miro.com/app/boa
 <details>
 <summary><b>Weitere Links</b></summary>
 
-- [Link](URL)
+- [SWE-Skript, Best Practices Git](https://freiheit.f4.htw-berlin.de/swe2/bestpracticesgit/)
 
 </details>
 
