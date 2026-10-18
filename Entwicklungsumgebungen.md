@@ -10,7 +10,7 @@ Bitte tragt hier euer Betriebssystem, eure IDEs und eure installierten Versionen
 | Brenda    |                |              |             |                    |              |
 | Elwira    |                |              |             |                    |              |
 | Janina    |                |              |             |                    |              |
-| Jesse     |                |              |             |                    |              |
+| Jesse     | Linux (Debian) |   VSCodium   |   Eclipse   |     25.0.4.1       |   v24.16.0   |
 | Kassandra |    Windows     |   WebStorm   |  IntelliJ   |       25           |   v24.16.0   |
 | Lucija    |     MacOS      |              |  IntelliJ   |     21.0.10        |   v24.16.0   |
 
