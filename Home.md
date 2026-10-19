@@ -38,7 +38,8 @@ Semesterprojekt Wintersemester 2026/27.
       <p align="center"><img src="https://github.com/miwajn.png" width="80"></p>
       <b><a href="Notizen-–-Janina">Janina</a></b><br>
       <sub>Developerin<br><a href="https://github.com/miwajn">@miwajn</a></sub><br><br>
-      <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
+      <sub><b>Frag mich zu:</b><br>Java<br><br><b>Betriebssystem und IDE:</b><br>Windows und VS<br><br><b>Mag gerne:</b><br>Yoga, 
+Kochen und Open Airs</sub>
     </td>
   </tr>
 </table>
