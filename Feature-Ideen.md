@@ -44,9 +44,8 @@ Ergebnis der Feature-Sammlung vom 08.10.2026. Bewertung: Punkteabfrage, 0–5 Pu
 | 1 | Module merken |
 | 1 | Gamification |
 | 1 | Englische Version |
-| 0 | Gesamtansicht Studienverlauf · Export Modulplan · Teilen-Button · Module anderer Studiengänge · Notenprognose pro Modul · mehrere StuPOs · anonymer 
+| 0 | Gesamtansicht Studienverlauf · Export Modulplan · Teilen-Button · Module anderer Studiengänge · Notenprognose pro Modul · mehrere StuPOs · anonymer Notenvergleich · Prüfungsversuche tracken · Chatbot · Design nach HTW-Styleguide · Suche |
 | neu | Datenschutzhinweis und Impressum (ähnlich wie beim Wahl-O-Mat) |
-Notenvergleich · Prüfungsversuche tracken · Chatbot · Design nach HTW-Styleguide · Suche |
 
 ## Notizen
 - „Stundenplan erstellen“ (5) und „Stundenplan und Terminorganisation“ (2) legen wir bei den User Stories zusammen.
