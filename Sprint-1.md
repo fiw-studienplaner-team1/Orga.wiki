@@ -7,7 +7,7 @@
 | **Board** | [Sprint 1 auf dem Board](https://github.com/orgs/fiw-studienplaner-team1/projects/2/views/1?filterQuery=sprint%3A%22Sprint+1%22) |
 
 ## Sprintziel
-Das Fundament steht: Rollen, Tools, Produktvision und priorisiertes Backlog. Alle haben sich in Spring Boot und Git eingearbeitet.
+Grundlagen für das gemeinsame Zusammenarbeiten schaffen, sowohl technisch als auch im Team, und mit der Anforderungsanalyse anfangen.
 
 ## Aufgaben laut Betreuenden
 | Aufgabe | Status |
