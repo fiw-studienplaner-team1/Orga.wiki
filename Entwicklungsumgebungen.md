@@ -6,10 +6,10 @@ Bitte tragt hier euer Betriebssystem, eure IDEs und eure installierten Versionen
 
 | Name      | Betriebssystem | IDE Frontend | IDE Backend | Java-Version (JDK) | Node-Version |
 |-----------|----------------|--------------|-------------|--------------------|--------------|
-| Anna      |                |              |             |                    |              |
-| Brenda    |    MacOs       |    VS        |  IntelliJ   |       26           |   v24.16.0   |
+| Anna      |    Windows     |              |  IntelliJ   |       26           |   v24.16.0   |
+| Brenda    |    MacOs       |     VS       |  IntelliJ   |       26           |   v24.16.0   |
 | Elwira    |    MacOs       |              |  IntelliJ   |       26           |   v24.16.0   |
-| Janina    |    Windows     |   VS         |      VS     |     21.0.12.1      |   v24.16.0   |
+| Janina    |    Windows     |     VS       |      VS     |     21.0.12.1      |   v24.16.0   |
 | Jesse     | Linux (Debian) |   VSCodium   |   Eclipse   |     25.0.4.1       |   v24.16.0   |
 | Kassandra |    Windows     |   WebStorm   |  IntelliJ   |       25           |   v24.16.0   |
 | Lucija    |     MacOS      |              |  IntelliJ   |     21.0.10        |   v24.16.0   |
