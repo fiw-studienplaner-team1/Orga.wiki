@@ -4,7 +4,7 @@
 - [Team-Vereinbarungen](Team-Vereinbarungen)
 - [[Entwicklungsumgebungen]]
 - [Scrum-Ablauf](Scrum-Ablauf)
-- [Definition of Done and Ready](Definition-of-Done-und-Ready)
+- [[Definition-of-Done-and-Ready]]
 - [Entscheidungslog](Entscheidungslog)
 - [Glossar](Glossar)
 
