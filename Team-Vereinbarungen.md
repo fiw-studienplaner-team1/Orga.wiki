@@ -22,11 +22,12 @@ Wer krank ist oder nicht kann, sagt früh Bescheid und übergibt offene Tasks, d
 ---
 
 ## Konflikte
-Diese Reihenfolge halten wir ein:
-1. Direkt mit der Person sprechen
-2. In der Retrospektive ansprechen
-3. Mit Anna als Scrum Master
-4. Zuletzt mit Gjylijete Gashi (Konfliktmanagement)
+Vorschlag für eine Reihenfolge:
+1. Hole dir gerne eine Meinung von einer anderen Person, außerhalb des Teams.
+2. Spreche bei Bedarf direkt mit der Person. 
+3. Sprich dich in der Retrospektive dazu aus im Team. 
+4. Wenn der Konflikt immer noch besteht, spreche mit Anna als Scrum Master.
+5. Zuletzt mit Gjylijete Gashi (Konfliktmanagement)
 
 ---
 
