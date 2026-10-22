@@ -32,7 +32,7 @@ Bitte tragt hier euer Betriebssystem, eure IDEs und eure installierten Versionen
 
 Erscheint eine Meldung wie "Befehl nicht gefunden" oder "is not recognized", ist das Programm entweder nicht installiert oder nicht im PATH. In dem Fall bitte "nicht installiert" eintragen und im Chat melden.
 
-##Was zu beachten ist:
+## Was zu beachten ist:
 ... du gefragt hast, ob es schlimm ist, dass manche VS Code, Eclipse oder IntelliJ benutzen:
 Für Git ist es egal, welche IDE jemand benutzt. Damit es trotzdem keine Probleme gibt, solltet ihr auf vier Dinge achten:
 IDE-Dateien gehören nicht ins Repo. IntelliJ legt .idea/ und *.iml an, Eclipse .project, .classpath und .settings/, VS Code .vscode/. Diese Dateien gehören in die .gitignore. Sonst gibt es ständig Änderungen und Konflikte an Dateien, die nichts mit dem Code zu tun haben.
