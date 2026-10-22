@@ -1,19 +1,50 @@
-> Stand: 13.10.2026 · verantwortlich: ganzes Team, jede Person ergänzt
-
-
 Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
+
+> Stand: 22.10.2026 · Begriffe im Code beginnen immer **klein**, Folgewörter werden großgeschrieben (camelCase), z. B. `moduleProgress`.
+
+## Projekt und Ansichten
 
 | Begriff | Bedeutung | Im Code (Englisch) |
 |---|---|---|
-| Modul | Eine Lehrveranstaltung aus der StuPO, z. B. Programmierung 1 | `Module` |
-| StuPO | Studien- und Prüfungsordnung, legt Module und Regeln fest | `StudyRegulation` |
+| Studienplaner | Name unseres **Projekts**, also der ganzen Anwendung | `studyPlanner` |
+| Team 1 | Unser **Teamname** | – |
+| Modulplaner | Die Ansicht, in der man Module per **Drag-and-Drop** in Semester einplant | `modulePlanner` |
+| Modulplan | Die Module, die eine Person pro Semester einplant (das Ergebnis im Modulplaner) | `modulePlan` |
+| Modulübersicht | Alle FIW-Module als **Kacheln mit Filter** | `moduleOverview` |
+| Moduldetailansicht *(Arbeitstitel)* | Konkrete Infos zu **einem** Modul | `moduleDetail` |
+| Stundenplan | Ansicht mit den **konkreten Zeiten** der Module | `timetable` |
+| Kalender | Wie der Stundenplan, aber über einen **Zeitraum**, mit Terminen aus dem akademischen Kalender und eigenen Terminen | `calendar` |
+
+## Studium und Regeln
+
+| Begriff | Bedeutung | Im Code (Englisch) |
+|---|---|---|
+| Modul | Eine Lehrveranstaltung aus der StuPO, z. B. Programmierung 1 | `module` |
+| Modulhandbuch | Beschreibung aller Module, **ändert sich jedes Semester** | `moduleHandbook` |
+| StuPO | Studien- und Prüfungsordnung, legt Module und Regeln fest | `studyRegulation` |
+| RStPO | Rahmenstudien- und Prüfungsordnung, regelt u. a., bis wann man die **ersten 3 Semester** erledigt haben muss | `frameworkRegulation` |
 | ECTS | Leistungspunkte, die man für ein bestandenes Modul bekommt | `credits` |
 | SWS | Semesterwochenstunden, Aufwand pro Woche | `weeklyHours` |
 | Fachsemester | Semester, in dem sich eine Person in diesem Studium befindet | `semester` |
 | Jahrgang | Alle, die im selben Semester angefangen haben | `cohort` |
-| Modulplan | Die Module, die eine Person pro Semester einplant | `ModulePlan` |
-| Fortschritt | Status pro Modul: belegt, nicht bestanden, bestanden mit Note | `ModuleProgress` |
-| Rolle | Studierende, Lehrende oder Admin | `Role` |
-| AWE | Allgemeinwissenschaftliches Ergänzungsfach | `GeneralElective` |
-| Wahlpflichtmodul | Modul, das man aus einer Auswahl wählen muss | `ElectiveModule` |
+| Fortschritt | Status pro Modul: belegt, nicht bestanden, bestanden mit Note | `moduleProgress` |
+| EV | **Empfohlene Voraussetzung**: Modul, das man vorher belegt haben sollte | `recommendedPrerequisite` |
+| NV | **Notwendige Voraussetzung**: Modul, das man vorher bestanden haben muss | `requiredPrerequisite` |
+| AWE | Allgemeinwissenschaftliches Ergänzungsfach | `generalElective` |
+| Wahlpflichtmodul | Modul, das man aus einer Auswahl wählen muss | `electiveModule` |
+| Rolle | Studierende, Lehrende oder Admin | `role` |
 | Zulassung Bachelorarbeit | Ab 151 ECTS, bis zu 10 ECTS dürfen fehlen | `thesisEligibility` |
+
+## Wie wir im Team sprechen
+
+| Statt … | … sagen wir | Bedeutung |
+|---|---|---|
+| ~~Board~~ | **Projekt** | das GitHub-Projekt als Ganzes |
+| ~~Board~~ | **Backlog** | die Liste aller User Stories |
+| ~~Board~~ | **Backlog-Board** | die Spaltenansicht auf GitHub (Backlog → Done) |
+| ~~Board~~ | **Miro-Board** | unser Miro für Retro, Planning usw. |
+
+**„Board“ allein benutzen wir nicht mehr**, weil sonst niemand weiß, welches gemeint ist.
+
+---
+Siehe auch: [[Modulliste]] · [[Features]]
