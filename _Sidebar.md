@@ -3,7 +3,7 @@
 **Arbeitsweise**
 - [Team-Vereinbarungen](Team-Vereinbarungen)
 - [[Entwicklungsumgebungen]]
-- [Scrum-Ablauf](Scrum Ablauf)
+- [Scrum Ablauf](Scrum-Ablauf)
 - [[Definition-of-Done-and-Ready]]
 - [Entscheidungslog](Entscheidungslog)
 - [Glossar](Glossar)
