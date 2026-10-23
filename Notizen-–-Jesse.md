@@ -1,1 +1,1 @@
-Hier ist für jede von uns eine eigene Notiz-Seite
+Als Entwicklerin möchte ich einfach eine/n User-Story/Task vom Sprint-Backlog picken, mich assignen , in "in Progress" schieben und hackeldihack losentwickeln, um das Projekt wachsen zu lassen und wirklich voran zu bringen
