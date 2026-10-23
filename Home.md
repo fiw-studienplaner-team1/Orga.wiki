@@ -56,8 +56,9 @@ Kochen und Open Airs</sub>
       <p align="center"><img src="https://github.com/k-rexin.png" width="80"></p>
       <b><a href="Notizen-–-Kassandra">Kassandra</a></b><br>
       <sub>Developerin<br><a href="https://github.com/k-rexin">@k-rexin</a></sub><br><br>
+      <sub><b>Frag mich zu:</b><br>Java, Git<br>
 <br><b>Betriebssystem und IDE:</b><br>Windows, JetBrains IDE's <br>
-      <sub><b>Frag mich zu:</b><br>Java, Git<br><br><b>Mag gerne:</b><br>Effizienz, Rätsel, <br>Spicy Tantan Ramen</sub>
+<br><b>Mag gerne:</b><br>Effizienz, Rätsel, <br>Spicy Tantan Ramen</sub>
     </td>
     <td align="left" valign="top" width="180">
       <p align="center"><img src="https://github.com/lucija-phl.png" width="80"></p>
