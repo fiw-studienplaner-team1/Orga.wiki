@@ -7,7 +7,7 @@
 | **Board** | [Sprint 2 auf dem Board](https://github.com/orgs/fiw-studienplaner-team1/projects/2/views/1?filterQuery=sprint%3A%22Sprint+2%22) |
 
 ## Sprintziel
-> Ein Satz: Was soll am Ende des Sprints funktionieren / erreicht sein?
+Am Ende des Sprints haben wir uns mit den Grundlagen für das Backend (ER-Modell, erste API-Endpunkte...) auseiandergesetzt,  es teilweise implementiert und die Datenbank mit Strukturentwurf angelegt. 
 
 ## Kapazität
 - Abwesenheiten: [Miro – Abwesenheiten](LINK)
