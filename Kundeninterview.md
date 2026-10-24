@@ -1,6 +1,6 @@
 # Ergebnisse des Kundeninterviews
 
-> **Stand:** 16.10.2026 · **Verantwortlich:** Protokollführende
+> **Stand:** 16.10.2026 · **Verantwortlich:** Janina
 
 ## Kundeninterview am 15.10.2026, 10:00–10:45 Uhr
 
@@ -8,7 +8,7 @@
 |---|---|
 | **Teilnehmende Profs** | Prof. Dr. H. Mihaljevic (online), Prof. Dr. J. Freiheit (vor Ort) |
 | **Teilnehmende Studentinnen** | Anna Stepper, Brenda Ngapinsi, Elwira Karlin, Jessica Stolzenburg, Janina Mitwalli, Kassandra Rexin, Lucija Pöhlmann |
-| **Protokoll** | Janina Mitwalli |
+| **Protokoll** | Janina |
 
 ---
 
