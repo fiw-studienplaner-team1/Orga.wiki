@@ -17,7 +17,7 @@ Die automatische Liste „Pages“ ist alphabetisch sortiert. Zum Navigieren nut
 
 1. Oben rechts auf **New Page** klicken
 2. Titel nach unseren Konventionen vergeben (siehe unten)
-3. Bei Sprint- oder Meeting-Seiten den Inhalt aus der passenden Vorlage kopieren
+3. Bei Sprint- oder Meeting-Seiten den Inhalt aus der passenden Vorlage kopieren ([Sprint](https://github.com/fiw-studienplaner-team1/Orga/wiki/Vorlage-%E2%80%93-Sprint), [Protokoll](https://github.com/fiw-studienplaner-team1/Orga/wiki/Vorlage-%E2%80%93-Agenda-&-Protokoll))
 4. Speichern
 5. **Die Seite in die Sidebar eintragen**, sonst findet sie niemand
 
