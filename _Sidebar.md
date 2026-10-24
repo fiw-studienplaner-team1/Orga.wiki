@@ -4,7 +4,7 @@
 - [Team-Vereinbarungen](Team-Vereinbarungen)
 - [[Entwicklungsumgebungen]]
 - [Scrum Ablauf](Scrum-Ablauf)
-- [Planning Poker[Planning Poker]]
+- [[Planning Poker]]
 - [Definition of Done and Ready](Definition-of-Done-and-Ready)
 - [Entscheidungslog](Entscheidungslog)
 - [Glossar](Glossar)
