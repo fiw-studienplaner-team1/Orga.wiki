@@ -1,4 +1,4 @@
-# Interview-Ergebnisse
+# Ergebnisse des Kundeninterviews
 
 > **Stand:** 16.10.2026 · **Verantwortlich:** Protokollführende
 
