@@ -32,7 +32,7 @@
 - [[Qualitätsanforderungen]]
 - [[FIW‐StuPo und Modulliste]]<br>
   - [[Module und ihre Abhängigkeiten]]
-- [Interview-Ergebnisse](Interview-Ergebnisse)
+- [Kundeninterview](Interview-Ergebnisse)
 - [Prototyp](Prototyp)
 
 
