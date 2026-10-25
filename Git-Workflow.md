@@ -8,7 +8,7 @@ Zum Üben gibt es die [[Git-Übung]].
 ---
  
 ## Unsere Grundregel
-Nie direkt auf `main` arbeiten! <br>
+Nie direkt auf `main` arbeiten oder committen!! <br>
 Immer: **pull → Branch → Commit → Push → Pull Request → Review → Merge**
  
 ---
