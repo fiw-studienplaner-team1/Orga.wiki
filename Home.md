@@ -8,8 +8,8 @@ Semesterprojekt Wintersemester 2026/27.
 </div>
 
 > [!Note]
-> **Aktueller Sprint:** [Sprint 1](Sprint-1) · bis 22.10.2026<br>
-> **Sprintziel:** Grundlagen für das gemeinsame Zusammenarbeiten schaffen, sowohl technisch als auch im Team, und mit der Anforderungsanalyse anfangen.<br>
+> **Aktueller Sprint:** [Sprint 2](Sprint-2) · bis 11.11.2026<br>
+> **Sprintziel:** Am Ende des Sprints haben wir uns mit den Grundlagen für das Backend (ER-Modell, erste API-Endpunkte...) auseiandergesetzt,  es teilweise implementiert und die Datenbank mit Strukturentwurf angelegt.<br>
 > [Hier klicken für das Board des aktuellen Sprints](https://github.com/orgs/fiw-studienplaner-team1/projects/2/views/1?filterQuery=sprint%3A%40current)<br>
 
 <div align="center">
