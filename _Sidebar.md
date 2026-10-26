@@ -48,7 +48,6 @@
   - [[18.10.26 Online-Meeting]]
   - [[22.10.26 Review]]
   - [[22.10.26 Retrospektive]]
-  - [[22.10.26 Daily und Refinement]]
 - [Sprint 2](Sprint-2)
   - [[22.10.26 Sprint Planning]]
   - [[25.10.26 Online-Meeting]]
