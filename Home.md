@@ -20,7 +20,7 @@ Semesterprojekt Wintersemester 2026/27.
       <p align="center"><img src="https://github.com/annaakosuastepper-del.png" width="80"></p>
       <b><a href="Notizen-–-Anna">Anna</a></b><br>
       <sub>Scrum Masterin<br><a href="https://github.com/annaakosuastepper-del">@annaakosuastepper-del</a></sub><br><br>
-      <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
+      <sub><b>Frag mich zu:</b><br>Frontend, Java<br><br><b>Mag gerne:</b><br>Flammkuchen :P</sub>
     </td>
     <td align="left" valign="top" width="180">
       <p align="center"><img src="https://github.com/bngapinsi.png" width="80"></p>
