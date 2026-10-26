@@ -2,19 +2,17 @@
 
 | | |
 |---|---|
-| **Zeitraum** | TT.MM. – TT.MM.JJJJ |
-| **Review** | TT.MM.JJJJ |
+| **Zeitraum** | 22.10. – 11.11.2026 |
+| **Review** | 11.11.2026 |
 | **Board** | [Sprint 2 auf dem Board](https://github.com/orgs/fiw-studienplaner-team1/projects/2/views/1?filterQuery=sprint%3A%22Sprint+2%22) |
 
 ## Sprintziel
 Am Ende des Sprints haben wir uns mit den Grundlagen für das Backend (ER-Modell, erste API-Endpunkte...) auseiandergesetzt,  es teilweise implementiert und die Datenbank mit Strukturentwurf angelegt. 
 
 ## Kapazität
-- Abwesenheiten: [Miro – Abwesenheiten](LINK)
-- Besonderheiten (Klausuren, Feiertage, …):
+- Abwesenheiten: [Miro – Abwesenheiten](https://miro.com/app/board/uXjVEcLIv_c=/?moveToWidget=3458764686688182265&cot=14)
+- Besonderheiten (Klausuren, Feiertage, …): keine
 
-## Meetings
-- [TT.MM. Agenda & Protokoll](LINK)
 
 ## Daily-Notizen / Blocker
 | Datum | Wer | Blocker / Notiz | Gelöst? |
