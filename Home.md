@@ -112,6 +112,7 @@ Wer nicht kann, trägt sich bitte unter [Abwesenheiten](https://miro.com/app/boa
 | **Element** (Matrix) | Kommunikation im Team | [Matrix Element](https://matrix.to/#/!xzRwissePyHtt9GwrGxL1cJHkCVppAtAM9XRWqhdXOc?via=gointern.f4.htw-berlin.de&via=matrix.org) |
 | **Meet** | Online-Meetings | [Meet]() |
 | **Moodle** | Kurs | [Moodle](https://moodle.htw-berlin.de/course/view.php?id=61721) |
+| **Planning Poker** | Schätzen | [Poker](https://planningpoker.consileon.de/room/Team%201) |
 
 > [!IMPORTANT]
 > Dokumente gehören ins Wiki, nicht in den Chat.
