@@ -1,20 +1,23 @@
-> Stand: 15.10.2026 · verantwortlich: Anna · beschlossen am 15.10.2026
+# Definition of Ready und Definition of Done
 
-# Definition of Done (intern)
+## Definition of Ready (DoR)
+Eine User Story darf erst ins Sprint Backlog, wenn alle Punkte erfüllt sind:
 
-Die Checkliste dafür, wann eine User Story wirklich **fertig** ist. Nur Stories, die alle Punkte erfüllen, dürfen nach **„Ready for Review“** und im Sprint-Review gezeigt werden.
+- [ ] User Story im Format „Als … möchte ich …, um …“
+- [ ] Akzeptanzkriterien sind formuliert und stehen in der Beschreibung
+- [ ] Klein genug für einen Sprint
+- [ ] Keine blockierenden offenen Fragen
 
-## Checkliste
-- [ ] Alle **Akzeptanzkriterien** sind erfüllt (Tasks erledigt)
-- [ ] **Code-Review** nach dem Vier-Augen-Prinzip: mindestens eine andere Person hat den Pull Request geprüft
-- [ ] Der Code hat **keine bekannten Fehler**
-- [ ] Der Code ist erfolgreich auf `main` **gemergt**
-- [ ] Die Story steht auf dem Board in **„Ready for Review“**
+## Definition of Done (DoD)
+Eine User Story ist fertig, wenn alle Punkte erfüllt sind:
 
-> Nach **„Done“** verschieben nur die Betreuenden, gemeinsam mit uns im Review.
-Später
-- [ ] **Tests** sind geschrieben und laufen durch (grün)
-- [ ] Die **Pipeline** läuft erfolgreich durch
-- [ ] **JavaDoc**-Kommentare sind vorhanden 
+- [ ] Alle Akzeptanzkriterien sind erfüllt (Tasks erledigt)
+- [ ] Code-Review nach dem Vier-Augen-Prinzip: Mindestens eine andere Person hat den Pull Request geprüft
+- [ ] Der Code hat keine bekannten Fehler.
+- [ ] Der Code ist erfolgreich auf main gemergt.
+- [ ] Die Story steht auf dem Board in „Ready for Review“.
 
-Siehe auch: [[Team-Vereinbarungen]] · [[Git-Workflow]]
+> Nach „Done“ verschieben nur die Betreuenden, im Review.
+
+---
+Siehe auch: [[Scrum Ablauf]] · [[Team-Vereinbarungen]] · [[Fragen an die Betreuenden]]
