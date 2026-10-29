@@ -52,7 +52,7 @@
 - [Sprint 2](Sprint-2)
   - [[22.10.26 Sprint Planning]]
   - [[25.10.26 Online-Meeting]]
-  - [[29.10.26 Agenda]]
+  - [[29.10.26 Agenda & Protokoll]]
   - [[Fragen an die Betreuenden]]
 
 
