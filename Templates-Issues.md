@@ -3,7 +3,7 @@
 ### US: 
 Als XXX möchte ich ....., um ....
 
-#### Akzeptanzkriterien:
+#### AK:
 <---! eine Liste der Kriterien !---->
 
 ### Definition of Ready (DoR):
