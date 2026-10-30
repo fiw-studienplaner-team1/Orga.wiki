@@ -1,9 +1,10 @@
 ## User Story: 
 
-### US: Als User möchte ich .....
+### US: 
+Als User möchte ich .....
 
 #### Akzeptanzkriterien:
-
+<---! eine Liste der Kriterien !---->
 
 ### Definition of Ready (DoR):
 
