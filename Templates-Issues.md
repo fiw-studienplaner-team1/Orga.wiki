@@ -25,3 +25,6 @@ Als XXX möchte ich ....., um ....
 - [ ] Der Code hat keine bekannten Fehler
 - [ ] Der Code ist erfolgreich auf `main` gemergt
 - [ ] Die Story steht auf dem Board in „Ready for Review"
+
+### Ergebnis: 
+<---! Link oder Beschreibung !--->
