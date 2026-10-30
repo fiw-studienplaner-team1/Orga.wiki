@@ -1,12 +1,11 @@
 ## User Story: 
 
-### US: 
+### US: Als User möchte ich .....
 
 #### Akzeptanzkriterien:
 
 
-### Definition of Ready (DoR)
-Eine User Story darf erst ins Sprint Backlog, wenn alle Punkte erfüllt sind:
+### Definition of Ready (DoR):
 
 - [ ] User Story im Format „Als … möchte ich …, um …"
 - [ ] Akzeptanzkriterien sind formuliert, testbar und stehen in der Beschreibung
