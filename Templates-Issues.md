@@ -1,7 +1,7 @@
 ## User Story: 
 
 ### US: 
-Als User möchte ich .....
+Als XXX möchte ich ....., um ....
 
 #### Akzeptanzkriterien:
 <---! eine Liste der Kriterien !---->
