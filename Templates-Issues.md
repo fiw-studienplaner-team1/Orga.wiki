@@ -1,4 +1,6 @@
-## User Story: 
+## User Story
+***
+
 
 ### US: 
 Als XXX möchte ich ....., um ....
