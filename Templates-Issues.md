@@ -28,3 +28,24 @@ Als XXX möchte ich ....., um ....
 
 ### Ergebnis: 
 <---! Link oder Beschreibung !--->
+
+
+## Task: 
+***
+
+## Beschreibung
+<!-- Was soll gemacht werden und wozu? 1–2 Sätze. -->
+
+Gehört zu: #<Nummer> (<Titel der User Story>)
+
+## Teilschritte
+- [ ] 
+- [ ] 
+- [ ] 
+
+## DoD
+- [ ] Alle Teilschritte sind erledigt
+- [ ] Das Ergebnis ist im Task hinterlegt (Link / Artifact)
+
+## Ergebnis
+<!-- Link zum Ergebnis, z. B. Figma-Prototyp, Pull Request, Wiki-Seite -->
