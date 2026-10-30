@@ -3,10 +3,10 @@
 ### US: 
 Als XXX möchte ich ....., um ....
 
-#### AK:
+### AK:
 <---! eine Liste der Kriterien !---->
 
-#### Definition of Ready (DoR):
+### Definition of Ready (DoR):
 
 - [ ] User Story im Format „Als … möchte ich …, um …"
 - [ ] Akzeptanzkriterien sind formuliert, testbar und stehen in der Beschreibung
