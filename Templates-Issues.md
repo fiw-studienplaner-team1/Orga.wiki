@@ -67,7 +67,7 @@ Gehört zu: #<Nummer> (<Titel der User Story>)
 
 ***
 
-Epic
+## Epic
 ***
 
 **Titel:** E: <--! Name des Epics !--->
