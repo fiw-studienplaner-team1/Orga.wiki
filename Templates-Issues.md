@@ -32,7 +32,7 @@ Als XXX möchte ich ....., um ....
 - [ ] Die Story steht auf dem Board in „Ready for Review"
 
 ### Ergebnis
-<!-- Link zum Ergebnis, z. B. Figma-Prototyp, Pull Request, Wiki-Seite -->
+<!-- Link zum Ergebnis, z. B. Figma-Prototyp, Pull Request, Wiki-Seite !-->
 
 
 
@@ -45,19 +45,19 @@ Als XXX möchte ich ....., um ....
 
 **Titel:** T: <--!Name der Task!--->
 
-## Beschreibung
+### Beschreibung
 <!-- Was soll gemacht werden und wozu? 1–2 Sätze. -->
 
 Gehört zu: #<Nummer> (<Titel der User Story>)
 
-## Teilschritte
+### Teilschritte
 - [ ] 
 - [ ] 
 - [ ] 
 
-## DoD
+### DoD
 - [ ] Alle Teilschritte sind erledigt
 - [ ] Das Ergebnis ist im Task hinterlegt (Link / Artifact)
 
-## Ergebnis
+### Ergebnis
 <!-- Link zum Ergebnis, z. B. Figma-Prototyp, Pull Request, Wiki-Seite -->
