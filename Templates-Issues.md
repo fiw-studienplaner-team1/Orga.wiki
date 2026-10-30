@@ -16,7 +16,6 @@ Als XXX möchte ich ....., um ....
 - [ ] Keine blockierenden offenen Fragen und Abhängigkeiten
 
 ### Definition of Done (DoD)
-Eine User Story ist fertig, wenn alle Punkte erfüllt sind:
 
 - [ ] Alle Akzeptanzkriterien sind erfüllt (Tasks erledigt)
 - [ ] Alle Tests, die wir geschrieben haben, laufen erfolgreich durch
