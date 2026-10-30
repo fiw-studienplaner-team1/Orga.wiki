@@ -1,7 +1,7 @@
 ## User Story
 ***
 
-**Titel:** US: <Name der User Story>
+**Titel:** US: <---!Name der User Story!--->
 
 ### US: 
 Als XXX möchte ich ....., um ....
@@ -39,7 +39,7 @@ Als XXX möchte ich ....., um ....
 ## Task: 
 ***
 
-**Titel:** US: <Name der User Story>
+**Titel:** T: <--!Name der Task!--->
 
 ## Beschreibung
 <!-- Was soll gemacht werden und wozu? 1–2 Sätze. -->
