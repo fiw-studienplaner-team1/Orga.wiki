@@ -12,7 +12,6 @@ Als XXX möchte ich ....., um ....
 - [ ] 
 - [ ] 
 - [ ] 
-....
 
 ### Definition of Ready (DoR):
 
