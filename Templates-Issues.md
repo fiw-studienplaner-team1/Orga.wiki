@@ -4,10 +4,15 @@
 **Titel:** US: <---!Name der User Story!--->
 
 ### US: 
+
 Als XXX möchte ich ....., um ....
 
 ### AK:
-<---! eine Liste der Kriterien !---->
+
+- [ ] 
+- [ ] 
+- [ ] 
+....
 
 ### Definition of Ready (DoR):
 
@@ -27,8 +32,8 @@ Als XXX möchte ich ....., um ....
 - [ ] Der Code ist erfolgreich auf `main` gemergt
 - [ ] Die Story steht auf dem Board in „Ready for Review"
 
-### Ergebnis: 
-<---! Link oder Beschreibung !--->
+### Ergebnis
+<!-- Link zum Ergebnis, z. B. Figma-Prototyp, Pull Request, Wiki-Seite -->
 
 
 
