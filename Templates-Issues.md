@@ -61,3 +61,22 @@ Gehört zu: #<Nummer> (<Titel der User Story>)
 
 ### Ergebnis
 <!-- Link zum Ergebnis, z. B. Figma-Prototyp, Pull Request, Wiki-Seite -->
+
+
+
+
+***
+
+Epic
+***
+
+**Titel:** E: <--! Name des Epics !--->
+
+### Beschreibung
+<!-- Worum geht es in diesem Epic und wozu? 2–3 Sätze. -->
+
+### Mögliche Teilthemen
+<!-- Später als User Stories (Sub-Issues) anlegen -->
+- [ ] 
+- [ ] 
+- [ ]
