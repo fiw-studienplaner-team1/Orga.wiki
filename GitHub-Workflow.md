@@ -153,7 +153,6 @@ Beispiel:
 | fix: Bug behoben | fix: ECTS-Berechnung ignoriert nicht bestandene Module      |
 | feat: Aenderungen | feat: Registrierungsformular mit Pflichtfeldern hinzugefuegt |
 
-
 - Die Qualität der Commits fließt in die Note ein.
 - Auch in Commit-Nachrichten keine Umlaute und kein ß
 - Die Beschreibung enthält ein Verb und sagt besser, **warum** etwas geändert wurde, als **wie**.
@@ -162,7 +161,7 @@ Beispiel:
 - `git commit --amend` ersetzt den letzten Commit (z. B. Datei vergessen). Nur **vor** dem Push verwenden.
 
 
-## 🆕 Branch vor dem PR aktualisieren (Rebase)
+## Branch vor dem PR aktualisieren (Rebase)
 
 Bevor ein Branch gepusht und als PR eingereicht wird, bringen wir ihn auf den aktuellen Stand von main. So bleibt die Historie linear, Konflikte löst du in deinem eigenen Branch, und der Merge nach main wird ein Fast-Forward-Merge.
 
@@ -176,7 +175,7 @@ Hinweise:
 
 - Ein Rebase erzeugt neue Commits. Deshalb braucht der Push `--force-with-lease`, der nur die Commits **deines Feature-Branches** überschreibt. Der Branch wird nach dem Merge ohnehin gelöscht.
 - `--force-with-lease` schützt dich: Wird der Push abgelehnt, hat sich main seit deinem letzten `git fetch` verändert. Dann wieder bei Schritt 2 beginnen.
-- Rebase nur auf dem eigenen Feature-Branch, nie auf main.
+- Rebase nur auf dem eigenen Feature-Branch, nie auf main (rebase <Branch> onto <main>).
 
 | Variante | Wann |
 |---|---|
