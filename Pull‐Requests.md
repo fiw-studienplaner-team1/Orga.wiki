@@ -79,7 +79,7 @@ Vor dem Push lokal prüfen, dass die Anwendung startet und die Tests durchlaufen
    - Was soll die Reviewerin besonders prüfen oder testen?
 4. Rechts bei **Reviewers** eine **andere von uns** auswählen.
 5. **Create pull request** klicken.
-6. Setze den `Status` des Issues im Board manuell auf `In review`.
+6. Die Reviewerin setzt den `Status` des Issues im Board manuell auf `In review`.
 
 > [!IMPORTANT]
 > Ohne `Closes #N` in der PR-Beschreibung (oder in einem Commit, der nach `main` gelangt) bleibt das Issue nach dem Merge offen und das Board zeigt einen falschen Stand.
@@ -118,11 +118,15 @@ Bei **Request changes** arbeitet die Autorin die Kommentare der Reviewerin ein, 
 ## 6. Mergen
 
 Sobald der PR freigegeben ist, mergt die **Autorin** ihren eigenen PR:
-1. Unten im PR **Squash and merge** → **Confirm**. So entsteht pro Sub-Issue ein sauberer Commit auf `main`.
+1. Unten im PR **merge** → **Confirm**. 
+> [!NOTE]
+> Wir müssen noch prüfen, ob wir squash + merge nutzen möchten. Dadurch werden die Commits übersichtlicher gehalten. Es entsteht pro Sub-Issue ein Commit auf `main`.
 2. Anschließend **Delete branch** klicken.
-3. GitHub schließt das Issue automatisch (`Closes #N`) und der Board-Status springt auf `Done`.
+3. GitHub schließt das Issue automatisch (`Closes #N`) und der Board-Status springt auf `Ready for Review`.
+> [!NOTE]
+> Haben wir eingestellt, dass es auf "Ready for Review" springt?
 
-Wenn alle Sub-Issues einer User Story erledigt sind, schließt die Person, die das letzte Sub-Issue erledigt hat, die **Story** manuell. Das geschieht nicht automatisch.
+Wenn alle Sub-Issues einer User Story erledigt sind, schließt die Person, die das letzte Sub-Issue erledigt hat, die **Story** manuell. Das geschieht nicht automatisch. Dafür die User Story in "Ready for Review" ziehen. 
 
 ---
 
@@ -170,10 +174,10 @@ Die IDEs helfen dabei (IntelliJ: **Git → Resolve Conflicts**, VS Code: **Accep
 - Ein Sub-Issue entspricht einem Branch und einem PR.
 - Jeder PR braucht mindestens **eine Freigabe** von einer anderen Person.
 - Jeder PR enthält `Closes #N`.
-- Gemergt wird per **Squash and merge**, danach wird der Branch gelöscht.
-- Die Status `In progress` und `In review` setzt jede Person selbst.
+- Gemergt wird per **merge**, danach wird der Branch von der Autorin gelöscht.
+- Die Status `In progress` setzt die Autorin und `In review` die Reviewerin selbst.
 - Commits erfolgen mit der HTW-E-Mail.
 
 ---
 
-Siehe auch: [[GitHub-Workflow]] · [[Definition of Done]] · [[Git-Übung]]
+Siehe auch: [[Git und GitHub Workflow]] · [[Definition of Done and Ready]] · [[Git-Übung]]
