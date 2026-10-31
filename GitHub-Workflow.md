@@ -8,12 +8,28 @@ Zum Üben gibt es die [Git-Übung](https://github.com/fiw-studienplaner-team1/Or
 
 Grundlage sind die verbindlichen Anforderungen zu git/GitHub Project Boards in Moodle sowie die SWE2-Seiten [Git](https://freiheit.f4.htw-berlin.de/swe2/git/) und [Best Practices Git](https://freiheit.f4.htw-berlin.de/swe2/bestpracticesgit/).
 
-## Unsere Grundregel
+## Unsere Grundregeln
 
 Nie direkt auf main arbeiten oder committen!!
 Direkte Commits auf main sind nicht erlaubt, main nur über Pull Requests ändern. In GitHub sollte main dafür geschützt sein (Branch protection: nur Pull Requests).
 
 Immer: Issue → Branch aus dem Issue erzeugen → Commits → `git fetch` + `git rebase origin/main` → Push → Pull Request → Review → Merge
+
+**Sprache**
+
+| Wo | Sprache |
+|---|---|
+| Code (Variablen, Methoden, Klassen) | Englisch |
+| Commit-Nachrichten | Deutsch |
+
+**Keine Umlaute und kein ß, nirgendwo.** Gilt für Code, Kommentare, Dateinamen, Commit-Nachrichten, Titel von Issues (US/T) und Pull Requests sowie Branch-Namen. Ersatz:
+
+| Statt | Schreiben |
+|---|---|
+| ä / Ä | ae / Ae |
+| ö / Ö | oe / Oe |
+| ü / Ü | ue / Ue |
+| ß | ss |
 
 ## Die wichtigsten Begriffe
 
@@ -72,6 +88,7 @@ Die E-Mail muss außerdem in deinem GitHub-Konto hinterlegt sein: GitHub → Set
 | Task | `T: …` | Sub-Issue genau einer User Story, optional |
 
 - US-Titel: kurze Beschreibung der Funktion, z. B. „Registrierungsformular erstellen". Das „Als … möchte ich …" gehört in die Beschreibung. Task-Titel: die konkrete Aufgabe.
+- **Titel von User Stories und Tasks ohne Umlaute und ß **
 - Die Präfixe unterscheiden nur die Arbeitstypen, die Hierarchie entsteht über Parent/Sub-Issue. Keine eigenen Nummern wie „US 1.2" oder „T3".
 - Epics und Tasks beginnen nicht mit `US`. Tasks gehören direkt unter eine User Story, keine weitere Verschachtelung.
 - Maximal 10 Tasks pro User Story. Bei mehr Arbeit Tasks zusammenfassen oder die Story schneiden.
@@ -102,6 +119,7 @@ Ein Branch ist eine eigene Kopie des Codes, in der du an einer Aufgabe arbeitest
 - Branches gibt es für User Stories oder Tasks.
 - Erzeugen: Issue öffnen → rechts unter **Development** → **Create a branch** (oder der entsprechende Button im Project Board).
 - GitHub setzt den Namen aus Issue-Nummer und Titel zusammen, z. B. `34-registrierungsformular-erstellen`. **Nicht anpassen.**
+- ** Issue-Titel enthalten keine Umlaute und kein ß ** , sonst haben wir sie im Branch-Namen und dürfen ihn nicht ändern.
 - Vorteil: Issue und Branch sind verlinkt. Wird der PR gemergt, schließt sich das Issue automatisch.
 - Danach lokal:
 
@@ -133,23 +151,16 @@ Beispiel:
 | eher schlecht    | besser                                                      |
 -- | --
 | fix: Bug behoben | fix: ECTS-Berechnung ignoriert nicht bestandene Module      |
-| feat: Änderungen | feat: Registrierungsformular mit Pflichtfeldern hinzugefügt |
+| feat: Aenderungen | feat: Registrierungsformular mit Pflichtfeldern hinzugefuegt |
 
 
 - Die Qualität der Commits fließt in die Note ein.
+- Auch in Commit-Nachrichten keine Umlaute und kein ß
 - Die Beschreibung enthält ein Verb und sagt besser, **warum** etwas geändert wurde, als **wie**.
 - Commits sind klein genug, um den Fortschritt nachzuvollziehen, und nur auf **lauffähigen** Ständen (z. B. nach einer Änderung an der pom.xml erst committen, wenn das Projekt wieder startet).
 - Ausführlichere Nachricht: `git commit` ohne `-m` (Betreff, Leerzeile, Text). Die Dozierenden bevorzugen Commits im Terminal, die IDE geht aber auch.
 - `git commit --amend` ersetzt den letzten Commit (z. B. Datei vergessen). Nur **vor** dem Push verwenden.
 
-## Sprache im Code und in Commits
-
-| Wo | Sprache |
-|---|---|
-| Code (Variablen, Methoden, Klassen) | Englisch |
-| Commit-Nachrichten | Deutsch |
-
-Hauptsache: alle machen es gleich.
 
 ## 🆕 Branch vor dem PR aktualisieren (Rebase)
 
