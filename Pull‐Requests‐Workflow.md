@@ -129,14 +129,16 @@ Sobald der PR freigegeben ist, mergt die **Autorin** ihren eigenen PR. Vorher pr
 - [ ] Der PR zeigt keinen Konflikt mit `main` an.
 
 Dann:
-1. Unten im PR **Squash and merge** → **Confirm**. Es entsteht pro Sub-Issue ein Commit auf `main`.
+1. Unten im PR **Merge** → **Confirm**. 
+> [!NOTE] 
+> Prüfen ob wir squash+merge nutzen möchten. So entsteht pro Sub-Issue ein Commit auf `main`.
 2. **Delete branch** klicken.
 3. GitHub schließt das Issue automatisch (`Closes #N`), der Board-Status wechselt auf `Done`.
 
 Wenn alle Sub-Issues einer User Story erledigt sind, schließt die Person, die das letzte Sub-Issue erledigt hat, die **Story** manuell. Das geschieht nicht automatisch.
 
 > [!NOTE]
-> Merge-Art: Wir nutzen Squash and merge. Stelle sicher, dass deine HTW-E-Mail in deinem GitHub-Konto hinterlegt ist, damit der Commit dir zugeordnet wird.
+> Merge-Art: Wir nutzen Merge. Stelle sicher, dass deine HTW-E-Mail in deinem GitHub-Konto hinterlegt ist, damit der Commit dir zugeordnet wird.
 
 ---
 
