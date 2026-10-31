@@ -94,37 +94,49 @@ Vor dem Push lokal prüfen, dass die Anwendung startet und die Tests durchlaufen
 
 Reviewer:in zu sein heißt:
 1. Reiter **Pull requests** → den PR öffnen, bei dem du als Reviewer eingetragen bist.
-2. Reiter **Files changed** → Code lesen. Bei Fragen oder Verbesserungsvorschlägen auf eine Zeile klicken und kommentieren.
+2. Reiter **Files changed** → Code lesen. Bei Fragen oder Verbesserungen auf eine Zeile klicken und kommentieren.
 3. Prüfen:
-   - Erfüllt der Code die Akzeptanzkriterien des Issues?
-   - Ist er verständlich und folgt den Namenskonventionen?
+   - Sind alle Akzeptanzkriterien des Sub-Issues erfüllt?
+   - Ist der Code verständlich und folgt den Namenskonventionen?
    - Gibt es Tests für die neue Funktionalität?
-   - Stimmt er mit der [[Definition of Done]] überein?
+   - Stimmt er mit der [[Definition of Done and Ready]] überein?
 4. Oben rechts **Review changes** wählen:
    - **Approve**, wenn alles passt.
    - **Request changes**, wenn etwas geändert werden muss.
    - **Comment** für reine Anmerkungen.
 5. **Submit review** klicken.
 
-Bei **Request changes** arbeitet die Autorin die Kommentare der Reviewerin ein, pusht auf denselben Branch (`git push`) und fordert die Review erneut an. Der PR aktualisiert sich automatisch.
+**Kommentare kennzeichnen:**
+- `Muss:` muss vor dem Approve geändert werden.
+- `Vorschlag:` ist optional, die Autorin entscheidet.
+
+**Nach „Request changes“:**
+1. Die Autorin arbeitet die Kommentare ein, committet auf demselben Branch und pusht (`git push`).
+2. Sie antwortet auf jeden Kommentar (z. B. „erledigt“ oder mit Begründung).
+3. Sie klickt **Re-request review** (Kreispfeil neben dem Namen der Reviewerin).
+4. Die Reviewerin prüft die Änderungen, klickt **Resolve conversation** bei erledigten Threads und gibt dann **Approve**.
 
 > [!NOTE]
-> Wir reviewen zeitnah, möglichst innerhalb von ein, bis zwei Tagen. Ein offener PR blockiert das Sprint-Ziel. Die PR möglichst kein halten, damit sie sich schnell reviewen lassen.
+> Wir reviewen innerhalb von zwei Arbeitstagen. Ein offener PR blockiert das Sprint-Ziel. Halte deine PRs deshalb klein, dann lassen sie sich schneller reviewen.
 
 ---
 
 ## 6. Mergen
 
-Sobald der PR freigegeben ist, mergt die **Autorin** ihren eigenen PR:
-1. Unten im PR **merge** → **Confirm**. 
-> [!NOTE]
-> Wir müssen noch prüfen, ob wir squash + merge nutzen möchten. Dadurch werden die Commits übersichtlicher gehalten. Es entsteht pro Sub-Issue ein Commit auf `main`.
-2. Anschließend **Delete branch** klicken.
-3. GitHub schließt das Issue automatisch (`Closes #N`) und der Board-Status springt auf `Ready for Review`.
-> [!NOTE]
-> Haben wir eingestellt, dass es auf "Ready for Review" springt?
+Sobald der PR freigegeben ist, mergt die **Autorin** ihren eigenen PR. Vorher prüfen:
+- [ ] Mindestens ein Approve liegt vor.
+- [ ] Alle Threads sind aufgelöst.
+- [ ] Der PR zeigt keinen Konflikt mit `main` an.
 
-Wenn alle Sub-Issues einer User Story erledigt sind, schließt die Person, die das letzte Sub-Issue erledigt hat, die **Story** manuell. Das geschieht nicht automatisch. Dafür die User Story in "Ready for Review" ziehen. 
+Dann:
+1. Unten im PR **Squash and merge** → **Confirm**. Es entsteht pro Sub-Issue ein Commit auf `main`.
+2. **Delete branch** klicken.
+3. GitHub schließt das Issue automatisch (`Closes #N`), der Board-Status wechselt auf `Done`.
+
+Wenn alle Sub-Issues einer User Story erledigt sind, schließt die Person, die das letzte Sub-Issue erledigt hat, die **Story** manuell. Das geschieht nicht automatisch.
+
+> [!NOTE]
+> Merge-Art: Wir nutzen Squash and merge. Stelle sicher, dass deine HTW-E-Mail in deinem GitHub-Konto hinterlegt ist, damit der Commit dir zugeordnet wird.
 
 ---
 
