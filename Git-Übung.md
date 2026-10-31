@@ -9,10 +9,10 @@ In dieser Übung arbeiten alle im Übungs-Repository `git-uebung`. Jede Person l
 > [!IMPORTANT]
 > Git-Beteiligung zählt in die Bewertung. Commits, die nicht mit der HTW-E-Mail gemacht werden, werden niemandem zugeordnet.
  
-Begriffe, Befehle und Fehlerbehebung stehen im [[Git-Workflow]].
+Begriffe, Befehle und Fehlerbehebung stehen im [[GitHub-Workflow]].
  
 > [!TIP]
-> In der Übung sind Branch-Namen und Commit-Nachrichten bewusst vereinfacht. Im echten Projekt gelten die Regeln aus dem [[Git-Workflow]].
+> In der Übung sind Branch-Namen und Commit-Nachrichten bewusst vereinfacht. Im echten Projekt gelten die Regeln aus dem [[GitHub-Workflow]].
  
 ---
  
