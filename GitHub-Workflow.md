@@ -175,7 +175,7 @@ Hinweise:
 
 - Ein Rebase erzeugt neue Commits. Deshalb braucht der Push `--force-with-lease`, der nur die Commits **deines Feature-Branches** überschreibt. Der Branch wird nach dem Merge ohnehin gelöscht.
 - `--force-with-lease` schützt dich: Wird der Push abgelehnt, hat sich main seit deinem letzten `git fetch` verändert. Dann wieder bei Schritt 2 beginnen.
-- Rebase nur auf dem eigenen Feature-Branch, nie auf main (rebase <Branch> onto <main>).
+- Rebase nur auf dem eigenen Feature-Branch, nie auf main (rebase **Branch** onto **main**).
 
 | Variante | Wann |
 |---|---|
