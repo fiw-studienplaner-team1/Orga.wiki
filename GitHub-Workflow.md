@@ -190,21 +190,21 @@ Ein Pull Request (PR) ist die Anfrage, deinen Branch in main zu übernehmen. Bev
 Unsere Regeln:
 
 - Mindestens 1 Review durch eine andere Person vor dem Merge in main
-- 🆕 Die Prüfung ist dokumentiert (GitHub-Review-Funktion oder Kommentare). Ohne erfolgreiche Prüfung wird nicht gemergt, der PR geht zurück.
-- ✏️ ~~Wir mergen nur fertige User Stories~~ ✏️ Wir mergen nur fertige, lauffähige Tasks bzw. User Stories
-- 🆕 PR-Beschreibung: kurz sagen, was gemacht wurde, bei Bedarf Testhinweise
-- Im PR auf das Issue verweisen, z. B. Closes #12 (hier mit #, damit GitHub das Issue verknüpft). 🆕 Auch `Fixes #12` geht, zusätzlich ist die Verknüpfung über die Development-Seitenleiste sinnvoll.
-- 🆕 Im PR sind Reviewer **und** ein Assignee (Maintainer) eingetragen. Der Assignee führt den Merge durch.
-- Nach dem Merge den Branch löschen
+- Die Prüfung ist dokumentiert (GitHub-Review-Funktion oder Kommentare). Ohne erfolgreiche Prüfung wird nicht gemergt, der PR geht zurück.
+- Wir mergen nur fertige, lauffähige Tasks bzw. User Stories
+- PR-Beschreibung: kurz sagen, was gemacht wurde, bei Bedarf Testhinweise
+- Im PR auf das Issue verweisen, z. B. Closes #12 (hier mit #, damit GitHub das Issue verknüpft) oder `Fixes #12`, zusätzlich ist die Verknüpfung über die Development-Seitenleiste sinnvoll.
+- Im PR sind Reviewer **und** ein Assignee (Maintainer / Author) eingetragen. Der Assignee führt den Merge durch.
+- Nach dem Merge den remote Branch löschen, lokal Branch kann bestehen bleiben nach Bedarf
 
 ### So geht's auf GitHub
 
 PR erstellen
 
-1. 🆕 Zuerst Branch rebasen und pushen (siehe „Branch vor dem PR aktualisieren").
+1. Zuerst Branch rebasen und pushen (siehe „Branch vor dem PR aktualisieren").
 2. Nach dem Push das Repo im Browser öffnen. Oben erscheint ein gelber Hinweis mit deinem Branch → Compare & pull request.
-3. Titel und Beschreibung ausfüllen, in der Beschreibung Closes #<nr> eintragen.
-4. Rechts bei Reviewers auf das Zahnrad klicken und eine andere Person auswählen. 🆕 Bei Assignees die Person eintragen, die mergt.
+3. Titel und Beschreibung ausfüllen, in der Beschreibung Closes oder Fixes #<nr> eintragen.
+4. Rechts bei Reviewers auf das Zahnrad klicken und eine andere Person auswählen. Bei Assignees die Person eintragen, die mergt.
 5. Create pull request klicken.
 
 PR reviewen
@@ -215,9 +215,9 @@ PR reviewen
 
 PR mergen
 
-1. Sobald der PR freigegeben ist: unten Merge pull request → Confirm merge. 🆕 (durch den Assignee)
+1. Sobald der PR freigegeben ist: unten Merge pull request → Confirm merge. (durch den Assignee)
 2. Danach Delete branch.
-3. Lokal aktualisieren: git switch main → git pull.
+3. Lokal aktualisieren: `git switch main` → `git pull`.
 
 ## Code-Freeze vor Reviews
 
@@ -230,22 +230,22 @@ Unsere Regel: Ab Mittwoch, 18 Uhr vor jedem Review nichts mehr auf main.
 | Befehl | Was er macht |
 |---|---|
 | git clone <url> | Repo zum ersten Mal herunterladen |
-| ✏️ git pull | Neueste Änderungen holen und in den aktuellen Branch mergen (auf main nach jedem Merge) |
-| 🆕 git fetch | Alle Änderungen vom Remote holen, ohne lokale Branches zu ändern (immer vor dem Rebase) |
-| ✏️ ~~git switch -c B-US-12/feature-login~~ | ✏️ Branch kommt aus dem Issue (siehe „Branch-Namen"). Lokal dorthin wechseln: `git fetch origin`, dann `git switch <branch>` |
-| git switch <branch> | Zu einem bestehenden Branch wechseln |
+| git pull | Neueste Änderungen holen und in den aktuellen Branch mergen (auf main nach jedem Merge) |
+| git fetch origin | holt alle Änderungen vom Remote, ohne lokale Branches zu ändern (immer vor dem Rebase) (egal ob mit oder ohne origin, macht hier das selbe) |
+| `git switch <branch>` | lokal zu einem bestehenden Branch wechseln |
 | git branch | Zeigt, auf welchem Branch du bist |
 | git status | Zeigt, was geändert ist |
-| git add <datei> | Änderung vormerken |
-| git commit -m "feat: … (34)" | Zwischenstand speichern |
-| 🆕 git commit --amend | Letzten Commit ersetzen (nur vor dem Push) |
-| ✏️ ~~git merge main~~ | ✏️ **git rebase origin/main** — Branch auf den aktuellen Stand von main bringen |
-| 🆕 git rebase --continue | Rebase nach einem gelösten Konflikt fortsetzen |
-| ✏️ git push -u origin <branch> | Branch das erste Mal hochladen. `-u` merkt sich das Ziel, danach reicht `git push` bzw. `git pull`. ✏️ Nach einem Rebase: `git push --force-with-lease -u origin <branch>` |
-| 🆕 git restore --staged <datei> | Datei aus dem Staging nehmen |
-| 🆕 git restore <datei> | Lokale Änderungen an der Datei verwerfen (nicht rückgängig zu machen!) |
-| 🆕 git stash | Geänderte Dateien vorübergehend beiseitelegen |
-| git log --oneline | Liste der letzten Commits anzeigen. 🆕 `git log --graph` zeigt Branches und Merges |
+| git add . | alle Änderung im Projekt vormerken |
+| git commit -m "feat: … " | Zwischenstand speichern |
+| git commit --amend | Letzten Commit ersetzen (nur vor dem Push) |
+| git rebase origin/main | Branch auf den aktuellen Stand von main bringen |
+| git rebase --continue | Rebase nach einem gelösten Konflikt fortsetzen |
+| git push -u origin <branch> | Branch das erste Mal hochladen. `-u` merkt sich das Ziel, danach reicht `git push` bzw. `git pull`. |
+| `git push --force-with-lease -u origin <branch>` | push nach einem Rebase |
+| git restore --staged <datei> | Datei aus dem Staging nehmen |
+| `git restore <datei>` | Lokale Änderungen an der Datei verwerfen (nicht rückgängig zu machen!) |
+| git stash | Geänderte Dateien vorübergehend beiseitelegen |
+| git log --oneline | Liste der letzten Commits anzeigen. `git log --graph` zeigt Branches und Merges |
 
 Ohne Befehle: Alle IDEs können Git auch über Menüs:
 
@@ -255,10 +255,10 @@ Ohne Befehle: Alle IDEs können Git auch über Menüs:
 
 ## Merge-Konflikt lösen
 
-✏️ Konflikte lösen wir in **unserem Feature-Branch** beim Rebase, nicht in main.
+Konflikte lösen wir in **unserem Feature-Branch** beim Rebase, nicht in main.
 
-1. ✏️ `git fetch`
-2. ✏️ `git switch <dein-branch>` → `git rebase origin/main`
+1. `git fetch`
+2. `git switch <dein-branch>` → `git rebase origin/main`
 3. Git meldet CONFLICT in <datei>. In der Datei steht dann z. B.:
 
 ```
@@ -269,10 +269,10 @@ deine Version
 >>>>>>> dein Commit
 ```
 
-   ✏️ Achtung: ~~Oben (HEAD) steht deine Version, unten die aus main.~~ Beim Rebase ist es **vertauscht**: Oben (HEAD) steht der Stand aus main, unten dein Commit.
+Achtung: Oben (HEAD) steht der Stand aus main, unten dein Commit.
 4. Den Text von Hand so ändern, wie er sein soll, oder das Merge-Werkzeug der IDE nutzen (IntelliJ: Git → Resolve Conflicts · Eclipse: Team → Merge Tool · VS Code: Accept Current / Incoming / Both bzw. Resolve in Merge Editor)
 5. Alle <<<<<<<, =======, >>>>>>> müssen weg sein
-6. ✏️ ~~git add <datei> → git commit → git push~~ ✏️ `git add <datei>` → `git rebase --continue`. Wiederholen, bis alle Commits angewendet sind. Danach `git push --force-with-lease -u origin <branch>`
+6. `git add <datei>` → `git rebase --continue`. Wiederholen, bis alle Commits angewendet sind. Danach `git push --force-with-lease -u origin <branch>`
 
 Weniger Konflikte gibt es, wenn man:
 
