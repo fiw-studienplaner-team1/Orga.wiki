@@ -278,14 +278,15 @@ Weniger Konflikte gibt es, wenn man:
 
 - vor dem Arbeiten immer git pull macht
 - Branches klein und kurz hält
-- 🆕 regelmäßig `git fetch` + `git rebase origin/main` macht
+- regelmäßig `git fetch` + `git rebase origin/main` macht
 - vor dem Mergen im PR nachschaut, ob GitHub einen Konflikt anzeigt
 
-## 🆕 .gitignore
+## .gitignore
 
 - Generierte Dateien (z. B. `.class`, `target/`, `node_modules`, `.idea`) kommen **nie** ins Repo. Sie führen zu Konflikten, die man nicht lösen kann.
 - Spring Initializr und Angular CLI erzeugen eine sinnvolle `.gitignore` schon mit. Sonst z. B. über [gitignore.io](https://www.toptal.com/developers/gitignore/) generieren.
-- Vor jedem Commit mit `git status` prüfen, was committet wird. Aus Versehen hinzugefügt? In die `.gitignore` eintragen und mit `git rm --cached <datei>` aus dem Repo nehmen.
+- Vor jedem Commit mit `git status` prüfen, was committet wird. 
+ **Aus Versehen hinzugefügt?** In die `.gitignore` eintragen und mit `git rm --cached <datei>` aus dem Repo nehmen.
 
 ## Wenn etwas nicht klappt
 
