@@ -11,10 +11,9 @@ Zum Üben gibt es die [Git-Übung](https://github.com/fiw-studienplaner-team1/Or
 ## Unsere Grundregel
 
 Nie direkt auf main arbeiten oder committen!!
-🆕 Direkte Commits auf main sind nicht erlaubt, main nur über Pull Requests ändern. In GitHub sollte main dafür geschützt sein (Branch protection: nur Pull Requests).
+Direkte Commits auf main sind nicht erlaubt, main nur über Pull Requests ändern. In GitHub sollte main dafür geschützt sein (Branch protection: nur Pull Requests).
 
-✏️ ~~Immer: pull → Branch → Commit → Push → Pull Request → Review → Merge~~
-✏️ Immer: Issue → Branch aus dem Issue erzeugen → Commits → `git fetch` + `git rebase origin/main` → Push → Pull Request → Review → Merge
+Immer: Issue → Branch aus dem Issue erzeugen → Commits → `git fetch` + `git rebase origin/main` → Push → Pull Request → Review → Merge
 
 ## Die wichtigsten Begriffe
 
@@ -25,24 +24,24 @@ Nie direkt auf main arbeiten oder committen!!
 | Branch | Eine eigene Arbeitskopie. Du arbeitest auf deinem Branch, ohne main zu verändern. |
 | Commit | Ein gespeicherter Zwischenstand mit einer kurzen Beschreibung, was geändert wurde. |
 | Push | Deine Commits vom Laptop auf GitHub hochladen. |
-| ✏️ Pull | Die neuesten Änderungen der anderen von GitHub herunterladen **und in den aktuellen Branch mergen (= fetch + merge)**. |
-| 🆕 Fetch | Neueste Änderungen von GitHub herunterladen, ohne einen lokalen Branch zu verändern. |
-| 🆕 Rebase | Die Commits deines Branches werden neu auf den aktuellen Stand von main aufgesetzt (neue Commit-IDs). Die Historie bleibt linear, es entsteht kein Merge-Commit. |
+| Pull | Die neuesten Änderungen der anderen von GitHub herunterladen **und in den aktuellen Branch mergen (= fetch + merge)**. |
+| Fetch | Neueste Änderungen von GitHub herunterladen, ohne einen lokalen Branch zu verändern. |
+| Rebase | Die Commits deines Branches werden neu auf den aktuellen Stand von main aufgesetzt (neue Commit-IDs). Die Historie bleibt linear, es entsteht kein Merge-Commit. |
 | Pull Request (PR) | Auf GitHub die Bitte: „Bitte prüft meine Änderung und übernehmt sie in main." |
 | Merge | Einen Branch in main übernehmen. |
-| 🆕 Fast-Forward-Merge | Merge ohne Merge-Commit und ohne Konflikte. Möglich, wenn main seit der Abzweigung des Branches keine neuen Commits bekommen hat (z. B. nach einem Rebase). |
+| Fast-Forward-Merge | Merge ohne Merge-Commit und ohne Konflikte. Möglich, wenn main seit der Abzweigung des Branches keine neuen Commits bekommen hat (z. B. nach einem Rebase). |
 | Merge-Konflikt | Zwei Personen haben dieselbe Zeile unterschiedlich geändert. Git weiß nicht, welche Version gilt, und fragt nach. |
-| 🆕 Issue / User Story / Task | Issue = Eintrag im Board. User Story (`US:`) = Anforderung mit Akzeptanzkriterien. Task (`T:`) = Sub-Issue einer User Story. |
+| Issue / User Story / Task | Issue = Eintrag im Board. User Story (`US:`) = Anforderung mit Akzeptanzkriterien. Task (`T:`) = Sub-Issue einer User Story. |
 
-## 🆕 Repos und Project Board (Rahmen)
+## Repos und Project Board (Rahmen)
 
-- Pro Team gibt es genau ein GitHub Project (V2) und je ein Repo für Frontend und Backend (bei uns zusätzlich Orga). Die Dozierenden haben Zugriff auf alle Repos und das Project.
+- Pro Team gibt es genau ein GitHub Project und je ein Repo für Frontend und Backend (bei uns zusätzlich Orga). Die Dozierenden haben Zugriff auf alle Repos und das Project.
 - Links, GitHub-Handles und E-Mail-Adressen aller Teammitglieder gehen im 1. Sprint möglichst früh an die Dozierenden.
 
 ## Name und E-Mail einrichten (in jedem Repo)
 
 Commits müssen mit deinem echten Namen und der HTW-E-Mail gemacht werden, sonst werden sie nicht zugeordnet.
-🆕 Alle Commits entstehen mit der eigenen GitHub-Identität. `user.name` und `user.email` müssen auf allen Rechnern, die du benutzt, gleich konfiguriert sein.
+Alle Commits entstehen mit der eigenen GitHub-Identität. `user.name` und `user.email` müssen auf allen Rechnern, die du benutzt, gleich konfiguriert sein.
 
 Wir stellen das pro Repo ein (ohne --global), damit die HTW-E-Mail nicht auch für private Projekte gilt. Das heißt: nach jedem git clone einmal im Ordner des Repos ausführen:
 
@@ -81,7 +80,7 @@ Die E-Mail muss außerdem in deinem GitHub-Konto hinterlegt sein: GitHub → Set
 **Pflege**
 
 - Jede User Story hat klare, möglichst messbare Akzeptanzkriterien.
-- Jede User Story bekommt einen **Estimate** (XS–XXL oder Fibonacci 1, 2, 3, 5, 8, 13 = Story Points).
+- Jede User Story bekommt einen **Estimate** (Fibonacci 1, 2, 3, 5, 8, 13 = Story Points).
 - Jede geplante User Story wird selbst der passenden **Iteration** zugeordnet („Iteration 1", „Iteration 2", …). Nicht darauf verlassen, dass sie von einem Epic geerbt wird, und ganze Stories zuordnen, nicht nur Tasks.
 - Jede Person weist sich Aufgaben selbst zu (Assignee in der GitHub-UI), unter Berücksichtigung der gemeinsamen Priorisierung.
 
@@ -98,10 +97,7 @@ Die E-Mail muss außerdem in deinem GitHub-Konto hinterlegt sein: GitHub → Set
 
 Ein Branch ist eine eigene Kopie des Codes, in der du an einer Aufgabe arbeitest, ohne die Hauptversion (main) zu verändern. Wenn du fertig bist, wird dein Branch in main zusammengeführt (gemergt).
 
-✏️ ~~Die Namensregel zeigt sofort, wofür ein Branch da ist. Die Nummer verknüpft ihn mit der User Story auf dem Board.~~
-✏️ ~~B/F/O-US-<nr>/<typ>-<kurzbeschreibung> (B = Backend, F = Frontend, O = Orga; typ = feature, bug oder test), z. B. B/F/O-US-12/feature-login~~
-
-✏️ **Neue Regel: Branches werden immer direkt aus dem Issue erzeugt, und der Name wird nicht geändert.**
+**Neue Regel: Branches werden immer direkt aus dem Issue erzeugt, und der Name wird nicht geändert.**
 
 - Branches gibt es für User Stories oder Tasks.
 - Erzeugen: Issue öffnen → rechts unter **Development** → **Create a branch** (oder der entsprechende Button im Project Board).
@@ -289,7 +285,7 @@ Weniger Konflikte gibt es, wenn man:
 | Permission denied / 403 / Repository not found | Einladung in die Organisation noch nicht angenommen oder keine Write-Rechte. |
 | ✏️ rejected … (fetch first) / non-fast-forward | Auf GitHub gibt es neuere Änderungen. ✏️ ~~Erst git pull, dann wieder git push.~~ ✏️ Erst `git fetch` + `git rebase origin/main`, dann `git push --force-with-lease`. (Auf main/ohne Rebase: `git pull`, dann `git push`.) |
 | 🆕 `git push --force-with-lease` wird abgelehnt | main hat sich seit deinem letzten `git fetch` geändert. Nochmal `git fetch` + `git rebase origin/main`, dann erneut pushen. |
-| ✏️ Aus Versehen auf main committet | `git switch -c <branch-name>` legt einen Branch mit deinem Commit an. Dann diesen Branch pushen. ✏️ Im PR mit `Closes #<nr>` auf das Issue verweisen, da der Branch nicht aus dem Issue stammt. |
+| | ✏️ Aus Versehen auf main committet (noch nicht gepusht) | Branch aus dem Issue erzeugen (siehe „Branch-Namen"), `git fetch origin`, `git switch <issue-branch>`, dann den Commit mit `git cherry-pick <commit-id>` übernehmen. Danach `git switch main` und `git reset --hard origin/main`, damit main wieder sauber ist. Schon gepusht? Erst im Team klären. |
 | 🆕 Datei vergessen / Commit-Nachricht falsch (noch nicht gepusht) | `git add <datei>`, dann `git commit --amend`. Nach dem Push nicht mehr verwenden. |
 | 🆕 Datei versehentlich gestaged | `git restore --staged <datei>` |
 | Commit zählt auf GitHub nicht für mich | Im Repo git config user.email prüfen: Steht dort nicht die HTW-E-Mail, wurde sie für dieses Repo nicht eingestellt. Steht sie dort, ist sie nicht im GitHub-Konto hinterlegt: GitHub → Settings → Emails → Add email. |
