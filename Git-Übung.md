@@ -9,10 +9,10 @@ In dieser Übung arbeiten alle im Übungs-Repository `git-uebung`. Jede Person l
 > [!IMPORTANT]
 > Git-Beteiligung zählt in die Bewertung. Commits, die nicht mit der HTW-E-Mail gemacht werden, werden niemandem zugeordnet.
  
-Begriffe, Befehle und Fehlerbehebung stehen im [[GitHub-Workflow]].
+Begriffe, Befehle und Fehlerbehebung stehen im [[Git-und-GitHub-Workflow]].
  
 > [!TIP]
-> In der Übung sind Branch-Namen und Commit-Nachrichten bewusst vereinfacht. Im echten Projekt gelten die Regeln aus dem [[GitHub-Workflow]].
+> In der Übung sind Branch-Namen und Commit-Nachrichten bewusst vereinfacht. Im echten Projekt gelten die Regeln aus dem [[Git-und-GitHub-Workflow]].
  
 ---
  
@@ -82,7 +82,7 @@ git config user.email "vorname.nachname@student.htw-berlin.de"
 # Kontrolle:
 git config user.email
 ```
-Das muss in jedem Repo nach dem Klonen einmal gemacht werden, siehe [[GitHub-Workflow]]. Die E-Mail muss auch im GitHub-Konto hinterlegt sein.
+Das muss in jedem Repo nach dem Klonen einmal gemacht werden, siehe [[Git-und-GitHub-Workflow]]. Die E-Mail muss auch im GitHub-Konto hinterlegt sein.
  
 ### Schritt 5: Ordner in der IDE öffnen
  
@@ -283,4 +283,4 @@ Der PR von Person B zeigt jetzt keinen Konflikt mehr und kann wie gewohnt review
 - Vor dem Mergen einen Blick auf den PR werfen, ob GitHub einen Konflikt anzeigt.
 ---
  
-Siehe auch: [[GitHub-Workflow]] · [[Definition of Done]]
+Siehe auch: [[Git-und-GitHub-Workflow]] · [[Definition of Done]]
