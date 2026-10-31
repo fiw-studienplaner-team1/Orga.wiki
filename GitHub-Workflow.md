@@ -121,25 +121,26 @@ Ein Commit ist ein gespeicherter Zwischenstand deiner Arbeit mit einer kurzen Na
 | test: | Tests hinzugefügt oder geändert |
 | docs: | Dokumentation / README |
 | refactor: | Code aufgeräumt, ohne dass sich das Verhalten ändert (kein neues Feature, kein Bugfix) |
-| 🆕 chore: | keine Änderung an src- oder test-Dateien, z. B. Abhängigkeiten ergänzen, .gitignore anpassen |
-| 🆕 ops: | Infrastruktur, z. B. Deployment oder Testdatensätze |
-| 🆕 style: | Code-Formatierung oder Frontend-Style |
+| chore: | keine Änderung an src- oder test-Dateien, z. B. Abhängigkeiten ergänzen, .gitignore anpassen |
+| ops: | Infrastruktur, z. B. Deployment oder Testdatensätze |
+| style: | Code-Formatierung oder Frontend-Style |
 
 Unsere Regel:
 
-`<typ>: <was wurde gemacht> (<task-nr>)`
+`<typ>: <was wurde gemacht>`
 
-Beispiel: feat: Login-Formular hinzugefügt (34)
+Beispiel:
+| eher schlecht    | besser                                                      |
+-- | --
+| fix: Bug behoben | fix: ECTS-Berechnung ignoriert nicht bestandene Module      |
+| feat: Änderungen | feat: Registrierungsformular mit Pflichtfeldern hinzugefügt |
 
-- Die Task-Nummer schreiben wir ohne #.
+
 - Die Qualität der Commits fließt in die Note ein.
-- 🆕 Die Beschreibung enthält ein Verb und sagt besser, **warum** etwas geändert wurde, als **wie**.
-- 🆕 Commits sind klein genug, um den Fortschritt nachzuvollziehen, und nur auf **lauffähigen** Ständen (z. B. nach einer Änderung an der pom.xml erst committen, wenn das Projekt wieder startet).
-- 🆕 Ausführlichere Nachricht: `git commit` ohne `-m` (Betreff, Leerzeile, Text). Die Dozierenden bevorzugen Commits im Terminal, die IDE geht aber auch.
-- 🆕 `git commit --amend` ersetzt den letzten Commit (z. B. Datei vergessen). Nur **vor** dem Push verwenden.
-
-> [!IMPORTANT]
-> mit # wäre es besser. Wenn in der Commit-Nachricht (#34) steht, verknüpft GitHub den Commit mit Issue 34: Nach dem Push taucht er im Verlauf des Issues auf, und in der Commit-Ansicht ist die Nummer klickbar. Ohne # ist die 34 nur Text. Einen Haken gibt es aber: Issue-Nummern gelten pro Repo. #34 in einem Commit im backend-Repo verweist immer auf backend#34. Bei euch liegen Issues in backend, frontend und Orga, und jedes Repo zählt ab 1. Liegt der Task in einem anderen Repo als der Code, verlinkt #34 also das falsche Issue. Das ist schlimmer als gar kein Link. In dem Fall bräuchte man die volle Schreibweise, also fiw-studienplaner-team1/Orga#34. Solange Code-Tasks im selben Repo liegen wie der Code (Backend-Tasks in backend, Frontend-Tasks in frontend), funktioniert (#34) aber problemlos. Zwei Kleinigkeiten: Nur #34 verknüpft. Das Issue geschlossen wird erst durch Schlüsselwörter wie Closes #34. Das wollt ihr laut eurer Regel aber im PR haben, nicht im Commit, und das passt so. Wer einen Commit nachträglich ändert (amend/rebase) und erneut pusht, erzeugt einen zweiten Verweis im Issue-Verlauf. Das ist nur etwas Rauschen, kein echtes Problem.
+- Die Beschreibung enthält ein Verb und sagt besser, **warum** etwas geändert wurde, als **wie**.
+- Commits sind klein genug, um den Fortschritt nachzuvollziehen, und nur auf **lauffähigen** Ständen (z. B. nach einer Änderung an der pom.xml erst committen, wenn das Projekt wieder startet).
+- Ausführlichere Nachricht: `git commit` ohne `-m` (Betreff, Leerzeile, Text). Die Dozierenden bevorzugen Commits im Terminal, die IDE geht aber auch.
+- `git commit --amend` ersetzt den letzten Commit (z. B. Datei vergessen). Nur **vor** dem Push verwenden.
 
 ## Sprache im Code und in Commits
 
