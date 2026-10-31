@@ -1,7 +1,5 @@
 > Stand: 31.10.2026 · verantwortlich: Janina · beschlossen am XY.XY.2026
 
-# Pull-Request-Workflow
-
 So kommt Code bei uns von einem Issue nach `main`. Jede Änderung läuft über einen Pull Request (PR) und wird von mindestens einer anderen Person geprüft. Niemand pusht direkt auf `main`.
 
 Begriffe, Befehle und Fehlerbehebung stehen auf der Seite [[Git und GitHub Workflow]]. Die Qualitätskriterien findest du in der [[Definition of Done and Ready]].
