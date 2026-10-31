@@ -4,9 +4,9 @@
 
 Unsere Regeln für Branches, Commits und Pull Requests. Änderungen nur nach Teambeschluss.
 
-Zum Üben gibt es die Git-Übung.
+Zum Üben gibt es die [Git-Übung](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-Uebung).
 
-🆕 Grundlage sind die verbindlichen Anforderungen zu git/GitHub Project Boards sowie die SWE2-Seiten [Git](https://freiheit.f4.htw-berlin.de/swe2/git/) und [Best Practices Git](https://freiheit.f4.htw-berlin.de/swe2/bestpracticesgit/).
+🆕 Grundlage sind die verbindlichen Anforderungen zu git/GitHub Project Boards in Moodle sowie die SWE2-Seiten [Git](https://freiheit.f4.htw-berlin.de/swe2/git/) und [Best Practices Git](https://freiheit.f4.htw-berlin.de/swe2/bestpracticesgit/).
 
 ## Unsere Grundregel
 
