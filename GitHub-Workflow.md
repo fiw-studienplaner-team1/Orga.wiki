@@ -285,7 +285,7 @@ Weniger Konflikte gibt es, wenn man:
 
 - Generierte Dateien (z. B. `.class`, `target/`, `node_modules`, `.idea`) kommen **nie** ins Repo. Sie führen zu Konflikten, die man nicht lösen kann.
 - Spring Initializr und Angular CLI erzeugen eine sinnvolle `.gitignore` schon mit. Sonst z. B. über [gitignore.io](https://www.toptal.com/developers/gitignore/) generieren.
-- Vor jedem Commit mit `git status` prüfen, was committet wird. 
+- Vor jedem Commit mit `git status` prüfen, was committet wird. <br>
  **Aus Versehen hinzugefügt?** In die `.gitignore` eintragen und mit `git rm --cached <datei>` aus dem Repo nehmen.
 
 ## Wenn etwas nicht klappt
@@ -295,19 +295,17 @@ Weniger Konflikte gibt es, wenn man:
 | git wird nicht erkannt / command not found | Git installieren (git-scm.com) und Terminal bzw. IDE komplett neu starten. |
 | Author identity unknown | Name und E-Mail für dieses Repo einstellen, siehe Name und E-Mail einrichten. |
 | Permission denied / 403 / Repository not found | Einladung in die Organisation noch nicht angenommen oder keine Write-Rechte. |
-| ✏️ rejected … (fetch first) / non-fast-forward | Auf GitHub gibt es neuere Änderungen. ✏️ ~~Erst git pull, dann wieder git push.~~ ✏️ Erst `git fetch` + `git rebase origin/main`, dann `git push --force-with-lease`. (Auf main/ohne Rebase: `git pull`, dann `git push`.) |
-| 🆕 `git push --force-with-lease` wird abgelehnt | main hat sich seit deinem letzten `git fetch` geändert. Nochmal `git fetch` + `git rebase origin/main`, dann erneut pushen. |
-| | ✏️ Aus Versehen auf main committet (noch nicht gepusht) | Branch aus dem Issue erzeugen (siehe „Branch-Namen"), `git fetch origin`, `git switch <issue-branch>`, dann den Commit mit `git cherry-pick <commit-id>` übernehmen. Danach `git switch main` und `git reset --hard origin/main`, damit main wieder sauber ist. Schon gepusht? Erst im Team klären. |
-| 🆕 Datei vergessen / Commit-Nachricht falsch (noch nicht gepusht) | `git add <datei>`, dann `git commit --amend`. Nach dem Push nicht mehr verwenden. |
-| 🆕 Datei versehentlich gestaged | `git restore --staged <datei>` |
+| rejected … (fetch first) / non-fast-forward | Auf GitHub gibt es neuere Änderungen. Erst `git fetch` + `git rebase origin/main`, dann `git push --force-with-lease`. (Auf main/ohne Rebase: `git pull`, dann `git push`.) |
+| `git push --force-with-lease` wird abgelehnt | main hat sich seit deinem letzten `git fetch` geändert. Nochmal `git fetch` + `git rebase origin/main`, dann erneut pushen. |
+| Aus Versehen auf main committet (noch nicht gepusht) | Branch aus dem Issue erzeugen (siehe „Branch-Namen"), `git fetch origin`, `git switch <issue-branch>`, dann den Commit mit `git cherry-pick <commit-id>` übernehmen. Danach `git switch main` und `git reset --hard origin/main`, damit main wieder sauber ist. Schon gepusht? Erst im Team klären. |
+| Datei vergessen / Commit-Nachricht falsch (noch nicht gepusht) | `git add <datei>`, dann `git commit --amend`. Nach dem Push nicht mehr verwenden. |
+| Datei versehentlich gestaged | `git restore --staged <datei>` |
 | Commit zählt auf GitHub nicht für mich | Im Repo git config user.email prüfen: Steht dort nicht die HTW-E-Mail, wurde sie für dieses Repo nicht eingestellt. Steht sie dort, ist sie nicht im GitHub-Konto hinterlegt: GitHub → Settings → Emails → Add email. |
-| Im Terminal hängt ein Texteditor mit vielen ~ (vim) | Esc drücken, dann :wq tippen und Enter. Passiert, wenn bei git commit das -m fehlt. 🆕 Zum Schreiben mit `i` in den Insert-Modus, dann Esc und `:wq`. |
+| Im Terminal hängt ein Texteditor mit vielen ~ (vim) | Esc drücken, dann :wq tippen und Enter. Passiert, wenn bei git commit das -m fehlt. Zum Schreiben mit `i` in den Insert-Modus, dann Esc und `:wq`. |
 
 ## Offene Fragen
 
-- ✏️ ~~Wofür steht das B im Branch-Namen (Backend)? Wie heißen Frontend-Branches, z. B. F-US-…?~~ Erledigt: Branch-Namen kommen aus dem Issue, das Präfix entfällt.
 - ✏️ Werden Commits beim Merge zusammengefasst („squash")? Davon hängt ab, wie wichtig die einzelnen Commit-Nachrichten sind. 🆕 SWE2 empfiehlt dagegen eine lineare Historie (Rebase vor dem PR, Fast-Forward-Merge). Welche Merge-Methode wählen wir im PR? → Klären, sobald die ersten Stories fertig sind.
-- Ob wir nicht doch die Nummern mit # schreiben um die Issues direkt zu verlinken
 - 🆕 Rebase statt `git merge main` in den Feature-Branch: Teambeschluss nötig.
 - 🆕 Ist main in allen Repos (backend, frontend, Orga) geschützt (nur Pull Requests)?
 ---
