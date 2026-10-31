@@ -88,7 +88,7 @@ Die E-Mail muss außerdem in deinem GitHub-Konto hinterlegt sein: GitHub → Set
 | Task | `T: …` | Sub-Issue genau einer User Story, optional |
 
 - US-Titel: kurze Beschreibung der Funktion, z. B. „Registrierungsformular erstellen". Das „Als … möchte ich …" gehört in die Beschreibung. Task-Titel: die konkrete Aufgabe.
-- **Titel von User Stories und Tasks ohne Umlaute und ß **
+- **Titel von User Stories und Tasks ohne Umlaute und ß**
 - Die Präfixe unterscheiden nur die Arbeitstypen, die Hierarchie entsteht über Parent/Sub-Issue. Keine eigenen Nummern wie „US 1.2" oder „T3".
 - Epics und Tasks beginnen nicht mit `US`. Tasks gehören direkt unter eine User Story, keine weitere Verschachtelung.
 - Maximal 10 Tasks pro User Story. Bei mehr Arbeit Tasks zusammenfassen oder die Story schneiden.
@@ -119,7 +119,7 @@ Ein Branch ist eine eigene Kopie des Codes, in der du an einer Aufgabe arbeitest
 - Branches gibt es für User Stories oder Tasks.
 - Erzeugen: Issue öffnen → rechts unter **Development** → **Create a branch** (oder der entsprechende Button im Project Board).
 - GitHub setzt den Namen aus Issue-Nummer und Titel zusammen, z. B. `34-registrierungsformular-erstellen`. **Nicht anpassen.**
-- ** Issue-Titel enthalten keine Umlaute und kein ß ** , sonst haben wir sie im Branch-Namen und dürfen ihn nicht ändern.
+- **Issue-Titel enthalten keine Umlaute und kein ß** , sonst haben wir sie im Branch-Namen und dürfen ihn nicht ändern.
 - Vorteil: Issue und Branch sind verlinkt. Wird der PR gemergt, schließt sich das Issue automatisch.
 - Danach lokal:
 
@@ -193,7 +193,7 @@ Unsere Regeln:
 - Die Prüfung ist dokumentiert (GitHub-Review-Funktion oder Kommentare). Ohne erfolgreiche Prüfung wird nicht gemergt, der PR geht zurück.
 - Wir mergen nur fertige, lauffähige Tasks bzw. User Stories
 - PR-Beschreibung: kurz sagen, was gemacht wurde, bei Bedarf Testhinweise
-- Im PR auf das Issue verweisen, z. B. Closes #12 (hier mit #, damit GitHub das Issue verknüpft) oder `Fixes #12`, zusätzlich ist die Verknüpfung über die Development-Seitenleiste sinnvoll.
+- Im PR auf das Issue verweisen, z. B. `Closes #12` (hier mit #, damit GitHub das Issue verknüpft) oder `Fixes #12`, zusätzlich ist die Verknüpfung über die Development-Seitenleiste sinnvoll.
 - Im PR sind Reviewer **und** ein Assignee (Maintainer / Author) eingetragen. Der Assignee führt den Merge durch.
 - Nach dem Merge den remote Branch löschen, lokal Branch kann bestehen bleiben nach Bedarf
 
@@ -203,7 +203,7 @@ PR erstellen
 
 1. Zuerst Branch rebasen und pushen (siehe „Branch vor dem PR aktualisieren").
 2. Nach dem Push das Repo im Browser öffnen. Oben erscheint ein gelber Hinweis mit deinem Branch → Compare & pull request.
-3. Titel und Beschreibung ausfüllen, in der Beschreibung Closes oder Fixes #<nr> eintragen.
+3. Titel und Beschreibung ausfüllen, in der Beschreibung `Closes/Fixes #<nr>` eintragen.
 4. Rechts bei Reviewers auf das Zahnrad klicken und eine andere Person auswählen. Bei Assignees die Person eintragen, die mergt.
 5. Create pull request klicken.
 
