@@ -229,7 +229,7 @@ Unsere Regel: Ab Mittwoch, 18 Uhr vor jedem Review nichts mehr auf main.
 
 | Befehl | Was er macht |
 |---|---|
-| git clone <url> | Repo zum ersten Mal herunterladen |
+| `git clone <url>` | Repo zum ersten Mal herunterladen |
 | git pull | Neueste Änderungen holen und in den aktuellen Branch mergen (auf main nach jedem Merge) |
 | git fetch origin | holt alle Änderungen vom Remote, ohne lokale Branches zu ändern (immer vor dem Rebase) (egal ob mit oder ohne origin, macht hier das selbe) |
 | `git switch <branch>` | lokal zu einem bestehenden Branch wechseln |
@@ -259,7 +259,7 @@ Konflikte lösen wir in **unserem Feature-Branch** beim Rebase, nicht in main.
 
 1. `git fetch`
 2. `git switch <dein-branch>` → `git rebase origin/main`
-3. Git meldet CONFLICT in <datei>. In der Datei steht dann z. B.:
+3. Git meldet CONFLICT in `<datei>`. In der Datei steht dann z. B.:
 
 ```
 <<<<<<< HEAD
@@ -269,10 +269,10 @@ deine Version
 >>>>>>> dein Commit
 ```
 
-Achtung: Oben (HEAD) steht der Stand aus main, unten dein Commit.
-4. Den Text von Hand so ändern, wie er sein soll, oder das Merge-Werkzeug der IDE nutzen (IntelliJ: Git → Resolve Conflicts · Eclipse: Team → Merge Tool · VS Code: Accept Current / Incoming / Both bzw. Resolve in Merge Editor)
-5. Alle <<<<<<<, =======, >>>>>>> müssen weg sein
-6. `git add <datei>` → `git rebase --continue`. Wiederholen, bis alle Commits angewendet sind. Danach `git push --force-with-lease -u origin <branch>`
+Achtung: Oben (HEAD) steht der Stand aus main, unten dein Commit. </br>
+4. Den Text von Hand so ändern, wie er sein soll, oder das Merge-Werkzeug der IDE nutzen (IntelliJ: Git → Resolve Conflicts · Eclipse: Team → Merge Tool · VS Code: Accept Current / Incoming / Both bzw. Resolve in Merge Editor) </br>
+5. Alle <<<<<<<, =======, >>>>>>> müssen weg sein </br>
+6. `git add <datei>` → `git rebase --continue`. Wiederholen, bis alle Commits angewendet sind. Danach `git push --force-with-lease -u origin <branch>` </br>
 
 Weniger Konflikte gibt es, wenn man:
 
