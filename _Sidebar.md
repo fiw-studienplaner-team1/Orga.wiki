@@ -11,7 +11,7 @@
 
 **How-to GitHub**
 
-* [Git-Workflow](Git-Workflow)
+* [GitHub-Workflow](GitHub-Workflow)
   * [[Git-Übung]]
 * [How-to Issues anlegen](How-to-Issues-anlegen)
   * [Templates zu User-Stories, Epics und Tasks](Templates-Issues)
