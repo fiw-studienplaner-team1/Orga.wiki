@@ -15,7 +15,7 @@
   * [[Git-Übung]]
   * [[Pull‐Requests‐Workflow]]
 * [How-to Issues anlegen](How-to-Issues-anlegen)
-  * [Templates zu User-Stories, Epics und Tasks](Templates-Issues)
+  * [Templates zu Epics und Tasks](Templates-Issues)
 * [How-to Projekt-Board](How-to-Projekt-Board)
   * [Backlog board](Projekt-Board-Backlog-board)
   * [Priority board](Projekt-Board-Priority-board)
