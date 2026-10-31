@@ -1,6 +1,6 @@
 > Stand: 31.10.2026 · verantwortlich: Kassandra · beschlossen am 15.10.2026
 
-# Git-Workflow
+# Git/GitHub-Workflow
 
 Unsere Regeln für Branches, Commits und Pull Requests. Änderungen nur nach Teambeschluss.
 
