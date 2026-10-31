@@ -82,7 +82,7 @@ git config user.email "vorname.nachname@student.htw-berlin.de"
 # Kontrolle:
 git config user.email
 ```
-Das muss in jedem Repo nach dem Klonen einmal gemacht werden, siehe [[Git-Workflow]]. Die E-Mail muss auch im GitHub-Konto hinterlegt sein.
+Das muss in jedem Repo nach dem Klonen einmal gemacht werden, siehe [[GitHub-Workflow]]. Die E-Mail muss auch im GitHub-Konto hinterlegt sein.
  
 ### Schritt 5: Ordner in der IDE öffnen
  
@@ -283,4 +283,4 @@ Der PR von Person B zeigt jetzt keinen Konflikt mehr und kann wie gewohnt review
 - Vor dem Mergen einen Blick auf den PR werfen, ob GitHub einen Konflikt anzeigt.
 ---
  
-Siehe auch: [[Git-Workflow]] · [[Definition of Done]]
+Siehe auch: [[GitHub-Workflow]] · [[Definition of Done]]
