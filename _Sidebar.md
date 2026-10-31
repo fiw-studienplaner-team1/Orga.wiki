@@ -16,7 +16,7 @@
   * [[Pull‐Requests‐Workflow]]
 * [How-to Issues anlegen](How-to-Issues-anlegen)
   * [Templates zu Epics und Tasks](Templates-Issues)
-  * [Templates zu User Story (Backend_Frontend)](Templates zu User Story)
+  * [Templates zu User Story (Backend_Frontend)](Templates zu User Story (Backend_Frontend))
 * [How-to Projekt-Board](How-to-Projekt-Board)
   * [Backlog board](Projekt-Board-Backlog-board)
   * [Priority board](Projekt-Board-Priority-board)
