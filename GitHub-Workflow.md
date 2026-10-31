@@ -269,10 +269,10 @@ deine Version
 >>>>>>> dein Commit
 ```
 
-Achtung: Oben (HEAD) steht der Stand aus main, unten dein Commit. </br>
-4. Den Text von Hand so ändern, wie er sein soll, oder das Merge-Werkzeug der IDE nutzen (IntelliJ: Git → Resolve Conflicts · Eclipse: Team → Merge Tool · VS Code: Accept Current / Incoming / Both bzw. Resolve in Merge Editor) </br>
-5. Alle <<<<<<<, =======, >>>>>>> müssen weg sein </br>
-6. `git add <datei>` → `git rebase --continue`. Wiederholen, bis alle Commits angewendet sind. Danach `git push --force-with-lease -u origin <branch>` </br>
+Achtung: Oben (HEAD) steht der Stand aus main, unten dein Commit. <br>
+4. Den Text von Hand so ändern, wie er sein soll, oder das Merge-Werkzeug der IDE nutzen (IntelliJ: Git → Resolve Conflicts · Eclipse: Team → Merge Tool · VS Code: Accept Current / Incoming / Both bzw. Resolve in Merge Editor) <br>
+5. Alle <<<<<<<, =======, >>>>>>> müssen weg sein <br>
+6. `git add <datei>` → `git rebase --continue`. Wiederholen, bis alle Commits angewendet sind. Danach `git push --force-with-lease -u origin <branch>` <br>
 
 Weniger Konflikte gibt es, wenn man:
 
