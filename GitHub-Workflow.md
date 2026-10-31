@@ -6,7 +6,7 @@ Unsere Regeln für Branches, Commits und Pull Requests. Änderungen nur nach Tea
 
 Zum Üben gibt es die [Git-Übung](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-Uebung).
 
-🆕 Grundlage sind die verbindlichen Anforderungen zu git/GitHub Project Boards in Moodle sowie die SWE2-Seiten [Git](https://freiheit.f4.htw-berlin.de/swe2/git/) und [Best Practices Git](https://freiheit.f4.htw-berlin.de/swe2/bestpracticesgit/).
+Grundlage sind die verbindlichen Anforderungen zu git/GitHub Project Boards in Moodle sowie die SWE2-Seiten [Git](https://freiheit.f4.htw-berlin.de/swe2/git/) und [Best Practices Git](https://freiheit.f4.htw-berlin.de/swe2/bestpracticesgit/).
 
 ## Unsere Grundregel
 
@@ -61,7 +61,7 @@ Das gilt für jedes Repo einzeln: backend, frontend, Orga, git-uebung.
 
 Die E-Mail muss außerdem in deinem GitHub-Konto hinterlegt sein: GitHub → Settings → Emails → Add email. Sonst zählt der Commit auf GitHub nicht für dich.
 
-## 🆕 User Stories, Tasks und Board
+## User Stories, Tasks und Board
 
 **Titel und Hierarchie**
 
