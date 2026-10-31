@@ -20,17 +20,18 @@ Begriffe, Befehle und Fehlerbehebung stehen auf der Seite [[Git und GitHub Workf
 | 6 | Mergen, Branch löschen | GitHub |
 | 7 | Lokalen Stand aktualisieren | Terminal |
 
-Das gilt für **jedes** Sub-Issue einzeln: ein Sub-Issue, ein Branch, ein Pull Request.
+> [!Note]
+> Das gilt für **jedes** Sub-Issue einzeln: ein Sub-Issue, ein Branch, ein Pull Request.
 
 ---
 
 ## 1. Sub-Issue auswählen
 
-1. Nimm ein Sub-Issue aus dem aktuellen Sprint (Feld `Iteration`), das dir niemand sonst zugewiesen hat.
+1. Nimm ein Sub-Issue aus dem aktuellen Sprint (Feld `Iteration`), das bisher keiner von uns zugewiesen ist.
 2. Weise es dir zu (**Assignees**).
 3. Setze im Project-Board den `Status` auf `In progress`.
 
-> [!NOTE]
+> [!Note]
 > Der Status `In progress` wird nicht automatisch gesetzt. Nur der Wechsel auf `Done` passiert automatisch, wenn das Issue geschlossen wird.
 
 ---
@@ -41,25 +42,23 @@ Starte immer vom aktuellen `main`:
 ```
 git switch main
 git pull
-git switch -c <issuenummer>-<kurzbeschreibung>
+git switch -c <issuenummer>-<US-Titel>
 # Beispiel:
 git switch -c 8-post-role
 ```
-Alternativ im Issue unter **Development → Create a branch**.
+Alternativ im Issue unten rechts in der Leiste unter **Development → Create a branch**.
 
 > [!TIP]
-> Vor dem Arbeiten immer `git pull` machen und Branches klein und kurz halten. Das vermeidet die meisten Merge-Konflikte.
+> Vor dem Arbeiten immer `git pull` eingeben und Branches klein und kurz halten. Das vermeidet die meisten Merge-Konflikte.
 
 ---
 
 ## 3. Implementieren und committen
 
-Die Commit-Nachricht beginnt mit einem Typ (`feat:`, `fix:`, `docs:`, `test:`, `refactor:`). Die letzte Zeile enthält `Closes #<Issuenummer>`:
+Die Commit-Nachricht beginnt mit einem Typ (`feat:`, `fix:`, `docs:`, `test:`, `refactor:`) - Siehe hierzu auch: [[Git und GitHub Workflow]]. Die letzte Zeile enthält `Closes #<Issuenummer>`:
 ```
 git add <konkrete Dateien>
-git commit -m "feat: POST /role – Rolle anlegen
-
-Closes #8"
+git commit -m "feat: POST /role – Rolle anlegen Closes #8"
 git push -u origin 8-post-role
 ```
 
@@ -75,12 +74,12 @@ Vor dem Push lokal prüfen, dass die Anwendung startet und die Tests durchlaufen
 1. Auf GitHub erscheint oben im Repo ein gelber Hinweis mit deinem Branch → **Compare & pull request**.
 2. **Titel:** kurz und aussagekräftig, z. B. „POST /role – Rolle anlegen“.
 3. **Beschreibung:**
-   - Was wurde geändert (ein bis drei Sätze)?
+   - Was wurde geändert (ein bis drei Sätze)
    - `Closes #8` (alternativ `Fixes #8` oder `Resolves #8`)
    - Was soll die Reviewerin besonders prüfen oder testen?
-4. Rechts bei **Reviewers** eine **andere Person** auswählen.
+4. Rechts bei **Reviewers** eine **andere von uns** auswählen.
 5. **Create pull request** klicken.
-6. Setze den `Status` des Issues im Board auf `In review`.
+6. Setze den `Status` des Issues im Board manuell auf `In review`.
 
 > [!IMPORTANT]
 > Ohne `Closes #N` in der PR-Beschreibung (oder in einem Commit, der nach `main` gelangt) bleibt das Issue nach dem Merge offen und das Board zeigt einen falschen Stand.
@@ -89,7 +88,7 @@ Vor dem Push lokal prüfen, dass die Anwendung startet und die Tests durchlaufen
 - [ ] Die Akzeptanzkriterien des Sub-Issues sind erfüllt.
 - [ ] Die Tests laufen lokal durch (und die CI-Pipeline ist grün, sobald eingerichtet).
 - [ ] Der PR enthält keine unbeteiligten Dateien oder Debug-Ausgaben.
-- [ ] GitHub zeigt keinen Merge-Konflikt an.
+- [ ] GitHub zeigt keinen Merge-Konflikt (mit main!) an.
 
 ---
 
@@ -109,10 +108,10 @@ Reviewer:in zu sein heißt:
    - **Comment** für reine Anmerkungen.
 5. **Submit review** klicken.
 
-Bei **Request changes** arbeitet die Autorin die Kommentare ein, pusht auf denselben Branch (`git push`) und fordert die Review erneut an. Der PR aktualisiert sich automatisch.
+Bei **Request changes** arbeitet die Autorin die Kommentare der Reviewerin ein, pusht auf denselben Branch (`git push`) und fordert die Review erneut an. Der PR aktualisiert sich automatisch.
 
 > [!NOTE]
-> Wir reviewen zeitnah, möglichst innerhalb eines Arbeitstages. Ein offener PR blockiert das Sprint-Ziel. Kleine PRs lassen sich schneller reviewen.
+> Wir reviewen zeitnah, möglichst innerhalb von ein, bis zwei Tagen. Ein offener PR blockiert das Sprint-Ziel. Die PR möglichst kein halten, damit sie sich schnell reviewen lassen.
 
 ---
 
