@@ -30,3 +30,48 @@ Als XXX möchte ich ....., um ....
 
 ### Ergebnis
 <!-- Link zum Ergebnis, z. B. Figma-Prototyp, Pull Request, Wiki-Seite !-->
+
+
+
+***
+
+## OrgaRepo-UserStory
+
+***
+
+---
+**Titel:** US: <---!Name der User Story!--->
+---
+
+## User Story
+
+**Als** <!-- Rolle --> **möchte ich** <!-- Was soll erreicht werden? --> **um** <!-- Welchen Nutzen hat das? -->
+
+## Akzeptanzkriterien
+
+- [ ] Kriterium 1
+- [ ] Kriterium 2
+- [ ] Kriterium 3
+
+## Aufgaben
+
+- [ ] #
+
+## Definition of Ready
+
+- [ ] Format "Als … möchte ich …, um …" ist ausgefüllt
+- [ ] Akzeptanzkriterien sind formuliert
+- [ ] Aufwand ist geschätzt
+- [ ] Klein genug für einen Sprint
+- [ ] Keine offenen Blocker
+
+## Definition of Done
+
+- [ ] Alle Akzeptanzkriterien sind erfüllt
+- [ ] Alle Aufgaben sind abgeschlossen
+- [ ] Vier-Augen-Prinzip: Ergebnis wurde von einer zweiten Person geprüft
+- [ ] Board-Status ist auf "Ready for Review" gesetzt
+
+## Ergebnis
+
+<!-- Nach Abschluss: Was wurde geliefert? Link zu Wiki, Dokument oder PR. -->
