@@ -236,6 +236,8 @@ PR mergen
 2. Danach Delete branch.
 3. Lokal aktualisieren: `git switch main` → `git pull`.
 
+Mehr Details zum [Pull Request Workflow](https://github.com/fiw-studienplaner-team1/Orga/wiki/Pull%E2%80%90Requests%E2%80%90Workflow).
+
 ## Code-Freeze vor Reviews
 
 Kurz vor einem Review kommt nichts Neues mehr auf main. So zeigen wir im Review nichts, was in letzter Minute kaputtgegangen ist.
