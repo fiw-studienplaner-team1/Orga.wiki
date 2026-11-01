@@ -1,6 +1,7 @@
 > Stand: 16.10.2026
+| > Stand: 01.11.2026
 
-# Work in Progress, bitte ergänzen
+# Work in Progress
 # Issue anlegen
 
 Diese Seite erklärt Schritt für Schritt, wie ein neues Issue im Projekt-Board **Studienplaner Team1** angelegt wird und welche Felder dabei ausgefüllt werden.
@@ -18,7 +19,7 @@ Diese Seite erklärt Schritt für Schritt, wie ein neues Issue im Projekt-Board 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/9f2d4950-ce41-425b-8190-d52f0c11d403" /><br>
 
 > [!NOTE]
-> Oben im Dialog steht, in welchem Repository das Issue angelegt wird (z. B. `fiw-studienplaner-team1/backend`). Vor dem Anlegen prüfen, ob das das richtige Repository ist (backend, frontend oder Orga).
+> Oben im Dialog steht, in welchem Repository das Issue angelegt wird (z. B. `fiw-studienplaner-team1/backend`). Vor dem Anlegen prüfen, ob das das richtige Repository ist (backend, frontend oder Orga). Standartmaeßig wird das Issue im backend Repository angelegt.
 
 ---
 
@@ -77,7 +78,7 @@ Und Text schreiben der einklappbar ist
 
 ---
 
-## 3. Felder unter der Beschreibung setzen
+## 3. Basisfelder unter der Beschreibung setzen
 
 Unter der Beschreibung befindet sich eine Leiste mit weiteren Feldern. Diese bitte vor dem Anlegen setzen:
 
@@ -102,29 +103,22 @@ Unter der Beschreibung befindet sich eine Leiste mit weiteren Feldern. Diese bit
 
 ---
 
-## 5. Nach dem Anlegen: Seitenleiste vervollständigen
+## 5. Nach dem Anlegen: Projektfelder und Verknüpfungen ergänzen
 
-Nach dem Erstellen öffnet sich das Issue. Rechts in der Seitenleiste können alle Angaben nachträglich geändert und weitere ergänzt werden:
+Nach dem Erstellen öffnet sich das Issue. Rechts in der Seitenleiste lassen sich alle Angaben aus Schritt 3 nachträglich ändern (Priority und Effort stehen dort unter **Fields**). Zusätzlich gibt es dort Felder, die beim Anlegen nicht zur Verfügung stehen:
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/fa839caa-1c80-4036-bbf7-0032a416fc68" />
 
-
 | Bereich | Was einstellen | Bei uns |
 |---|---|---|
-| **Assignees** | Zuständige Person(en) | *(ergänzen)* |
-| **Labels** | Label(s) | *(ergänzen)* |
-| **Type** | Issue type | *(ergänzen)* |
-| **Fields → Priority / Effort** | Priorität und Aufwand | *(ergänzen)* |
 | **Projects → Studienplaner Team1 → Status** | Spalte auf dem Board (Backlog, Sprint Backlog, In progress, …) | *(ergänzen)* |
 | **Projects → Gewichtung** | Gewichtung des Issues | *(ergänzen)* |
 | **Projects → Estimate** | Schätzung als Zahl | *(ergänzen)* |
 | **Projects → Sprint** | Sprint, in dem das Issue bearbeitet wird | *(ergänzen)* |
 | **Milestone** | Review, zu dem das Issue gehört | *(ergänzen)* |
-| **Relationships → Parent issue** | Übergeordnetes Issue, z. B. das Epic zu einer User Story | *(ergänzen)* |
+| **Relationships → Parent issue** | Übergeordnetes Issue, z. B. das Epic zu einer User Story. Umgekehrt lassen sich vom übergeordneten Issue aus über **Create sub-issue** untergeordnete Issues anlegen (z. B. User Stories zu einem Epic oder Tasks zu einer User Story). | *(ergänzen)* |
 | **Relationships → Relates to** | Verwandte Issues | *(ergänzen)* |
 | **Development** | Über **Create a branch** direkt einen Branch zum Issue anlegen oder einen Pull Request verlinken | *(ergänzen)* |
-
-Unter der Beschreibung gibt es außerdem den Button **Create sub-issue**, mit dem untergeordnete Issues angelegt werden können (z. B. User Stories zu einem Epic oder Tasks zu einer User Story).
 
 Im Verlauf unter der Beschreibung wird jede Änderung am Issue protokolliert.
 
@@ -133,11 +127,7 @@ Im Verlauf unter der Beschreibung wird jede Änderung am Issue protokolliert.
 ## Checkliste zum Abhaken
 
 - [ ] Richtiges Repository gewählt
-- [ ] Aussagekräftiger Titel
-- [ ] Ausführliche Beschreibung
-- [ ] Assignee gesetzt
-- [ ] Label gesetzt
-- [ ] Issue type gesetzt
-- [ ] Priority und Effort gesetzt
-- [ ] Status, Gewichtung, Estimate und Sprint im Projekt gesetzt
-- [ ] Parent issue verknüpft (falls vorhanden)
+- [ ] Aussagekräftiger Titel und ausführliche Beschreibung
+- [ ] Basisfelder aus Schritt 3 gesetzt (Assignee, Label, Issue type, Priority, Effort)
+- [ ] Projektfelder aus Schritt 5 gesetzt (Status, Gewichtung, Estimate, Sprint)
+- [ ] Milestone und Parent issue verknüpft (falls vorhanden)
