@@ -31,7 +31,8 @@ Als XXX möchte ich ....., um ....
 ### Ergebnis
 <!-- Link zum Ergebnis, z. B. Figma-Prototyp, Pull Request, Wiki-Seite !-->
 
-
+---
+---
 
 ***
 
