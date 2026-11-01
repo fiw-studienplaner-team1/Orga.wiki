@@ -5,22 +5,22 @@
 Unsere Regeln für Branches, Commits und Pull Requests. Änderungen nur nach Teambeschluss.
 Grundlage sind die verbindlichen Anforderungen zu git/GitHub Project Boards in Moodle sowie die SWE2-Seiten [Git](https://freiheit.f4.htw-berlin.de/swe2/git/) und [Best Practices Git](https://freiheit.f4.htw-berlin.de/swe2/bestpracticesgit/).
 
-[Unsere Grundregeln](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#unsere-grundregeln)
-[Die wichtigsten Begriffe](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#die-wichtigsten-begriffe)
-[Repos und Project Board](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#repos-und-project-board-rahmen)
-[Name und E-Mail einrichten](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#name-und-e-mail-einrichten-in-jedem-repo)
-[User Stories, Tasks und Board](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#user-stories-tasks-und-board)
-[Branch-Namen](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#branch-namen)
-[Commit-Nachrichten](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#commit-nachrichten)
-[Branch vor dem PR aktualisieren (Rebase)](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#branch-vor-dem-pr-aktualisieren-rebase)
-[Pull Requests](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#pull-requests)
-[PR Ablauf](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#pr-ablauf)
-[Code-Freeze vor Reviews](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#code-freeze-vor-reviews)
-[Die wichtigsten Befehle](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#die-wichtigsten-befehle)
-[Merge-Konflikt lösen](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#merge-konflikt-l%C3%B6sen)
-[.gitignore](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#gitignore)
-[Wenn etwas nicht klappt](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#wenn-etwas-nicht-klappt)
-[Offene Fragen](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#offene-fragen)
+* [Unsere Grundregeln](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#unsere-grundregeln)
+* [Die wichtigsten Begriffe](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#die-wichtigsten-begriffe)
+* [Repos und Project Board](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#repos-und-project-board-rahmen)
+* [Name und E-Mail einrichten](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#name-und-e-mail-einrichten-in-jedem-repo)
+* [User Stories, Tasks und Board](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#user-stories-tasks-und-board)
+* [Branch-Namen](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#branch-namen)
+* [Commit-Nachrichten](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#commit-nachrichten)
+* [Branch vor dem PR aktualisieren (Rebase)](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#branch-vor-dem-pr-aktualisieren-rebase)
+* [Pull Requests](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#pull-requests)
+* [PR Ablauf](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#pr-ablauf)
+* [Code-Freeze vor Reviews](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#code-freeze-vor-reviews)
+* [Die wichtigsten Befehle](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#die-wichtigsten-befehle)
+* [Merge-Konflikt lösen](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#merge-konflikt-l%C3%B6sen)
+* [.gitignore](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#gitignore)
+* [Wenn etwas nicht klappt](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#wenn-etwas-nicht-klappt)
+* [Offene Fragen](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow#offene-fragen)
 
 
 Zum Üben gibt es die [Git-Übung](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-Uebung).
