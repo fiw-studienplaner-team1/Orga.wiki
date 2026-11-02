@@ -66,5 +66,66 @@ Hier sammeln wir alle Fragen von Sprint an die Betreuenden und ihre Antworten.
 
 **Allgemeines Feedback:** „Ansonsten sind das alles schonmal sehr erfreuliche (und richtige) Gedanken!“ 🎉
 
+### Fragerunde 2 · Antwort vom 30.10.2026
+
+**Gefragt von:** Anna (29.10.2026) · **Antwort von:** Prof. Dr.-Ing. Jörn Freiheit
+
+#### 1. Technische Stories aus Sicht der Entwicklerinnen ✅
+**Frage:** Einige Stories haben keinen direkten Nutzen für die Userin, sondern dienen der Vorbereitung im Team, z. B. „Als Entwicklerin möchte ich Client-Server-Architektur und REST-APIs am Beispiel des Moduls erarbeiten, um die Schnittstelle zwischen Frontend und Backend einheitlich zu planen.“ Dürfen wir solche Stories aus Sicht der Entwicklerinnen formulieren, oder sollen wir sie als Task unter einer passenden User Story abbilden?
+
+**Antwort:** Wenn überhaupt, dann gibt es nur im **ersten Sprint** User Stories aus Entwicklerinnensicht, z. B. zum Einarbeiten oder zum Aufsetzen der Infrastruktur. Unser Beispiel kann aus Nutzerinnensicht formuliert werden, etwa: *„Als Administratorin möchte ich Module erstellen können, um diese den Studentinnen zur Verfügung zu stellen.“*
+
+Die Tasks dazu wären dann z. B.:
+- Formular im Frontend erstellen
+- Eingabe im Frontend validieren
+- POST-Endpunkt erstellen
+- Daten in der Datenbank speichern
+- Verschiedene HTTP-Statuscodes aus dem Backend senden
+- Statuscodes im Frontend verarbeiten
+
+➡️ **Generell User Stories aus Entwicklerinnensicht vermeiden.**
+
+**Was folgt daraus?**
+- Alle Stories im Backlog prüfen, die mit „Als Entwicklerin …“ beginnen.
+- Diese Stories aus Sicht der Nutzerin (Studentin, Lehrende, Admin) umformulieren. Die technische Arbeit wird zu **Tasks** darunter.
+- Brenda übernimmt das als PO.
+
+#### 2. Zuordnung der Lehrenden zu Modulen ✅
+**Frage:** Für die Statistiken brauchen wir die Zuordnung der Lehrenden zu den Modulen. Wie soll diese ins System kommen, und wie viel Pflegeaufwand können wir Studiengangsleitungen und Admins zumuten?
+
+**Antwort:**
+- Es gibt **keine feste Zuordnung**, sie kann sich **jedes Semester ändern**.
+- Wenn wir semesterbezogene Infos einpflegen wollen (Tage, Uhrzeiten, Dozierende), könnten wir höchstens die **.ics-Datei aus dem LSF importieren und verarbeiten**. Eine Beispieldatei war der Mail angehängt: `LSF_Plan_FIW_WiSe2627.ics`.
+- Das geht aber **weit über die formulierten Anforderungen hinaus**.
+- **Zumutbar** ist: einmal pro Semester aus dem LSF exportieren und in die App importieren. **Mehr nicht.**
+
+**Was folgt daraus?**
+- Die Zuordnung Lehrende ↔ Modul ist semesterabhängig und kein Pflichtteil.
+- Der ICS-Import ist höchstens ein **Nice-to-have** und kommt auf die Seite [[Features]].
+- Die ICS-Datei liegt im Repo bzw. im Wiki unter Ressourcen, falls wir sie später brauchen.
+- Brenda entscheidet, ob die Statistiken mit Lehrenden überhaupt im Backlog bleiben.
+
+#### 3. Personendaten ✅
+**Frage:** Im Sinne der Datensparsamkeit würden wir für Studierende nur einen Benutzernamen speichern statt Vor- und Nachname. Spricht etwas dagegen?
+
+**Antwort:** Nein.
+
+**Was folgt daraus?**
+- Für Studierende speichern wir nur einen **Benutzernamen**, keine Vor- und Nachnamen.
+- Im ER-Diagramm und im Datenmodell anpassen.
+- Eintrag ins [[Entscheidungslog]].
+
+#### 4. Definition of Ready und Definition of Done ✅
+**Frage:** Wir haben DoR und DoD nach Ihrem Feedback angepasst. Passt das so?
+
+**Antwort:** Sieht erstmal gut aus. Wir sollen dazu ruhig noch einmal die Expertin **Frau Gashi** fragen.
+
+**Was folgt daraus?**
+- Die neue DoR und DoD gelten: [[Definition of Done and Ready]].
+- DoR und DoD in die bestehenden User Stories übernehmen.
+- Frau Gashi zur DoR und DoD fragen (offen).
+
+---
+
 
 Siehe auch: [[Entscheidungslog]] · [[Interview-Ergebnisse]] · [[Features]]
