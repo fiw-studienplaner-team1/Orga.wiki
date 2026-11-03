@@ -185,7 +185,7 @@ Bevor ein Branch gepusht und als PR eingereicht wird, bringen wir ihn auf den ak
 1. Auf deinem Branch arbeiten und committen.
 2. `git fetch` (aktualisiert `origin/main` lokal).
 3. Auf deinem Branch **nicht** direkt `git push`, sondern `git rebase origin/main`.
-4. Konflikte lösen (siehe „Merge-Konflikt lösen").
+4. Konflikte lösen & solange `git add <Konfliktdatei>` und `git rebase --continue` machen bis gelöst ist (siehe „Merge-Konflikt lösen") 
 5. `git push --force-with-lease -u origin <branch>`, dann PR erstellen.
 
 Hinweise:
