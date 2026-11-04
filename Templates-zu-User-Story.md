@@ -1,5 +1,11 @@
 # Templates zu User Story
 
+Das „Als … möchte ich …, um …" steht in der Beschreibung, nicht im Titel.
+- Jede Story hat messbare Akzeptanzkriterien, einen Estimate (1, 2, 3, 5, 8, 13) und eine Iteration. 
+- Die Iteration wird der Story selbst zugeordnet, nicht nur den Tasks.
+- Betrifft eine Story Backend und Frontend, wird sie einem der beiden Repos zugewiesen. Die Aufteilung läuft über Tasks.
+- Die Story schließt sich nicht automatisch, wenn alle Tasks geschlossen sind.
+
 ## Inhalt
 
 - [Regeln für Titel](#regeln-für-titel)
