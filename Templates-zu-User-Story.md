@@ -1,4 +1,15 @@
-**Titel:** US: <---!Name der User Story!--->
+**Titel:** 
+
+Der Titel beginnt mit "US: " und beschreibt kurz die Funktion, z. B.
+"US: Registrierungsformular erstellen". Er enthaelt keine Umlaute und
+kein ss-Zeichen (ae, oe, ue, ss), da GitHub ihn in den Branch-Namen
+uebernimmt. Eigene Nummern wie "US 1.2" gibt es nicht. Das
+"Als ... moechte ich ..., um ..." steht in der Beschreibung, dazu
+messbare Akzeptanzkriterien, ein Estimate (1, 2, 3, 5, 8, 13) und die
+Zuordnung zu einer Iteration.
+
+Quelle: (Stand 31.10.2026):
+https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow
 
 ### US: 
 Als XXX möchte ich ....., um ....
@@ -35,7 +46,7 @@ Als XXX möchte ich ....., um ....
 
 ***
 
-## OrgaRepo-UserStory
+# OrgaRepo-UserStory
 
 ***
 
