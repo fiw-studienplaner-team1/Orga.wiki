@@ -16,7 +16,7 @@
 - Im Task steht, zu welcher Story er gehört (`Gehört zu: #<Nummer>`).
 
 
-**Titel:** T: <--!Name der Task!--->
+
 
 ### Beschreibung
 <!-- Was soll gemacht werden und wozu? 1–2 Sätze. -->
@@ -40,7 +40,7 @@ Gehört zu: #<Nummer> (<Titel der User Story>)
 
 - Optional und oberstes Issue, für die Dozierenden nicht relevant. User Stories können darunter als Sub-Issues liegen.
 
-**Titel:** E: <--! Name des Epics !--->
+
 
 ### Beschreibung
 <!-- Worum geht es in diesem Epic und wozu? 2–3 Sätze. -->
