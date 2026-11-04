@@ -1,5 +1,6 @@
 # Templates zu Epics und Tasks
 
+
 ## Inhalt
 
 - [Task](#task)
@@ -8,6 +9,11 @@
 ***
 
 # Task
+
+- Titel: `T: ` plus die konkrete Aufgabe, z. B. `T: Issue-Vorlagen im Orga-Repo anlegen`. Keine Umlaute und kein ß.
+- Ein Task ist Sub-Issue genau einer User Story, optional und ohne weitere Verschachtelung. Maximal 10 Tasks pro Story.
+- Der Task wird im Repo angelegt, in dem die Arbeit stattfindet. Branch und Pull Request entstehen aus dem Task.
+- Im Task steht, zu welcher Story er gehört (`Gehört zu: #<Nummer>`).
 
 **Titel:** T: <--!Name der Task!--->
 
@@ -30,6 +36,8 @@ Gehört zu: #<Nummer> (<Titel der User Story>)
 ***
 
 # Epic
+
+- Optional und oberstes Issue, für die Dozierenden nicht relevant. User Stories können darunter als Sub-Issues liegen.
 
 **Titel:** E: <--! Name des Epics !--->
 
