@@ -1,4 +1,9 @@
-**Titel:** 
+- [Regeln für Titel und Beschreibung](#regeln-für-titel)
+- [Vorlage Backend/Frontend-UserStory](#backendfrontend-userstory)
+- [Vorlage OrgaRepo-UserStory](#orgarepo-userstory)
+
+
+**Regeln für Titel:** 
 
 Der Titel beginnt mit "US: " und beschreibt kurz die Funktion, z. B.
 "US: Registrierungsformular erstellen". Er enthaelt keine Umlaute und
@@ -10,6 +15,12 @@ Zuordnung zu einer Iteration.
 
 Quelle: (Stand 31.10.2026):
 https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow
+
+***
+
+# Backend/Frontend-UserStory
+
+***
 
 ### US: 
 Als XXX möchte ich ....., um ....
