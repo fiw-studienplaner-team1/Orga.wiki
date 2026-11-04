@@ -50,8 +50,7 @@ Als XXX möchte ich ....., um ....
 - [ ] Der Code ist erfolgreich auf `main` gemergt
 - [ ] Die Story steht auf dem Board in „Ready for Review"
 
-### Ergebnis
-<!-- Link zum Ergebnis, z. B. Figma-Prototyp, Pull Request, Wiki-Seite !-->
+### Ergebnis: wenn es einen Artefakt gibt (Wiki Seite, Prototyp usw.) kann dieser angehängt werden ODER hier verlinkt werden
 
 ---
 ---
@@ -88,6 +87,4 @@ Als XXX möchte ich ....., um ....
 - [ ] Vier-Augen-Prinzip: Ergebnis wurde von einer zweiten Person geprüft
 - [ ] Board-Status ist auf "Ready for Review" gesetzt
 
-### Ergebnis
-
-<!-- Nach Abschluss: Was wurde geliefert? Link zu Wiki, Dokument oder PR. -->
+### Ergebnis: wenn es einen Artefakt gibt (Wiki Seite, Prototyp usw.) kann dieser angehängt werden ODER hier verlinkt werden
