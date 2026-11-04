@@ -77,9 +77,9 @@ Als XXX möchte ich ....., um ....
 
 ### Akzeptanzkriterien
 
-- [ ] 
-- [ ]
-- [ ] 
+- [ ] Kriterium 1
+- [ ] Kriterium 2
+- [ ] Kriterium 3 
 
 
 ### Definition of Ready
