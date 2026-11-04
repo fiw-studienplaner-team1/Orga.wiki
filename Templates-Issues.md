@@ -19,20 +19,25 @@
 
 
 ### Beschreibung
+
 <!-- Was soll gemacht werden und wozu? 1–2 Sätze. -->
 
-Gehört zu: #<Nummer> (<Titel der User Story>)
+Gehört zu: #NUMMER 
 
 ### Teilschritte
-- [ ] 
-- [ ] 
-- [ ] 
+
+- [ ] Teilschritt 1
+- [ ] Teilschritt 2
+- [ ] Teilschritt 3
 
 ### DoD
+
 - [ ] Alle Teilschritte sind erledigt
 - [ ] Das Ergebnis ist im Task hinterlegt (Link / Artifact)
 
-### Ergebnis: wenn es einen Link zum Ergebnis, z. B. Figma-Prototyp, Pull Request, Wiki-Seite gibt kann dieser hier verlinkt oder über Artefakt angehängt werden
+### Ergebnis
+
+<!-- Wenn es einen Link zum Ergebnis gibt (z. B. Figma-Prototyp, Pull Request, Wiki-Seite), kann dieser hier verlinkt oder als Artefakt angehängt werden. -->
 
 ***
 
@@ -43,10 +48,13 @@ Gehört zu: #<Nummer> (<Titel der User Story>)
 
 
 ### Beschreibung
+
 <!-- Worum geht es in diesem Epic und wozu? 2–3 Sätze. -->
 
 ### Mögliche Teilthemen
+
 <!-- Später als User Stories (Sub-Issues) anlegen -->
-- [ ] 
-- [ ] 
-- [ ]
+
+- [ ] Teilthema 1
+- [ ] Teilthema 2
+- [ ] Teilthema 3
