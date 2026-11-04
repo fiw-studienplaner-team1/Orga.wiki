@@ -1,6 +1,7 @@
-- [Regeln für Titel und Beschreibung](#regeln-für-titel)
+- [Regeln für Titel](#regeln-für-titel)
 - [Vorlage Backend/Frontend-UserStory](#backendfrontend-userstory)
 - [Vorlage OrgaRepo-UserStory](#orgarepo-userstory)
+
 
 
 **Regeln für Titel:** 
