@@ -1,7 +1,13 @@
+# Templates zu Epics und Tasks
+
+## Inhalt
+
+- [Task](#task)
+- [Epic](#epic)
+
 ***
 
-## Task: 
-***
+# Task
 
 **Titel:** T: <--!Name der Task!--->
 
@@ -19,16 +25,11 @@ Gehört zu: #<Nummer> (<Titel der User Story>)
 - [ ] Alle Teilschritte sind erledigt
 - [ ] Das Ergebnis ist im Task hinterlegt (Link / Artifact)
 
-### Ergebnis
-<!-- Link zum Ergebnis, z. B. Figma-Prototyp, Pull Request, Wiki-Seite -->
-
-
-
+### Ergebnis: wenn es einen Link zum Ergebnis, z. B. Figma-Prototyp, Pull Request, Wiki-Seite gibt kann dieser hier verlinkt oder über Artefakt angehängt werden
 
 ***
 
-## Epic
-***
+# Epic
 
 **Titel:** E: <--! Name des Epics !--->
 
