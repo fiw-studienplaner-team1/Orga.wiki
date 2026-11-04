@@ -63,9 +63,6 @@ Als XXX möchte ich ....., um ....
 ***
 
 
-**Titel:** US: <---!Name der User Story!--->
-
-
 ### User Story: 
 Als XXX möchte ich ....., um ....
 
