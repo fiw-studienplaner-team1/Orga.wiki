@@ -73,7 +73,6 @@ Vor dem Push lokal prüfen, dass die Anwendung startet und die Tests durchlaufen
 2. Es öffnet sich unser PR-Template (siehe unten)
 3. Rechts bei **Reviewers** eine **andere von uns** auswählen (Reviewerin of the week).
 4. **Create pull request** klicken.
-5. Die Reviewerin setzt den `Status` des Issues im Board manuell auf `In review`.
 
 > [!IMPORTANT]
 > Ohne `Closes #N` in der PR-Beschreibung (oder in einem Commit, der nach `main` gelangt) bleibt das Issue nach dem Merge offen und das Board zeigt einen falschen Stand.
