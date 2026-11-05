@@ -70,14 +70,10 @@ Vor dem Push lokal prüfen, dass die Anwendung startet und die Tests durchlaufen
 ## 4. Pull Request erstellen
 
 1. Auf GitHub erscheint oben im Repo ein gelber Hinweis mit deinem Branch → **Compare & pull request**.
-2. **Titel:** kurz und aussagekräftig, z. B. „POST /role – Rolle anlegen“.
-3. **Beschreibung:**
-   - Was wurde geändert (ein bis drei Sätze)
-   - `Closes #8` (alternativ `Fixes #8` oder `Resolves #8`)
-   - Was soll die Reviewerin besonders prüfen oder testen?
-4. Rechts bei **Reviewers** eine **andere von uns** auswählen.
-5. **Create pull request** klicken.
-6. Die Reviewerin setzt den `Status` des Issues im Board manuell auf `In review`.
+2. Es öffnet sich unser PR-Template (siehe unten)
+3. Rechts bei **Reviewers** eine **andere von uns** auswählen (Reviewerin of the week).
+4. **Create pull request** klicken.
+5. Die Reviewerin setzt den `Status` des Issues im Board manuell auf `In review`.
 
 > [!IMPORTANT]
 > Ohne `Closes #N` in der PR-Beschreibung (oder in einem Commit, der nach `main` gelangt) bleibt das Issue nach dem Merge offen und das Board zeigt einen falschen Stand.
@@ -189,6 +185,49 @@ Die IDEs helfen dabei (IntelliJ: **Git → Resolve Conflicts**, VS Code: **Accep
 - Gemergt wird per **merge**, danach wird der Branch von der Autorin gelöscht.
 - Die Status `In progress` setzt die Autorin und `In review` die Reviewerin selbst.
 - Commits erfolgen mit der HTW-E-Mail.
+
+---
+## Pull Request-Template
+```
+## Was wurde gemacht?
+<!-- Was sich geändert hat, in 1 bis 3 Stichpunkten. -->
+
+## Zugehörige User Story
+Closes #<!-- Issuenummer, z. B. 8 -->
+
+## Worauf soll die Reviewerin achten?
+
+<!-- Was soll die Reviewerin besonders prüfen oder testen? Gibt es offene Fragen oder Besonderheiten? -->
+
+## Testanleitung
+1.
+2.
+
+## Checkliste (Autorin)
+
+- [ ] Die Akzeptanzkriterien des Sub-Issues sind erfüllt.
+- [ ] Die Tests laufen lokal durch und die Anwendung startet.
+- [ ] Die CI-Pipeline ist grün (sobald eingerichtet).
+- [ ] Der PR enthält keine unbeteiligten Dateien oder Debug-Ausgaben.
+- [ ] GitHub zeigt keinen Merge-Konflikt mit `main` an.
+- [ ] Eine andere Person ist als Reviewerin eingetragen.
+- [ ] Doku angepasst oder nicht nötig
+
+## Checkliste  (Reviewerin)
+
+- [ ] Alle Akzeptanzkriterien des Sub-Issues sind erfüllt.
+- [ ] Der Code ist verständlich und folgt den Namenskonventionen.
+- [ ] Für die neue Funktionalität gibt es Tests.
+- [ ] Der PR entspricht der DoR and DoD.
+- [ ] Der `Status` des Issues im Board steht auf `In review`.
+
+<!--
+Kommentare in der Review:
+  "Muss:"      muss vor dem Approve geändert werden.
+  "Vorschlag:" ist optional, die Autorin entscheidet.
+Ablauf: Review → ggf. Request changes → Autorin überarbeitet, antwortet und klickt "Re-request review" → Reviewerin löst Threads auf und gibt Approve → Autorin mergt und löscht den Branch.
+-->
+```
 
 ---
 
