@@ -55,6 +55,7 @@
   - [[22.10.26 Sprint Planning]]
   - [[25.10.26 Online-Meeting]]
   - [[29.10.26 Agenda & Protokoll]]
+  - [[05.11.26 Agenda & Protokoll]]
   - [[Fragen an die Betreuenden]]
 
 
