@@ -10,7 +10,7 @@ Begriffe, Befehle und Fehlerbehebung stehen auf der Seite [[Git und GitHub Workf
 
 | Schritt | Was | Wo |
 |---|---|---|
-| 1 | Sub-Issue auswählen, Status auf `In progress` setzen | GitHub Project |
+| 1 | Issue auswählen, Status auf `In progress` setzen | GitHub Project |
 | 2 | Branch aus `main` anlegen | Terminal |
 | 3 | Implementieren, committen, pushen | IDE + Terminal |
 | 4 | Pull Request erstellen, Status auf `In review` setzen | GitHub |
@@ -19,13 +19,13 @@ Begriffe, Befehle und Fehlerbehebung stehen auf der Seite [[Git und GitHub Workf
 | 7 | Lokalen Stand aktualisieren | Terminal |
 
 > [!Note]
-> Das gilt für **jedes** Sub-Issue einzeln: ein Sub-Issue, ein Branch, ein Pull Request.
+> Das gilt für **jedes** Issue einzeln: ein Issue, ein Branch, ein Pull Request.
 
 ---
 
-## 1. Sub-Issue auswählen
+## 1. Issue auswählen
 
-1. Nimm ein Sub-Issue aus dem aktuellen Sprint (Feld `Iteration`), das bisher keiner von uns zugewiesen ist.
+1. Nimm ein Issue aus dem aktuellen Sprint (Feld `Iteration`), das bisher keiner von uns zugewiesen ist.
 2. Weise es dir zu (**Assignees**).
 3. Setze im Project-Board den `Status` auf `In progress`.
 
@@ -78,12 +78,6 @@ Vor dem Push lokal prüfen, dass die Anwendung startet und die Tests durchlaufen
 > [!IMPORTANT]
 > Ohne `Closes #N` in der PR-Beschreibung (oder in einem Commit, der nach `main` gelangt) bleibt das Issue nach dem Merge offen und das Board zeigt einen falschen Stand.
 
-**Vor dem Anfordern der Review prüfen:**
-- [ ] Die Akzeptanzkriterien des Sub-Issues sind erfüllt.
-- [ ] Die Tests laufen lokal durch (und die CI-Pipeline ist grün, sobald eingerichtet).
-- [ ] Der PR enthält keine unbeteiligten Dateien oder Debug-Ausgaben.
-- [ ] GitHub zeigt keinen Merge-Konflikt (mit main!) an.
-
 ---
 
 ## 5. Review
@@ -92,7 +86,7 @@ Reviewer:in zu sein heißt:
 1. Reiter **Pull requests** → den PR öffnen, bei dem du als Reviewer eingetragen bist.
 2. Reiter **Files changed** → Code lesen. Bei Fragen oder Verbesserungen auf eine Zeile klicken und kommentieren.
 3. Prüfen:
-   - Sind alle Akzeptanzkriterien des Sub-Issues erfüllt?
+   - Sind alle Akzeptanzkriterien des Issues erfüllt?
    - Ist der Code verständlich und folgt den Namenskonventionen?
    - Gibt es Tests für die neue Funktionalität?
    - Stimmt er mit der [[Definition of Done and Ready]] überein?
@@ -127,7 +121,7 @@ Sobald der PR freigegeben ist, mergt die **Autorin** ihren eigenen PR. Vorher pr
 Dann:
 1. Unten im PR **Merge** → **Confirm**. 
 > [!NOTE] 
-> Prüfen ob wir squash+merge nutzen möchten. So entsteht pro Sub-Issue ein Commit auf `main`.
+> Prüfen ob wir squash+merge nutzen möchten. So entsteht pro Issue ein Commit auf `main`.
 2. **Delete branch** klicken.
 3. GitHub schließt das Issue automatisch (`Closes #N`), der Board-Status wechselt auf `Done`.
 
@@ -213,7 +207,6 @@ Closes/Fixes #<!-- Issuenummer, z. B. 8 -->
 - [ ] Die Tests laufen lokal durch und die Anwendung startet.
 - [ ] Die CI-Pipeline ist grün (sobald eingerichtet).
 - [ ] Der PR enthält keine unbeteiligten Dateien oder Debug-Ausgaben.
-- [ ] GitHub zeigt keinen Merge-Konflikt mit `main` an.
 - [ ] Eine andere Person ist als Reviewerin eingetragen.
 - [ ] Doku angepasst oder nicht nötig.
 
