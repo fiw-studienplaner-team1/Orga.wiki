@@ -1,4 +1,4 @@
-> Stand: 31.10.2026 · verantwortlich: Janina · beschlossen am XY.XY.2026
+> Stand: 31.10.2026 · verantwortlich: Janina · beschlossen am 05.11.2026
 
 So kommt Code bei uns von einem Issue nach `main`. Jede Änderung läuft über einen Pull Request (PR) und wird von mindestens einer anderen Person geprüft. Niemand pusht direkt auf `main`.
 
