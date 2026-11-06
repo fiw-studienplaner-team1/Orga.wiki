@@ -30,7 +30,7 @@
 
 **Produkt**
 - [Projektaufgabe](Projektaufgabe)
-- [[Produktziel/-vision]]
+- [[Produktziel und Vision]]
 - [Stakeholderanalyse](Stakeholderanalyse)
 - [[Use‐Case‐Diagramme]]
 - [[Feature Ideen]]
