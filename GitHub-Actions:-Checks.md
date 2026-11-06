@@ -8,18 +8,18 @@ Ausprobiert habe ich es im Übungs-Repo `git-uebung`. Im echten Projekt gehen wi
 
 ## Inhaltsverzeichnis
 
-1. [[Was ist das?](https://chatgpt.com/c/6aee5df8-93a8-83eb-89b9-d89e1d2dcc8b#1-was-ist-das)](#1-was-ist-das)
-2. [[Wörter kurz erklärt](https://chatgpt.com/c/6aee5df8-93a8-83eb-89b9-d89e1d2dcc8b#2-w%C3%B6rter-kurz-erkl%C3%A4rt)](#2-wörter-kurz-erklärt)
-3. [[Wo passt ein Check in unseren Workflow?](https://chatgpt.com/c/6aee5df8-93a8-83eb-89b9-d89e1d2dcc8b#3-wo-passt-ein-check-in-unseren-workflow)](#3-wo-passt-ein-check-in-unseren-workflow)
-4. [[Einen Check einbauen (Schritt für Schritt)](https://chatgpt.com/c/6aee5df8-93a8-83eb-89b9-d89e1d2dcc8b#4-einen-check-einbauen-schritt-f%C3%BCr-schritt)](#4-einen-check-einbauen-schritt-für-schritt)
-5. [[Checks für das echte Projekt](https://chatgpt.com/c/6aee5df8-93a8-83eb-89b9-d89e1d2dcc8b#5-checks-f%C3%BCr-das-echte-projekt)](#5-checks-für-das-echte-projekt)
-   - [[5.1 Backend (Java, Maven)](https://chatgpt.com/c/6aee5df8-93a8-83eb-89b9-d89e1d2dcc8b#51-backend-java-maven)](#51-backend-java-maven)
-   - [[5.2 Frontend (Angular, Node)](https://chatgpt.com/c/6aee5df8-93a8-83eb-89b9-d89e1d2dcc8b#52-frontend-angular-node)](#52-frontend-angular-node)
-   - [[5.3 Regel-Check (für alle Repos)](https://chatgpt.com/c/6aee5df8-93a8-83eb-89b9-d89e1d2dcc8b#53-regel-check-f%C3%BCr-alle-repos)](#53-regel-check-für-alle-repos)
-6. [[Check zur Pflicht machen (Ruleset)](https://chatgpt.com/c/6aee5df8-93a8-83eb-89b9-d89e1d2dcc8b#6-check-zur-pflicht-machen-ruleset)](#6-check-zur-pflicht-machen-ruleset)
-7. [[Was ist keine Action?](https://chatgpt.com/c/6aee5df8-93a8-83eb-89b9-d89e1d2dcc8b#7-was-ist-keine-action)](#7-was-ist-keine-action)
-8. [[Vorher im Team klären](https://chatgpt.com/c/6aee5df8-93a8-83eb-89b9-d89e1d2dcc8b#8-vorher-im-team-kl%C3%A4ren)](#8-vorher-im-team-klären)
-9. [[Kurz-Spickzettel](https://chatgpt.com/c/6aee5df8-93a8-83eb-89b9-d89e1d2dcc8b#9-kurz-spickzettel)](#9-kurz-spickzettel)
+1. [Was ist das?](#1-was-ist-das)
+2. [Wörter kurz erklärt](#2-wörter-kurz-erklärt)
+3. [Wo passt ein Check in unseren Workflow?](#3-wo-passt-ein-check-in-unseren-workflow)
+4. [Einen Check einbauen](#4-einen-check-einbauen-schritt-für-schritt)
+5. [Checks für das echte Projekt](#5-checks-für-das-echte-projekt)
+   - [5.1 Backend (Java, Maven)](#51-backend-java-maven)
+   - [5.2 Frontend (Angular, Node)](#52-frontend-angular-node)
+   - [5.3 Regel-Check (für alle Repos)](#53-regel-check-für-alle-repos)
+6. [Check zur Pflicht machen (Ruleset)](#6-check-zur-pflicht-machen-ruleset)
+7. [Was ist keine Action?](#7-was-ist-keine-action)
+8. [Vorher im Team klären](#8-vorher-im-team-klären)
+9. [Kurz-Spickzettel](#9-kurz-spickzettel)
 
 ---
 
