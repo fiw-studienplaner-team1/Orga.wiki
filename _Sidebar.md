@@ -15,6 +15,7 @@
 * [Git und GitHub-Workflow](Git-und-GitHub-Workflow)
   * [[Git-Übung]]
   * [[Pull‐Requests‐Workflow]]
+  * [[Anleitung: main‐Branch im Repo schützen]]
 * [How-to Issues anlegen](How-to-Issues-anlegen)
   * [Templates zu Epics und Tasks](Templates-Issues)
   * [Templates zu User Story](Templates-zu-User-Story)
