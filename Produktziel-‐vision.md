@@ -1,0 +1,3 @@
+Produktziel: Für FIW-Studentinnen, die ihren Studienverlauf im Blick behalten und vorausplanen möchten, und für Lehrende, die den Fortschritt ihrer Jahrgänge verstehen wollen, ist der Studienplaner ein Organisationstool, das den Studienverlauf einfach, übersichtlich und individuell darstellt und die Daten zu anonymisierten Statistiken auswertet. Anders als das LSF und die StuPO zeigt unser Produkt nicht nur bisherige Leistungen, sondern ermöglicht eine flexible, vorausschauende und intuitive Planung des gesamten Studiums.
+
+Produktvision: Kein Plan? Jetzt schon! Der Studienplaner zeigt dir deinen Weg durchs Studium und Lehrenden die Statistiken zu ihren Jahrgängen.
