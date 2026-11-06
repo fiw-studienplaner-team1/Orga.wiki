@@ -1,55 +1,300 @@
-<html><head></head><body><h1>Git-Katalog: Befehle zum Kopieren</h1>
-<p>Alle Befehle gibst du im <strong>Terminal</strong> ein (in IntelliJ: unten links <strong>Terminal</strong>, oder <code>Alt+F12</code>).
-Text in spitzen Klammern wie <code>&lt;branch&gt;</code> ersetzt du durch deinen eigenen Wert, ohne die Klammern.</p>
-<p>Im echten Projekt gelten zuerst die Regeln aus dem <strong>Git-Workflow</strong> im Team-Wiki (Branch-Namen, Commit-Nachrichten, Merge-Art).</p>
+# Git-Katalog: Befehle zum Nachschlagen
+
+Dieser Katalog dient als schnelle Hilfe für häufig verwendete Git-Befehle. Er erklärt kurz, was ein Befehl macht und wann er eingesetzt wird.
+
+Die verbindlichen Regeln zur Zusammenarbeit im Team sind im [Git- und GitHub-Workflow](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow) dokumentiert.
+
+## Inhaltsverzeichnis
+
+1. [Schnellzugriff – die wichtigsten Befehle](#1-schnellzugriff--die-wichtigsten-befehle)
+2. [Änderungen prüfen und Dateien vorbereiten](#2-änderungen-prüfen-und-dateien-vorbereiten)
+3. [Commit erstellen und Änderungen hochladen](#3-commit-erstellen-und-änderungen-hochladen)
+4. [Aktuellen Stand von GitHub holen](#4-aktuellen-stand-von-github-holen)
+5. [Rebase und Konflikte lösen](#5-rebase-und-konflikte-lösen)
+6. [Änderungen rückgängig machen](#6-änderungen-rückgängig-machen)
+7. [Branches verwalten und aufräumen](#7-branches-verwalten-und-aufräumen)
+8. [Fehlermeldungen und Lösungen](#8-fehlermeldungen-und-lösungen)
+9. [Repository einrichten und navigieren](#9-repository-einrichten-und-navigieren)
+10. [.gitignore und Sonderfälle](#10-gitignore-und-sonderfälle)
 
 ---
 
-## 1. Der Standard-Ablauf in 10 Zeilen
+## 1. Schnellzugriff – die wichtigsten Befehle
 
-So arbeitest du an jeder Aufgabe:
+| Befehl | Funktion |
+|---|---|
+| `git status` | Änderungen und aktuellen Status anzeigen |
+| `git branch --show-current` | Aktuellen Branch anzeigen |
+| `git switch <branch>` | Zu einem Branch wechseln |
+| `git fetch origin` | Aktuelle Informationen von GitHub abrufen |
+| `git add <datei>` | Datei für den nächsten Commit vormerken |
+| `git commit -m "feat: Beschreibung"` | Änderungen lokal speichern |
+| `git push` | Commits zu GitHub hochladen |
+| `git pull` | Änderungen von GitHub holen und integrieren |
+| `git diff` | Eigene Änderungen anzeigen |
+| `git log --oneline -5` | Letzte fünf Commits anzeigen |
 
-```bash
-git switch main                      # auf main wechseln
-git pull                             # neuesten Stand holen
-git switch -c feature/<name>         # neuen Branch anlegen
-# ... Dateien ändern und speichern ...
-git status                           # sehen, was sich geändert hat
-git add <datei>                      # nur die eigenen Dateien vormerken
-git commit -m "Was ich geändert habe"
-git push -u origin feature/<name>    # beim ersten Push mit -u, danach nur git push
-# auf GitHub: Pull Request erstellen, Reviewer eintragen
-# nach dem Merge: aufräumen (siehe Abschnitt 9)
-```
+## 2. Änderungen prüfen und Dateien vorbereiten
 
----
-
-## 2. Wo bin ich? Im Terminal navigieren
+### Änderungen anzeigen
 
 ```bash
-pwd              # zeigt den aktuellen Ordner
-ls               # zeigt den Inhalt (Windows: dir)
-ls -a            # zeigt auch versteckte Dateien, z. B. .git und .gitignore
-cd <ordner>      # in einen Ordner hineingehen
-cd ..            # einen Ordner nach oben
-cd ../..         # zwei Ordner nach oben
-cd ~             # in den Home-Ordner
-cd -             # zurück in den vorherigen Ordner
+git status                          # Alle Änderungen anzeigen
+git diff                            # Noch nicht vorgemerkte Änderungen
+git diff --staged                   # Vorgemerkte Änderungen
+git log --oneline -5                # Letzte fünf Commits
+git show                            # Letzten Commit anzeigen
+git diff origin/main...HEAD --stat  # Änderungen gegenüber main
 ```
 
-Prüfen, ob ich in einem Git-Repo bin:
+### Dateien für einen Commit vormerken
 
 ```bash
-git status
+git add <datei>                     # Einzelne Datei vormerken
+git add <ordner>/<datei>            # Datei mit Pfad vormerken
+git status                          # Vormerkung kontrollieren
 ```
 
-Kommt `fatal: not a git repository`, bin ich im falschen Ordner. Mit `pwd` und `ls -a` suchen, wo der Ordner `.git` liegt. Das ist der Hauptordner des Repos.
+**Achtung:** `git add .` kann auch unerwünschte lokale Dateien vormerken, beispielsweise `.idea/`. Deshalb besser gezielt einzelne Dateien hinzufügen.
 
----
+### Vorgemerkte Dateien wieder entfernen
 
-## 3. Einmal pro Repo einrichten
+```bash
+git restore --staged <datei>
+```
 
-Repo klonen (nur beim ersten Mal):
+Die Änderungen bleiben erhalten, werden aber nicht mehr für den nächsten Commit vorgemerkt.
+
+## 3. Commit erstellen und Änderungen hochladen
+
+### Commit erstellen
+
+```bash
+git commit -m "feat: Registrierungsformular hinzugefuegt"
+```
+
+Die Commit-Nachricht muss den Vorgaben aus dem Git-Workflow entsprechen.
+
+### Letzten Commit korrigieren
+
+Datei vergessen oder Nachricht falsch geschrieben?
+
+```bash
+git add <datei>
+git commit --amend
+```
+
+**Achtung:** Nur verwenden, solange der Commit noch nicht zu GitHub gepusht wurde.
+
+### Änderungen zu GitHub hochladen
+
+Erster Push eines neuen Branches:
+
+```bash
+git push -u origin <branch>
+```
+
+Weitere Pushes:
+
+```bash
+git push
+```
+
+Nach einem Rebase:
+
+```bash
+git push --force-with-lease -u origin <branch>
+```
+
+`--force-with-lease` wird benötigt, weil sich durch den Rebase die Commit-IDs ändern. Es schützt davor, zwischenzeitlich hochgeladene Änderungen anderer Personen unbemerkt zu überschreiben.
+
+## 4. Aktuellen Stand von GitHub holen
+
+### Unterschiede zwischen lokalem und entferntem Stand
+
+```bash
+git fetch origin
+```
+
+Ruft neue Informationen von GitHub ab, verändert aber den eigenen Branch nicht.
+
+Neue Commits anzeigen:
+
+```bash
+git log HEAD..origin/main --oneline
+```
+
+### Änderungen übernehmen
+
+```bash
+git pull
+```
+
+Holt die Änderungen von GitHub und integriert sie in den aktuellen Branch.
+
+Eigene ungespeicherte Änderungen vorher committen oder zwischenlagern.
+
+### Änderungen vorübergehend zwischenlagern
+
+```bash
+git stash
+git stash list
+git stash pop
+```
+
+- `stash`: Änderungen vorübergehend speichern.
+- `stash list`: Gespeicherte Änderungen anzeigen.
+- `stash pop`: Änderungen wiederherstellen und aus dem Stash entfernen.
+
+## 5. Rebase und Konflikte lösen
+
+### Eigenen Branch auf den aktuellen Stand bringen
+
+```bash
+git fetch origin
+git rebase origin/main
+```
+
+Damit werden die eigenen Commits auf den aktuellen Stand von `main` gesetzt.
+
+### Rebase-Konflikt lösen
+
+1. Git zeigt an, welche Datei einen Konflikt enthält.
+2. Die betroffene Datei öffnen.
+3. Entscheiden, welche Inhalte übernommen werden sollen.
+4. Konfliktmarkierungen (`<<<<<<<`, `=======`, `>>>>>>>`) vollständig entfernen.
+5. Datei speichern.
+
+Anschließend:
+
+```bash
+git add <datei>
+git rebase --continue
+```
+
+Bei mehreren Konflikten die Schritte wiederholen, bis der Rebase abgeschlossen ist.
+
+Danach:
+
+```bash
+git push --force-with-lease -u origin <branch>
+```
+
+### Rebase abbrechen
+
+Wenn du nicht weiterkommst oder die falsche Entscheidung getroffen hast:
+
+```bash
+git rebase --abort
+```
+
+Damit wird der Zustand vor Beginn des Rebase wiederhergestellt.
+
+**Wichtig:** Konflikte werden gemäß Team-Workflow im eigenen Feature-Branch gelöst, niemals durch direkte Änderungen auf `main`.
+
+## 6. Änderungen rückgängig machen
+
+| Situation | Befehl |
+|---|---|
+| Datei aus dem Staging entfernen | `git restore --staged <datei>` |
+| Lokale Dateiänderungen verwerfen | `git restore <datei>` |
+| Letzten lokalen Commit zurücknehmen, Änderungen behalten | `git reset --soft HEAD~1` |
+| Änderungen zwischenlagern | `git stash` |
+| Zwischenlagerung wiederherstellen | `git stash pop` |
+| Rebase abbrechen | `git rebase --abort` |
+
+**Achtung:** `git restore <datei>` verwirft die lokalen Änderungen an dieser Datei unwiderruflich.
+
+`git reset --soft HEAD~1` nur verwenden, wenn der Commit noch nicht gepusht wurde.
+
+## 7. Branches verwalten und aufräumen
+
+### Branches anzeigen
+
+```bash
+git branch                  # Lokale Branches anzeigen
+git branch -r               # Remote-Branches anzeigen
+git branch -vv              # Branches mit Remote-Verbindung
+git branch --show-current   # Aktuellen Branch anzeigen
+```
+
+### Zu einem Branch wechseln
+
+```bash
+git switch <branch>
+```
+
+Einen von einer anderen Person erstellten Branch lokal aufrufen:
+
+```bash
+git fetch origin
+git switch <branch>
+```
+
+### Nach einem Merge aufräumen
+
+```bash
+git switch main
+git pull
+git branch -d <branch>
+git fetch --prune
+```
+
+### Branch löschen, der nicht gemergt wurde
+
+```bash
+git switch main
+git branch -D <branch>
+```
+
+**Achtung:** `-D` erzwingt das Löschen. Nicht gemergte Änderungen können dabei verloren gehen.
+
+Remote-Branch löschen:
+
+```bash
+git push origin --delete <branch>
+```
+
+## 8. Fehlermeldungen und Lösungen
+
+| Fehlermeldung | Ursache und Lösung |
+|---|---|
+| `fatal: not a git repository` | Falscher Ordner. Mit `pwd` und `ls -a` den Repository-Ordner suchen. |
+| `command not found: git` | Git installieren und Terminal neu starten. |
+| `Author identity unknown` | Name und HTW-E-Mail konfigurieren (siehe Abschnitt 9). |
+| `Permission denied` / `403` | GitHub-Einladung prüfen und Write-Rechte kontrollieren. |
+| `has no upstream branch` | Ersten Push mit `git push -u origin <branch>` durchführen. |
+| `rejected ... non-fast-forward` | `git fetch origin`, anschließend `git rebase origin/main` und erneut pushen. |
+| `CONFLICT ...` | Rebase-Konflikt lösen (siehe Abschnitt 5). |
+| `pathspec did not match any files` | Dateipfad oder aktuellen Ordner mit `pwd` und `git status` prüfen. |
+| `push declined due to email privacy restrictions` | HTW-E-Mail in der Git-Konfiguration und im GitHub-Konto prüfen. |
+| `Please tell me who you are` | Name und E-Mail für das Repository einstellen. |
+| `force-with-lease` wird abgelehnt | Erneut `git fetch origin` und `git rebase origin/main` ausführen. |
+
+### GitHub zeigt einen Check nicht an
+
+- Prüfen, ob die Workflow-Datei unter `.github/workflows/` liegt.
+- Im Repository den Reiter Actions öffnen.
+- Prüfen, ob der Workflow aktiviert ist.
+
+## 9. Repository einrichten und navigieren
+
+### Ordnernavigation
+
+```bash
+pwd                  # Aktuellen Ordner anzeigen
+ls                   # Ordnerinhalt anzeigen
+ls -a                # Auch versteckte Dateien anzeigen
+cd <ordner>          # In einen Ordner wechseln
+cd ..                # Eine Ebene nach oben
+cd ../..             # Zwei Ebenen nach oben
+cd ~                 # Home-Verzeichnis öffnen
+cd -                 # Zum vorherigen Ordner zurückkehren
+```
+
+### Repository klonen
+
+Nur beim ersten Herunterladen:
 
 ```bash
 cd ~/Documents
@@ -57,7 +302,9 @@ git clone https://github.com/<organisation>/<repo>.git
 cd <repo>
 ```
 
-Name und HTW-E-Mail für **dieses** Repo einstellen (ohne `--global`):
+### Name und E-Mail einstellen
+
+Einmal pro Repository:
 
 ```bash
 git config user.name "Vorname Nachname"
@@ -69,358 +316,26 @@ Kontrolle:
 ```bash
 git config user.name
 git config user.email
-git remote -v        # zeigt, mit welchem GitHub-Repo das Repo verbunden ist
+git remote -v
 ```
 
-Das muss nach **jedem** `git clone` im neuen Repo einmal gemacht werden. Sonst werden Commits mit der privaten E-Mail gemacht und nicht zugeordnet.
+Die HTW-E-Mail muss zusätzlich im GitHub-Konto hinterlegt und bestätigt sein.
 
-Die E-Mail muss auch bei GitHub hinterlegt und bestätigt sein: **GitHub → Settings → Emails**.
+### Versehentlich auf main committet
 
----
-
-## 4. Änderungen ansehen
+Wenn der Commit noch nicht gepusht wurde, kann er auf den richtigen Branch übertragen werden:
 
 ```bash
-git status                           # was ist neu, geändert, vorgemerkt?
-git diff                             # Änderungen, die noch nicht vorgemerkt sind
-git diff --staged                    # Änderungen, die vorgemerkt sind
-git log --oneline -5                 # die letzten 5 Commits, kurz
-git show                             # der letzte Commit mit seiner Änderung
-git diff origin/main...HEAD --stat   # welche Dateien ändert mein Branch gegenüber main?
+git log --oneline -5
+git switch <issue-branch>
+git cherry-pick <commit-id>
 ```
 
-In langen Anzeigen verlässt du die Ansicht mit `q`.
+Anschließend den lokalen `main` nach Rücksprache bzw. gemäß Team-Workflow wiederherstellen. Nicht eigenständig einen bereits gepushten Commit auf `main` zurücksetzen.
 
-So liest du `git status`:
+## 10. .gitignore und Sonderfälle
 
-| Abschnitt | Bedeutung |
-| --- | --- |
-| Untracked files | Git kennt die Datei noch nicht |
-| Changes not staged for commit | Datei geändert, aber noch nicht mit `git add` vorgemerkt |
-| Changes to be committed | Vorgemerkt, wird beim nächsten Commit gespeichert |
-
----
-
-## 5. Branches
-
-```bash
-git branch                           # lokale Branches, aktueller mit *
-git branch -r                        # Branches auf GitHub (origin/...)
-git branch -vv                       # lokale Branches mit Verbindung zu GitHub
-git branch --show-current            # Name des aktuellen Branches
-
-git switch <branch>                  # auf einen Branch wechseln
-git switch -c <neuer-branch>         # neuen Branch anlegen und wechseln
-git switch -c <neuer-branch> origin/main   # neuen Branch auf Basis von origin/main
-
-git branch -m <neuer-name>           # aktuellen Branch umbenennen
-```
-
-Einen Branch von jemand anderem lokal ansehen (zum Prüfen eines PR):
-
-```bash
-git fetch
-git switch <branch-der-anderen>
-```
-
-Danach zurück: `git switch main`.
-
-Branch löschen:
-
-```bash
-git branch -d <branch>               # lokal löschen (nur wenn schon gemergt)
-git branch -D <branch>               # lokal löschen, erzwingen (z. B. nach geschlossenem PR)
-git push origin --delete <branch>    # auf GitHub löschen
-git fetch --prune                    # veraltete origin/...-Einträge aufräumen
-```
-
-Man kann nie den Branch löschen, auf dem man gerade ist. Vorher mit `git switch main` wechseln.
-
----
-
-## 6. Commit und Push
-
-### Vormerken und committen
-
-```bash
-git add <datei>                      # eine Datei vormerken
-git add <ordner>/<datei>             # Datei mit Pfad vormerken
-git status                           # kontrollieren
-git commit -m "Kurze Beschreibung"
-```
-
-Wichtig:
-
-- Immer nur die **eigenen** Dateien vormerken. Kein `git add .`, sonst kommen z. B. `.idea/` oder andere lokale Dateien mit.
-- Der Pfad hängt davon ab, wo ich im Terminal bin. Im Hauptordner `git add team/elwira.md`, im Ordner `team` nur `git add elwira.md`.
-- `git add` ist **kein** Commit. Es merkt die Datei nur vor. Erst `git commit` speichert sie lokal.
-- Vorher kurz `git config user.email` prüfen.
-
-### Hochladen
-
-```bash
-git push -u origin <branch>          # erster Push eines neuen Branches, speichert die Verbindung
-git push                             # alle weiteren Pushes auf demselben Branch
-```
-
-`-u` brauche ich pro Branch nur einmal. Ohne `-u` beim ersten Push kommt `has no upstream branch`.
-
-Verbindung nachträglich setzen:
-
-```bash
-git branch --set-upstream-to=origin/<branch> <branch>
-```
-
-### Reihenfolge merken
-
-1. `git add` = Datei in den Warenkorb legen
-2. `git commit` = Warenkorb lokal speichern
-3. `git push` = zu GitHub hochladen, erst dann sehen es die anderen
-
----
-
-## 7. Pull: neuen Stand von GitHub holen
-
-```bash
-git pull                             # holen und in den aktuellen Branch einfügen
-git fetch                            # nur holen, nichts verändern
-git log HEAD..origin/<branch> --oneline   # was ist auf GitHub neu?
-```
-
-`git pull` ist `git fetch` plus einfügen.
-
-Vorher eigene Änderungen committen oder zur Seite legen:
-
-```bash
-git stash                            # Änderungen zur Seite legen
-git pull
-git stash pop                        # Änderungen wieder holen
-```
-
-### Meldung "divergent branches"
-
-Lokal und auf GitHub gibt es unterschiedliche neue Commits. Git fragt, wie es zusammenführen soll. Die einfache Variante ist ein Merge:
-
-```bash
-git pull --no-rebase                 # einmalig, ändert keine Einstellung
-```
-
-Oder nur für dieses Repo festlegen:
-
-```bash
-git config pull.rebase false
-git pull
-```
-
-Ohne `--global`, damit es nur in diesem Repo gilt.
-
-### Lokalen Stand komplett durch GitHub ersetzen
-
-**Achtung: Das löscht lokale Commits und nicht gespeicherte Änderungen an bekannten Dateien. Es ist nicht rückgängig zu machen.**
-
-```bash
-git branch backup                    # Sicherheitsnetz: aktuellen Stand sichern
-git fetch
-git reset --hard origin/<branch>
-```
-
-Neue, noch nicht verfolgte Dateien (Untracked) bleiben erhalten.
-
----
-
-## 8. Pull Request: erstellen, prüfen, mergen, schließen
-
-### Erstellen
-
-1. Branch pushen (`git push -u origin <branch>`).
-2. Im Terminal steht ein Link `.../pull/new/<branch>`. Öffnen. Oder im Repo auf **Compare & pull request** klicken.
-3. Titel und Beschreibung ausfüllen (Vorlage in Abschnitt 15).
-4. Rechts bei **Reviewers** auf das Zahnrad klicken und eine andere Person wählen.
-5. **Create pull request** klicken.
-
-Vor dem Erstellen den Diff ansehen (Reiter **Files changed**). Es soll nur drinstehen, was drinstehen soll, und keine Dateien wie `.idea/`.
-
-### Nachträglich ändern
-
-- Titel: Stift-Symbol neben dem Titel.
-- Beschreibung: drei Punkte oben rechts am Text, dann **Edit**.
-- Reviewer: Zahnrad rechts bei **Reviewers**. Das geht jederzeit, solange der PR nicht gemergt ist.
-- Code ändern: lokal korrigieren, dann
-
-```bash
-git add <datei>
-git commit -m "Korrektur"
-git push
-```
-
-Der PR aktualisiert sich automatisch.
-
-Im PR-Diff ist bei einer neuen Datei immer alles grün. Die einzelne Korrektur siehst du im Reiter **Commits** beim neuesten Commit.
-
-### Fremden PR prüfen
-
-1. PR öffnen, Reiter **Files changed**.
-2. Optional: Auf das `+` neben einer Zeile klicken und einen Kommentar schreiben.
-   - **Comment** schickt den Kommentar sofort einzeln ab.
-   - **Start a review** sammelt Kommentare zuerst nur bei dir, sie werden erst mit **Submit review** sichtbar.
-3. Oben rechts **Review changes** klicken:
-   - **Comment**: nur Anmerkungen
-   - **Approve**: passt, von mir aus mergen
-   - **Request changes**: es muss noch etwas geändert werden
-4. **Submit review** klicken. Das Textfeld ist optional, ein Satz reicht ("Passt, nur eine Datei geändert").
-
-Wenn ich den Branch selbst ausprobieren will:
-
-```bash
-git fetch
-git switch <branch-der-anderen>
-# ausprobieren, Tests laufen lassen
-git switch main
-```
-
-### Mergen (eigenen PR, nach Freigabe)
-
-1. Im PR unten **Merge pull request** klicken. Den Pfeil daneben **nicht** ändern, solange das Team nichts anderes festgelegt hat.
-2. **Confirm merge** klicken.
-3. **Delete branch** klicken.
-
-Die drei Merge-Arten:
-
-| Art | Was passiert |
-| --- | --- |
-| Create a merge commit | Alle Commits kommen auf `main`, dazu ein Merge-Commit. Das ist der Standard bei uns. |
-| Squash and merge | Alle Commits des PR werden zu einem einzigen zusammengefasst. |
-| Rebase and merge | Commits kommen einzeln und ohne Merge-Commit auf `main`, mit neuen Hashes. |
-
-### Schließen ohne Mergen (z. B. Test-PR)
-
-1. Im PR ganz unten **Close pull request** klicken. **Nicht** auf Merge klicken.
-2. Danach **Delete branch** klicken.
-3. Lokal aufräumen (Abschnitt 9).
-
----
-
-## 9. Aufräumen nach dem Merge oder Schließen
-
-Nach einem **Merge**:
-
-```bash
-git switch main
-git pull
-git branch -d <branch>               # lokalen Branch löschen
-git fetch --prune                    # veraltete Einträge entfernen
-```
-
-Nach dem **Schließen ohne Merge**:
-
-```bash
-git switch main
-git pull
-git branch -D <branch>               # großes D, weil der Branch nie gemergt wurde
-git fetch --prune
-```
-
-Den Branch auf GitHub löschen, falls das noch nicht über **Delete branch** passiert ist:
-
-```bash
-git push origin --delete <branch>
-```
-
-Vorher prüfen, ob auf dem Branch noch Arbeit liegt:
-
-```bash
-git log origin/<branch> --oneline -3
-```
-
-Mit dem Branch sind auch alle Dateien weg, die nur dort lagen. Wichtiges vorher woanders sichern.
-
-Kontrolle:
-
-```bash
-git branch                           # nur noch die gewünschten lokalen Branches
-git branch -r                        # keine gelöschten origin/... mehr
-```
-
----
-
-## 10. Merge-Konflikte lösen
-
-Ein Konflikt entsteht, wenn zwei Personen dieselbe Stelle geändert haben. Das ist normal und kein Fehler.
-
-Neuen Stand von `main` auf den eigenen Branch holen:
-
-```bash
-git switch main
-git pull
-git switch <mein-branch>
-git merge main
-```
-
-Git meldet `CONFLICT (content): Merge conflict in <datei>`.
-
-Die Datei öffnen. Dort steht:
-
-```
-<<<<<<< HEAD
-meine Version
-=======
-Version aus main
->>>>>>> main
-```
-
-1. Entscheiden, was am Ende drinstehen soll, und den Text von Hand so bearbeiten.
-2. **Alle** Zeilen mit `<<<<<<<`, `=======` und `>>>>>>>` löschen.
-3. Speichern und abschließen:
-
-```bash
-git add <datei>
-git commit -m "Merge-Konflikt gelöst"
-git push
-```
-
-In IntelliJ geht es auch per **Git → Resolve Conflicts**. Dort ist links die eigene Version, rechts die aus `main`, in der Mitte das Ergebnis.
-
-Wenn ich mich verrannt habe, kann ich den Merge abbrechen:
-
-```bash
-git merge --abort
-```
-
-Konflikte werden seltener, wenn man **vor dem Arbeiten immer `git pull`** macht und Branches klein und kurz hält.
-
----
-
-## 11. Rückgängig machen
-
-```bash
-git restore --staged <datei>         # Datei aus dem Vormerken nehmen (git add rückgängig)
-git restore <datei>                  # Änderungen an der Datei verwerfen (Achtung: weg!)
-git reset --soft HEAD~1              # letzten Commit zurücknehmen, Änderungen bleiben vorgemerkt
-git stash                            # Änderungen zur Seite legen
-git stash list                       # was liegt zur Seite?
-git stash pop                        # zur Seite gelegte Änderungen zurückholen
-```
-
-`git reset --soft HEAD~1` nur benutzen, wenn der Commit **noch nicht gepusht** ist.
-
-Niemals `git push --force` benutzen, ohne es im Team abgesprochen zu haben. Es überschreibt Commits auf GitHub und kann die Arbeit anderer kaputtmachen.
-
-Eine Datei verschieben oder löschen, die Git schon kennt:
-
-```bash
-git mv <alter-pfad> <neuer-pfad>
-git rm <datei>
-```
-
-Danach committen und pushen.
-
----
-
-## 12. .gitignore
-
-Die `.gitignore` sagt Git, welche Dateien nicht ins Repo gehören (persönliche IDE-Einstellungen, Build-Ordner).
-
-Prüfen, ob es im Hauptordner schon eine gibt:
+### .gitignore anzeigen
 
 ```bash
 cat .gitignore
@@ -428,7 +343,7 @@ cat .gitignore
 
 Typische Einträge:
 
-```
+```gitignore
 .idea/
 *.iml
 .vscode/
@@ -438,119 +353,25 @@ build/
 node_modules/
 ```
 
-Wichtig:
+### Bereits getrackte Dateien aus Git entfernen
 
-- IntelliJ legt selbst eine `.gitignore` **im** Ordner `.idea` an. Die ignoriert nur ein paar Dateien darin, aber nicht den Ordner `.idea/` selbst.
-- Eine `.gitignore` im Hauptordner gilt für alle im Team. Änderungen laufen über Branch und Pull Request.
-- Sie wirkt nur für Dateien, die Git noch nicht verfolgt. Wenn `.idea/` schon einmal committed wurde:
+Wenn beispielsweise `.idea/` bereits im Repository liegt:
 
 ```bash
 git rm -r --cached .idea
 ```
 
-Nur für mich lokal ignorieren, ohne das Team zu betreffen:
+Die Dateien bleiben lokal erhalten, werden aber aus der Git-Verfolgung entfernt.
+
+### Dateien verschieben oder löschen
 
 ```bash
-echo ".idea/" >> .git/info/exclude
+git mv <alter-pfad> <neuer-pfad>
+git rm <datei>
 ```
+
+Danach Änderungen wie gewohnt vormerken und committen.
 
 ---
 
-
----
-
-## 13. Fehlermeldungen und was hilft
-
-| Meldung | Bedeutung | Lösung |
-| --- | --- | --- |
-| `fatal: not a git repository` | Ich bin im falschen Ordner | `pwd`, `ls -a`, in den Hauptordner des Repos wechseln |
-| `You have divergent branches` | Lokal und GitHub haben unterschiedliche neue Commits | `git pull --no-rebase` |
-| `There is no tracking information` / `has no upstream branch` | Branch ist nicht mit GitHub verbunden | `git push -u origin <branch>` oder `git pull origin <branch>` |
-| `rejected ... non-fast-forward` | Auf GitHub gibt es Commits, die lokal fehlen | `git fetch`, dann `git pull --no-rebase origin <branch>` |
-| `refusing to merge unrelated histories` | Die beiden Branches haben keinen gemeinsamen Ursprung | Nicht erzwingen. Stattdessen den Branch auf GitHub prüfen und im Zweifel einen neuen Branch-Namen nehmen (`git branch -m <neuer-name>`, dann pushen) oder den belegten Remote-Branch nach Rücksprache löschen |
-| `CONFLICT ... Merge conflict in ...` | Zwei Personen haben dieselbe Stelle geändert | Abschnitt 10 |
-| `pathspec '...' did not match any files` | Falscher Pfad oder falscher Ordner | `pwd` und `git status` prüfen, Pfad anpassen |
-| `push declined due to email privacy restrictions` | Die E-Mail im Commit ist nicht die bei GitHub bestätigte | `git config user.email` prüfen und setzen, siehe Abschnitt 3 |
-| `Please tell me who you are` | Name und E-Mail sind nicht eingestellt | Abschnitt 3 |
-| Check im PR erscheint nicht | Datei liegt am falschen Ort oder Actions sind aus | Pfad `.github/workflows/` prüfen, im Reiter **Actions** nachsehen |
-
----
-
-## 14. Vorlagen: Commit-Nachricht und PR-Beschreibung
-
-### Commit-Nachricht
-
-Kurz, in der Gegenwart oder im Imperativ, sagt was geändert wurde:
-
-```
-Steckbrief von Elwira hinzugefügt
-Validierung für E-Mail-Feld ergänzt
-Tippfehler in README korrigiert
-```
-
-Verbreitet sind auch Präfixe: `feat:`, `fix:`, `docs:`, `refactor:`. Was bei uns gilt, steht im Git-Workflow im Wiki.
-
-### PR-Beschreibung (kurzes Template)
-
-Datei im Repo: `.github/pull_request_template.md`
-
-```markdown
-## Was & Warum?
-<!-- Kurz: was geändert, wozu. Closes #123 (falls es ein Issue gibt) -->
-
-## Testen
-<!-- Wie kann man es prüfen? -->
-
-## Checkliste
-- [ ] Lokale Tests laufen durch
-- [ ] Code ist selbst reviewt
-- [ ] Doku wurde angepasst (falls nötig)
-```
-
-Ausgefülltes Beispiel:
-
-```markdown
-## Was & Warum?
-Steckbrief von Elwira als `team/elwira.md` hinzugefügt.
-
-## Testen
-1. Im Branch `feature/elwira` die Datei `team/elwira.md` öffnen
-2. Erwartet: Die Datei existiert und enthält den Steckbrief. Es wurden keine anderen Dateien geändert.
-
-## Checkliste
-- [x] Lokale Tests laufen durch (keine Tests vorhanden)
-- [x] Code ist selbst reviewt (Diff in "Files changed" geprüft)
-- [x] Doku wurde angepasst (nicht nötig)
-```
-
-Kästchen nur abhaken, wenn es wirklich geprüft ist.
-
-`Closes #42` verknüpft den PR mit Issue 42 und schließt es automatisch beim Merge. Nur schreiben, wenn es das Issue wirklich gibt.
-
----
-
-## 15. Begriffe kurz erklärt
-
-| Begriff | Bedeutung |
-| --- | --- |
-| Repo | Der Projektordner, den Git verwaltet |
-| Clone | Eine Kopie des Repos von GitHub auf meinen Laptop holen |
-| Branch | Eine eigene Arbeitslinie, damit `main` unverändert bleibt |
-| main | Der Hauptbranch mit dem gemeinsamen, geprüften Stand |
-| origin | Der Name für das Repo auf GitHub |
-| Staging / add | Eine Änderung für den nächsten Commit vormerken |
-| Commit | Eine gespeicherte Änderung in der lokalen Historie |
-| Push | Commits zu GitHub hochladen |
-| Fetch | Neuigkeiten von GitHub holen, ohne den eigenen Branch zu ändern |
-| Pull | Fetch plus direkt in den eigenen Branch einfügen |
-| Merge | Zwei Branches zusammenführen, mit einem zusätzlichen Merge-Commit |
-| Rebase | Eigene Commits neu auf den aktuellen Stand setzen, ohne Merge-Commit. Nur für Commits, die noch nicht gepusht sind. Wir nutzen Merge. |
-| Pull Request (PR) | Bitte, einen Branch nach `main` zu übernehmen, mit Review |
-| Review | Eine andere Person prüft den PR und gibt ihn frei |
-| Diff | Der Unterschied zwischen zwei Ständen, rot = entfernt, grün = hinzugefügt |
-| Konflikt | Zwei Personen haben dieselbe Stelle geändert, Git braucht eine Entscheidung |
-| Upstream / Tracking | Die gespeicherte Verbindung zwischen lokalem Branch und Branch auf GitHub |
-| Untracked | Git kennt die Datei noch nicht |
-| .gitignore | Liste von Dateien und Ordnern, die Git ignoriert |
-| GitHub Action | Automatischer Check, der bei einem PR startet |
-| YAML | Das Dateiformat, in dem eine GitHub Action beschrieben wird |
+**Weitere Informationen:** Verbindliche Regeln zu Branches, Commit-Nachrichten, Rebase, Pull Requests und Reviews stehen im [Git- und GitHub-Workflow](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow).
