@@ -19,11 +19,11 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 
 | Begriff | Bedeutung | Im Code (Englisch) |
 |---|---|---|
-| Modul | Eine Lehrveranstaltung aus der StuPO, z. B. Programmierung 1 | `module` |
+| Modul | Eine Lehrveranstaltung aus der StuPO, z. B. Programmierung 1 | `studyModule` |
 | Modulhandbuch | Beschreibung aller Module, **ändert sich jedes Semester** | `moduleHandbook` |
 | StuPO | Studien- und Prüfungsordnung, legt Module und Regeln fest | `studyRegulation` |
 | RStPO | Rahmenstudien- und Prüfungsordnung, regelt u. a., bis wann man die **ersten 3 Semester** erledigt haben muss | `frameworkRegulation` |
-| ECTS | Leistungspunkte, die man für ein bestandenes Modul bekommt | `credits` |
+| ECTS | Leistungspunkte, die man für ein bestandenes Modul bekommt | `ects` |
 | SWS | Semesterwochenstunden, Aufwand pro Woche | `weeklyHours` |
 | Fachsemester | Semester, in dem sich eine Person in diesem Studium befindet | `semester` |
 | Jahrgang | Alle, die im selben Semester angefangen haben | `cohort` |
