@@ -60,7 +60,8 @@ Als XXX möchte ich ....., um ....
 - [ ] Der Code ist erfolgreich auf `main` gemergt
 - [ ] Die Story steht auf dem Board in „Ready for Review"
 
-### Ergebnis: wenn es einen Artefakt gibt (Wiki Seite, Prototyp usw.) kann dieser angehängt werden ODER hier verlinkt werden
+### Ergebnis: 
+<!-- Wenn es ein Artefakt gibt (Wiki-Seite, Prototyp usw.), kann es hier verlinkt oder angehängt werden. -->
 
 ---
 ---
@@ -93,8 +94,9 @@ Als XXX möchte ich ....., um ....
 ### Definition of Done
 
 - [ ] Alle Akzeptanzkriterien sind erfüllt
-- [ ] Alle Aufgaben sind abgeschlossen
+- [ ] Alle Tasks sind abgeschlossen
 - [ ] Vier-Augen-Prinzip: Ergebnis wurde von einer zweiten Person geprüft
 - [ ] Board-Status ist auf "Ready for Review" gesetzt
 
-### Ergebnis: wenn es einen Artefakt gibt (Wiki Seite, Prototyp usw.) kann dieser angehängt werden ODER hier verlinkt werden
+### Ergebnis: 
+<!-- Wenn es ein Artefakt gibt (Wiki-Seite, Prototyp usw.), kann es hier verlinkt oder angehängt werden. -->
