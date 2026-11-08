@@ -1,23 +1,38 @@
-> Stand: 16.10.2026
-| > Stand: 01.11.2026
-| > Stand: 07.11.2026
-
 # How-to: Issues anlegen
 
+**Stand:** 07.11.2026 (Dokument erstellt am 16.10.26)
+**Status:** Entwurf – einzelne Konventionen müssen noch im Team abgestimmt werden.
 
 ## Inhaltsverzeichnis
 
-1. [Das passende Repository auswählen](#1-das-passende-repository-auswählen)
-2. [Issue im GitHub Project anlegen](#2-issue-im-github-project-anlegen)
-3. [Titel und Beschreibung ausfüllen](#3-titel-und-beschreibung-ausfüllen)
-4. [Issue-Typ und weitere Felder setzen](#4-issue-typ-und-weitere-felder-setzen)
-5. [Issue erstellen und anschließend ergänzen](#5-issue-erstellen-und-anschließend-ergänzen)
-6. [Automatische Issue-Templates](#6-automatische-issue-templates)
-7. [Checkliste](#7-checkliste)
+1. [Checkliste](#1-checkliste)
+2. [Das passende Repository auswählen](#2-das-passende-repository-auswählen)
+3. [Issue im GitHub Project anlegen](#3-issue-im-github-project-anlegen)
+4. [Titel und Beschreibung ausfüllen](#4-titel-und-beschreibung-ausfüllen)
+5. [Issue-Typ und weitere Felder setzen](#5-issue-typ-und-weitere-felder-setzen)
+6. [Issue erstellen und anschließend ergänzen](#6-issue-erstellen-und-anschließend-ergänzen)
+7. [Automatische Issue-Templates](#7-automatische-issue-templates)
 
 ---
 
-## 1. Das passende Repository auswählen
+## 1. Checkliste
+
+Vor dem Erstellen bzw. Abschließen eines neuen Issues kannst du diese Punkte prüfen:
+
+- [ ] Richtiges Repository ausgewählt (`Orga`, `backend` oder `frontend`)
+- [ ] Aussagekräftigen, lesbaren Titel vergeben
+- [ ] Bei User Stories und Tasks das richtige Präfix verwendet
+- [ ] Keine Umlaute und kein `ß` im Issue-Titel verwendet
+- [ ] Beschreibung und gegebenenfalls Akzeptanzkriterien ergänzt
+- [ ] Assignee zugewiesen
+- [ ] Issue type geprüft
+- [ ] User Story einer passenden Iteration zugeordnet
+- [ ] Parent issue und weitere Verknüpfungen gesetzt, falls erforderlich
+- [ ] Issue dem Project Board **Studienplaner Team1** hinzugefügt
+
+---
+
+## 2. Das passende Repository auswählen
 
 Bevor du ein Issue erstellst, überlege, in welchem Repository die Aufgabe umgesetzt oder dokumentiert werden soll.
 
@@ -37,7 +52,7 @@ Kontrolliere deshalb vor dem Erstellen immer, ob das richtige Repository ausgew�
 
 ---
 
-## 2. Issue im GitHub Project anlegen
+## 3. Issue im GitHub Project anlegen
 
 1. Öffne das GitHub Project **Studienplaner Team1**.
 2. Wechsle zum **Backlog board**.
@@ -56,9 +71,9 @@ Im Erstellungsdialog kannst du sehen, in welchem Repository das neue Issue angel
 
 ---
 
-## 3. Titel und Beschreibung ausfüllen
+## 4. Titel und Beschreibung ausfüllen
 
-### 3.1 Titel
+### 4.1 Titel
 
 Der Titel soll kurz und eindeutig beschreiben, worum es in dem Issue geht.
 
@@ -72,18 +87,19 @@ Beispiele:
 
 ```text
 US: Benutzerkonto erstellen
-T: Eingabeformular für die Registrierung umsetzen
-E: Benutzerverwaltung
+T: Eingabeformular fuer die Registrierung umsetzen
+E: Benutzerverwaltung aufbauen
 ```
 
 **Wichtig:**
 
-- Keine Umlaute und kein `ß` verwenden – auch nicht in Issue-Titeln.
+- Der Titel enthält ein Verb und beschreibt kurz, was gemacht werden soll.
+- Keine Umlaute und kein `ß` verwenden – auch nicht in Issue-Titeln. Der Branch-Name wird aus dem Titel erzeugt und darf nicht geändert werden.
 - Ersetze `ä` durch `ae`, `ö` durch `oe`, `ü` durch `ue` und `ß` durch `ss`.
 - Keine zusätzlichen Nummerierungen wie `US 1.2` oder `T3` verwenden.
 - Die Präfixe `E:`, `US:` und `T:` gelten in allen Repositories. Auch im `Orga`-Repository verwenden wir dieselbe Notation.
 
-### 3.2 Beschreibung
+### 4.2 Beschreibung
 
 Die Beschreibung erklärt, was gemacht werden soll und welches Ergebnis erwartet wird. Sie sollte so konkret sein, dass andere Teammitglieder die Aufgabe nachvollziehen und bearbeiten können.
 
@@ -119,7 +135,7 @@ Was soll konkret umgesetzt werden?
 Woran ist erkennbar, dass die Aufgabe abgeschlossen ist?
 ```
 
-### 3.3 Markdown in der Beschreibung
+### 4.3 Markdown in der Beschreibung
 
 GitHub unterstützt Markdown. Damit kannst du Beschreibungen übersichtlich strukturieren.
 
@@ -141,7 +157,7 @@ Du kannst außerdem Links, Dateien, Bilder und weitere Markdown-Elemente in die 
 
 ---
 
-## 4. Issue-Typ und weitere Felder setzen
+## 5. Issue-Typ und weitere Felder setzen
 
 Im Erstellungsdialog können – abhängig vom Repository und der Project-Konfiguration – verschiedene Felder ausgefüllt werden.
 
@@ -184,7 +200,7 @@ Für die Entwicklungsplanung gelten folgende Regeln:
 
 ---
 
-## 5. Issue erstellen und anschließend ergänzen
+## 6. Issue erstellen und anschließend ergänzen
 
 Wenn Titel, Beschreibung und die verfügbaren Felder ausgefüllt sind, kannst du das Issue erstellen.
 
@@ -224,7 +240,7 @@ Der Status wird entsprechend dem tatsächlichen Bearbeitungsstand gepflegt:
 
 ---
 
-## 6. Automatische Issue-Templates
+## 7. Automatische Issue-Templates
 
 Wir haben Issue-Templates eingerichtet. Dadurch sind beim Erstellen eines Issues bereits bestimmte Felder und Hinweise vorgegeben. Das hilft dabei, Informationen einheitlich und vollständig zu erfassen.
 
@@ -235,7 +251,11 @@ Die aktuelle Version der Templates findest du im Wiki:
 
 Wir verwenden **Markdown-Templates (`.md`)**.
 
-### 6.1 Wo werden die Templates abgelegt?
+### 7.1 Template beim Anlegen auswählen
+
+Wenn du ein Issue direkt im Repository anlegst (Tab **Issues** → **New issue**), bietet GitHub dir die Vorlagen zur Auswahl an. Wähle passend zur Aufgabe die Vorlage für **Epic**, **User Story** oder **Task** und klicke auf **Get started**. In den Vorlagen sind Titel-Präfix (z. B. `E: `) und Issue type bereits vorbelegt. Ergänze danach Titel und Beschreibung.
+
+### 7.2 Wo werden die Templates abgelegt?
 
 Issue-Templates werden im jeweiligen Repository auf dem Default Branch im Ordner `.github/ISSUE_TEMPLATE/` gespeichert.
 
@@ -252,11 +272,11 @@ Markdown-Templates haben die Dateiendung `.md`. Optional kann zusätzlich eine `
 
 **Wichtig:** Die Vorlagen sind für jedes Repository individuell eingerichtet. Ein Template im `backend`-Repository steht nicht automatisch auch im `frontend`- oder `Orga`-Repository zur Verfügung.
 
-### 6.2 Welche Templates gibt es?
+### 7.3 Welche Templates gibt es?
 
 Jedes Repository (`Orga`, `backend`, `frontend`) hat Templates für Epic, User Story und Task. Für das `Orga`-Repository gibt es eine eigene User-Story-Vorlage, die zu Orga-Aufgaben passt.
 
-### 6.3 Wie werden Templates eingerichtet?
+### 7.4 Wie werden Templates eingerichtet?
 
 1. Öffne das betreffende Repository.
 2. Erstelle auf dem Default Branch den Ordner `.github/ISSUE_TEMPLATE/`, falls er noch nicht existiert.
@@ -272,17 +292,4 @@ Weiterführende Dokumentation von GitHub:
 
 ---
 
-## 7. Checkliste
-
-Vor dem Erstellen bzw. Abschließen eines neuen Issues kannst du diese Punkte prüfen:
-
-- [ ] Richtiges Repository ausgewählt (`Orga`, `backend` oder `frontend`)
-- [ ] Aussagekräftigen, lesbaren Titel vergeben
-- [ ] Bei User Stories und Tasks das richtige Präfix verwendet
-- [ ] Keine Umlaute und kein `ß` im Issue-Titel verwendet
-- [ ] Beschreibung und gegebenenfalls Akzeptanzkriterien ergänzt
-- [ ] Assignee zugewiesen
-- [ ] Issue type geprüft
-- [ ] User Story einer passenden Iteration zugeordnet
-- [ ] Parent issue und weitere Verknüpfungen gesetzt, falls erforderlich
-- [ ] Issue dem Project Board **Studienplaner Team1** hinzugefügt
+Siehe auch: [Git und GitHub Workflow](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow) · [Pull-Requests-Workflow](https://github.com/fiw-studienplaner-team1/Orga/wiki/Pull%E2%80%90Requests%E2%80%90Workflow) · [Templates zu Epics und Tasks](https://github.com/fiw-studienplaner-team1/Orga/wiki/Templates-Issues) · [Templates zu User Story](https://github.com/fiw-studienplaner-team1/Orga/wiki/Templates-zu-User-Story)
