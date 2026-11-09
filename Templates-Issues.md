@@ -22,22 +22,26 @@
 
 <!-- Was soll gemacht werden und wozu? 1–2 Sätze. -->
 
-Gehört zu: #NUMMER 
+Gehört zu: #NUMMER
 
-### Teilschritte
+### Akzeptanzkriterien
 
-- [ ] Teilschritt 1
-- [ ] Teilschritt 2
-- [ ] Teilschritt 3
+<!-- Einzeln prüfbare Kriterien. Jedes Kriterium ist entweder erfüllt oder nicht. -->
 
-### Done, wenn
+- [ ] Kriterium 1
+- [ ] Kriterium 2
 
-- [ ] Alle Teilschritte sind erledigt
-- [ ] Das Ergebnis ist im Task hinterlegt (Link / Artifact)
+### Nachweis
 
-### Ergebnis
+<!-- Wie wird gezeigt, dass die Kriterien erfüllt sind? Z. B. Aufruf im Browser oder Postman mit Screenshot, Test-PR, Link auf eine Wiki-Seite. -->
 
-<!-- Wenn es einen Link zum Ergebnis gibt (z. B. Figma-Prototyp, Pull Request, Wiki-Seite), kann dieser hier verlinkt oder als Artefakt angehängt werden. -->
+### Ergebnis-Link
+
+<!-- Link zum Ergebnis (z. B. Pull Request, Wiki-Seite, Figma-Prototyp) oder als Artefakt anhängen. -->
+
+### Technische Hinweise (optional, nur bei Code)
+
+<!-- Betroffene Klassen, Endpunkte oder Dateien, Abhängigkeiten, bekannte Stolpersteine. -->
 
 ***
 
