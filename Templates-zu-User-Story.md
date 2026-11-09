@@ -27,43 +27,47 @@ Zuordnung zu einer Iteration.
 Quelle: (Stand 31.10.2026):
 https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-und-GitHub-Workflow
 
+---
 ***
 
 # Backend/Frontend-UserStory
 
-***
 
-### US: 
+***
+### User Story
+
 Als XXX möchte ich ....., um ....
 
-### AK:
+### Akzeptanzkriterien
 
-- [ ] 
-- [ ] 
-- [ ] 
+<!-- Einzeln prüfbare Kriterien. Jedes Kriterium ist entweder erfüllt oder nicht. -->
 
-### Definition of Ready (DoR):
+- [ ] Kriterium 1
+- [ ] Kriterium 2
+- [ ] Kriterium 3
 
-- [ ] User Story im Format „Als … möchte ich …, um …"
+### Test / Nachweis
+
+<!-- Wie wird getestet und im Review gezeigt? Z. B. automatisierte Tests und ein Live-Aufruf mit Postman oder im Browser. -->
+
+### Definition of Ready
+
+- [ ] User Story im Format „Als … möchte ich …, um …“
 - [ ] Akzeptanzkriterien sind formuliert, testbar und stehen in der Beschreibung
 - [ ] Es ist klar, wie getestet wird
 - [ ] Die Story ist geschätzt
 - [ ] Klein genug für einen Sprint
 - [ ] Keine blockierenden offenen Fragen und Abhängigkeiten
 
-### Definition of Done (DoD)
+### Definition of Done
 
 - [ ] Alle Akzeptanzkriterien sind erfüllt (Tasks erledigt)
 - [ ] Alle Tests, die wir geschrieben haben, laufen erfolgreich durch
 - [ ] Code-Review nach dem Vier-Augen-Prinzip: Mindestens eine andere Person hat den Pull Request geprüft
 - [ ] Der Code hat keine bekannten Fehler
 - [ ] Der Code ist erfolgreich auf `main` gemergt
-- [ ] Die Story steht auf dem Board in „Ready for Review"
+- [ ] Die Story steht auf dem Board in „Ready for Review“
 
-### Ergebnis: 
-<!-- Wenn es ein Artefakt gibt (Wiki-Seite, Prototyp usw.), kann es hier verlinkt oder angehängt werden. -->
-
----
 ---
 
 ***
@@ -73,30 +77,29 @@ Als XXX möchte ich ....., um ....
 ***
 
 
-### User Story: 
-Als XXX möchte ich ....., um ....
+### Beschreibung
+
+Als <Rolle> möchte ich <Ziel>, um <Nutzen>. 2-3 Sätze, worum es geht.
 
 ### Akzeptanzkriterien
 
+<!-- Einzeln prüfbare Kriterien. Jedes Kriterium ist entweder erfüllt oder nicht. -->
+
 - [ ] Kriterium 1
 - [ ] Kriterium 2
-- [ ] Kriterium 3 
-
+- [ ] Kriterium 3
 
 ### Definition of Ready
 
-- [ ] Format "Als … möchte ich …, um …" ist ausgefüllt
 - [ ] Akzeptanzkriterien sind formuliert
 - [ ] Aufwand ist geschätzt
 - [ ] Klein genug für einen Sprint
-- [ ] Keine offenen Blocker
 
 ### Definition of Done
 
 - [ ] Alle Akzeptanzkriterien sind erfüllt
 - [ ] Alle Tasks sind abgeschlossen
 - [ ] Vier-Augen-Prinzip: Ergebnis wurde von einer zweiten Person geprüft
-- [ ] Board-Status ist auf "Ready for Review" gesetzt
 
 ### Ergebnis: 
 <!-- Wenn es ein Artefakt gibt (Wiki-Seite, Prototyp usw.), kann es hier verlinkt oder angehängt werden. -->
