@@ -26,7 +26,7 @@ Semesterprojekt Wintersemester 2026/27.
       <p align="center"><img src="https://github.com/bngapinsi.png" width="80"></p>
       <b><a href="Notizen-–-Brenda">Brenda</a></b><br>
       <sub>Product Ownerin<br><a href="https://github.com/bngapinsi">@bngapinsi</a></sub><br><br>
-      <sub><b>Frag mich zu:</b><br>…<br><br><b>Mag gerne:</b><br>…</sub>
+      <sub><b>Frag mich zu:</b><br>User Stories<br><br><b>Mag gerne:</b><br> Hello Kitty </sub>
     </td>
     <td align="left" valign="top" width="180">
       <p align="center"><img src="https://github.com/elwirakarlin.png" width="80"></p>
