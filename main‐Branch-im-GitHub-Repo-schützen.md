@@ -27,7 +27,6 @@ Niemand kann direkt auf main pushen. Änderungen gehen nur über einen Pull Requ
  
 - **Required approvals: 1:** Mindestens eine Person muss den PR freigeben. Du kannst deinen eigenen PR nicht selbst freigeben, es muss also jemand aus dem Team reviewen.
 - **Dismiss stale pull request approvals when new commits are pushed:** Wenn nach der Freigabe noch Commits dazukommen, verfällt die Freigabe. So wird nichts durchgewunken, was die Reviewerin nie gesehen hat.
-- **Require review from Code Owners:** Nur sinnvoll, wenn ihr eine `CODEOWNERS`-Datei habt. Für euch erstmal nicht nötig.
 - **Require approval of the most recent reviewable push:** Die Person, die den letzten Commit gepusht hat, darf diesen nicht selbst freigeben. Das ist strenger und bei kleinen Teams oft zu viel.
 - **Require conversation resolution before merging:** Alle Review-Kommentare müssen als "Resolved" markiert sein, bevor gemergt werden kann. So geht kein Feedback unter.
 - **Allowed merge methods:** Legt fest, ob Merge Commit, Squash oder Rebase erlaubt ist. Das kannst du bei den Standardwerten lassen.
