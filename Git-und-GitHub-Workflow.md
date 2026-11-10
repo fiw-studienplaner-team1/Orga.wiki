@@ -135,6 +135,7 @@ Ein Branch ist eine eigene Kopie des Codes, in der du an einer Aufgabe arbeitest
 
 - Branches gibt es für User Stories oder Tasks.
 - Erzeugen: Issue öffnen → rechts unter **Development** → **Create a branch** (oder der entsprechende Button im Project Board).
+- Branch dem richtigen Repo zuordnen, je nach Inhalt der Aufgabe
 - GitHub setzt den Namen aus Issue-Nummer und Titel zusammen, z. B. `34-registrierungsformular-erstellen`. **Nicht anpassen.**
 - **Issue-Titel enthalten keine Umlaute und kein ß** , sonst haben wir sie im Branch-Namen und dürfen ihn nicht ändern.
 - Vorteil: Issue und Branch sind verlinkt. Wird der PR gemergt, schließt sich das Issue automatisch.
