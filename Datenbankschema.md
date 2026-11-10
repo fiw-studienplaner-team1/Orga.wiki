@@ -153,7 +153,7 @@ erDiagram
 ```
 
 
-## UND hier eine Alternative für eine sauberere Darstellung der Beziehungen von "Benutzerin IS A -Lehrende -Studentin"
+### ## UND hier eine Alternative für eine sauberere Darstellung der Beziehungen von "Benutzerin IS A -Lehrende -Studentin"
 `Benutzerin` hält die gemeinsamen Attribute, `Studentin` und `Lehrende` enthalten nur das Spezifische. Ihr Primärschlüssel ist zugleich Fremdschlüssel auf `Benutzerin` (1:0..1-Beziehung).
 
 ```mermaid
