@@ -44,6 +44,7 @@
 
 **Systemdesign**
 - [Architektur](Architektur)
+- [Datenbankschema](Datenbankschema)
 - [Backend-Schichten](Backend-Schichten-(Spring-Boot))
 
 **Sprints**
