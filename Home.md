@@ -113,6 +113,8 @@ Wer nicht kann, trägt sich bitte unter [Abwesenheiten](https://miro.com/app/boa
 | **Meet** | Online-Meetings | [Meet]() |
 | **Moodle** | Kurs | [Moodle](https://moodle.htw-berlin.de/course/view.php?id=61721) |
 | **Planning Poker** | Schätzen | [Poker](https://planningpoker.consileon.de/room/Team%201) |
+| **Git Beispiel** | Hr. Freiheits gitHub Beispiel | [Git-Beispiel](https://github.com/users/jfreiheit/projects/5/views/1?filterQuery=) |
+
 
 > [!IMPORTANT]
 > Dokumente gehören ins Wiki, nicht in den Chat.
