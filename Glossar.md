@@ -34,7 +34,7 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 - Datenbank: snake_case
 - Wo Fachbegriffe und Code-Namen voneinander abweichen, steht das in der Tabelle.
 
-> Der Name in der Spalte „Im Code (Englisch)“ gilt gleich in Entity, DTO/JSON und Frontend. Nur die DB-Spalte weicht ab (`snake_case`).
+> Der Name in der Spalte „Im Code (Englisch)“ gilt gleich in Entity, DTO/JSON und Frontend. Nur die DB-Spalte kann abweichen (`snake_case`).
 
 
 | Fachbegriff (DE) | Beschreibung | Im Code (Englisch) | Typ | DB-Spalte | Beispiel |
