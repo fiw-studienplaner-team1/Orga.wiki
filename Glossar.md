@@ -14,7 +14,7 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 **„Board“ allein benutzen wir nicht mehr**, weil sonst niemand weiß, welches gemeint ist.
 
 
-## Die Haupttabelle - Studium und Regeln
+## Die Haupttabelle - Code und Kommunikation
 
 - Java: camelCase für Felder, PascalCase für Klassen
 - JSON/API: camelCase, Sprache der Bezeichner: Englisch 
