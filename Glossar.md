@@ -38,7 +38,7 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 ## Die Haupttabelle - Beispiel 
 
 - Java: camelCase für Felder, PascalCase für Klassen
-- JSON/API: camelCase, Sprache der Bezeichner einheitlich (Englisch oder Deutsch)
+- JSON/API: camelCase, Sprache der Bezeichner: Englisch 
 - Datenbank: snake_case
 - Wo Fachbegriffe und Code-Namen voneinander abweichen, steht das in der Tabelle.
 
