@@ -35,17 +35,6 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 | Rolle | Studierende, Lehrende oder Admin | `role` |
 | Zulassung Bachelorarbeit | Ab 151 ECTS, bis zu 10 ECTS dürfen fehlen | `thesisEligibility` |
 
-## Die Haupttabelle - Beispiel 
-
-- Java: camelCase für Felder, PascalCase für Klassen
-- JSON/API: camelCase, Sprache der Bezeichner: Englisch 
-- Datenbank: snake_case
-- Wo Fachbegriffe und Code-Namen voneinander abweichen, steht das in der Tabelle.
-
-| Fachbegriff (DE) | Beschreibung | Typ | DB-Spalte | Entity (Java) | DTO / JSON-Feld | FE-Variable | Beispiel |
-|---|---|---|---|---|---|---|---|
-| ECTS-Punkte | Leistungspunkte eines Moduls | Integer | `ects` | `ects` | `ects` | `module.ects` | `5` |
-| Modul-ID | Eindeutige ID eines Moduls | Long | `id` | `id` | `id` | `module.id` | `12` |
 
 ## Wie wir im Team sprechen
 
@@ -57,6 +46,19 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 | ~~Board~~ | **Miro-Board** | unser Miro für Retro, Planning usw. |
 
 **„Board“ allein benutzen wir nicht mehr**, weil sonst niemand weiß, welches gemeint ist.
+
+
+## Die Haupttabelle - Beispiel 
+
+- Java: camelCase für Felder, PascalCase für Klassen
+- JSON/API: camelCase, Sprache der Bezeichner: Englisch 
+- Datenbank: snake_case
+- Wo Fachbegriffe und Code-Namen voneinander abweichen, steht das in der Tabelle.
+
+| Fachbegriff (DE) | Beschreibung | Typ | DB-Spalte | Entity (Java) | DTO / JSON-Feld | FE-Variable | Beispiel |
+|---|---|---|---|---|---|---|---|
+| ECTS-Punkte | Leistungspunkte eines Moduls | Integer | `ects` | `ects` | `ects` | `module.ects` | `5` |
+| Modul-ID | Eindeutige ID eines Moduls | Long | `id` | `id` | `id` | `module.id` | `12` |
 
 ---
 Siehe auch: [[Modulliste]] · [[Features]]
