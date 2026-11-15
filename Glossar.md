@@ -35,6 +35,13 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 | Rolle | Studierende, Lehrende oder Admin | `role` |
 | Zulassung Bachelorarbeit | Ab 151 ECTS, bis zu 10 ECTS dürfen fehlen | `thesisEligibility` |
 
+## Die Haupttabelle - Beispiel 
+
+| Fachbegriff (DE) | Beschreibung | Typ | DB-Spalte | Entity (Java) | DTO / JSON-Feld | FE-Variable | Beispiel |
+|---|---|---|---|---|---|---|---|
+| ECTS-Punkte | Leistungspunkte eines Moduls | Integer | `ects` | `ects` | `ects` | `module.ects` | `5` |
+| Modul-ID | Eindeutige ID eines Moduls | Long | `id` | `id` | `id` | `module.id` | `12` |
+
 ## Wie wir im Team sprechen
 
 | Statt … | … sagen wir | Bedeutung |
