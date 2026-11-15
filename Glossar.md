@@ -15,27 +15,6 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 | Stundenplan | Ansicht mit den **konkreten Zeiten** der Module | `timetable` |
 | Kalender | Wie der Stundenplan, aber über einen **Zeitraum**, mit Terminen aus dem akademischen Kalender und eigenen Terminen | `calendar` |
 
-## Studium und Regeln
-
-| Begriff | Bedeutung | Im Code (Englisch) |
-|---|---|---|
-| Modul | Eine Lehrveranstaltung aus der StuPO, z. B. Programmierung 1 | `studyModule` |
-| Modulhandbuch | Beschreibung aller Module, **ändert sich jedes Semester** | `moduleHandbook` |
-| StuPO | Studien- und Prüfungsordnung, legt Module und Regeln fest | `studyRegulation` |
-| RStPO | Rahmenstudien- und Prüfungsordnung, regelt u. a., bis wann man die **ersten 3 Semester** erledigt haben muss | `frameworkRegulation` |
-| ECTS | Leistungspunkte, die man für ein bestandenes Modul bekommt | `ects` |
-| SWS | Semesterwochenstunden, Aufwand pro Woche | `weeklyHours` |
-| Fachsemester | Semester, in dem sich eine Person in diesem Studium befindet | `semester` |
-| Jahrgang | Alle, die im selben Semester angefangen haben | `cohort` |
-| Fortschritt | Status pro Modul: belegt, nicht bestanden, bestanden mit Note | `moduleProgress` |
-| EV | **Empfohlene Voraussetzung**: Modul, das man vorher belegt haben sollte | `recommendedPrerequisite` |
-| NV | **Notwendige Voraussetzung**: Modul, das man vorher bestanden haben muss | `requiredPrerequisite` |
-| AWE | Allgemeinwissenschaftliches Ergänzungsfach | `generalElective` |
-| Wahlpflichtmodul | Modul, das man aus einer Auswahl wählen muss | `electiveModule` |
-| Rolle | Studierende, Lehrende oder Admin | `role` |
-| Zulassung Bachelorarbeit | Ab 151 ECTS, bis zu 10 ECTS dürfen fehlen | `thesisEligibility` |
-
-
 ## Wie wir im Team sprechen
 
 | Statt … | … sagen wir | Bedeutung |
@@ -48,7 +27,7 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 **„Board“ allein benutzen wir nicht mehr**, weil sonst niemand weiß, welches gemeint ist.
 
 
-## Die Haupttabelle - Beispiel 
+## Die Haupttabelle - Studium und Regeln
 
 - Java: camelCase für Felder, PascalCase für Klassen
 - JSON/API: camelCase, Sprache der Bezeichner: Englisch 
@@ -57,21 +36,21 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 
 | Fachbegriff (DE) | Beschreibung | Im Code (Englisch) | Typ | DB-Spalte | Entity (Java) | DTO / JSON-Feld | FE-Variable | Beispiel |
 |---|---|---|---|---|---|---|---|---|
+| AWE | Allgemeinwissenschaftliches Ergänzungsfach | `generalElective` | – | – | – | – | – | – |
+| ECTS | Leistungspunkte, die man für ein bestandenes Modul bekommt | `ects` | Integer | `ects` | `ects` | `ects` | `module.ects` | `5` |
+| EV | **Empfohlene Voraussetzung**: Modul, das man vorher belegt haben sollte | `recommendedPrerequisite` | – | – | – | – | – | – |
+| Fachsemester | Semester, in dem sich eine Person in diesem Studium befindet | `semester` | – | – | – | – | – | – |
+| Fortschritt | Status pro Modul: belegt, nicht bestanden, bestanden mit Note | `moduleProgress` | – | – | – | – | – | – |
+| Jahrgang | Alle, die im selben Semester angefangen haben | `cohort` | – | – | – | – | – | – |
 | Modul | Eine Lehrveranstaltung aus der StuPO | `studyModule` | – | – | – | – | – | Programmierung 1 |
 | Modul-ID | Eindeutige ID eines Moduls | `id` | Long | `id` | `id` | `id` | `module.id` | `12` |
 | Modulhandbuch | Beschreibung aller Module, **ändert sich jedes Semester** | `moduleHandbook` | – | – | – | – | – | – |
-| StuPO | Studien- und Prüfungsordnung, legt Module und Regeln fest | `studyRegulation` | – | – | – | – | – | – |
-| RStPO | Rahmenstudien- und Prüfungsordnung, regelt u. a., bis wann man die **ersten 3 Semester** erledigt haben muss | `frameworkRegulation` | – | – | – | – | – | – |
-| ECTS | Leistungspunkte, die man für ein bestandenes Modul bekommt | `ects` | Integer | `ects` | `ects` | `ects` | `module.ects` | `5` |
-| SWS | Semesterwochenstunden, Aufwand pro Woche | `weeklyHours` | – | – | – | – | – | – |
-| Fachsemester | Semester, in dem sich eine Person in diesem Studium befindet | `semester` | – | – | – | – | – | – |
-| Jahrgang | Alle, die im selben Semester angefangen haben | `cohort` | – | – | – | – | – | – |
-| Fortschritt | Status pro Modul: belegt, nicht bestanden, bestanden mit Note | `moduleProgress` | – | – | – | – | – | – |
-| EV | **Empfohlene Voraussetzung**: Modul, das man vorher belegt haben sollte | `recommendedPrerequisite` | – | – | – | – | – | – |
 | NV | **Notwendige Voraussetzung**: Modul, das man vorher bestanden haben muss | `requiredPrerequisite` | – | – | – | – | – | – |
-| AWE | Allgemeinwissenschaftliches Ergänzungsfach | `generalElective` | – | – | – | – | – | – |
-| Wahlpflichtmodul | Modul, das man aus einer Auswahl wählen muss | `electiveModule` | – | – | – | – | – | – |
 | Rolle | Studierende, Lehrende oder Admin | `role` | – | – | – | – | – | – |
+| RStPO | Rahmenstudien- und Prüfungsordnung, regelt u. a., bis wann man die **ersten 3 Semester** erledigt haben muss | `frameworkRegulation` | – | – | – | – | – | – |
+| StuPO | Studien- und Prüfungsordnung, legt Module und Regeln fest | `studyRegulation` | – | – | – | – | – | – |
+| SWS | Semesterwochenstunden, Aufwand pro Woche | `weeklyHours` | – | – | – | – | – | – |
+| Wahlpflichtmodul | Modul, das man aus einer Auswahl wählen muss | `electiveModule` | – | – | – | – | – | – |
 | Zulassung Bachelorarbeit | Ab 151 ECTS, bis zu 10 ECTS dürfen fehlen | `thesisEligibility` | – | – | – | – | – | – |
 
 ---
