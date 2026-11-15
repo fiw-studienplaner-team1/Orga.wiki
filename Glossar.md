@@ -34,24 +34,27 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 - Datenbank: snake_case
 - Wo Fachbegriffe und Code-Namen voneinander abweichen, steht das in der Tabelle.
 
-| Fachbegriff (DE) | Beschreibung | Im Code (Englisch) | Typ | DB-Spalte | Entity (Java) | DTO / JSON-Feld | FE-Variable | Beispiel |
-|---|---|---|---|---|---|---|---|---|
-| AWE | Allgemeinwissenschaftliches Ergänzungsfach | `generalElective` | – | – | – | – | – | – |
-| ECTS | Leistungspunkte, die man für ein bestandenes Modul bekommt | `ects` | Integer | `ects` | `ects` | `ects` | `module.ects` | `5` |
-| EV | **Empfohlene Voraussetzung**: Modul, das man vorher belegt haben sollte | `recommendedPrerequisite` | – | – | – | – | – | – |
-| Fachsemester | Semester, in dem sich eine Person in diesem Studium befindet | `semester` | – | – | – | – | – | – |
-| Fortschritt | Status pro Modul: belegt, nicht bestanden, bestanden mit Note | `moduleProgress` | – | – | – | – | – | – |
-| Jahrgang | Alle, die im selben Semester angefangen haben | `cohort` | – | – | – | – | – | – |
-| Modul | Eine Lehrveranstaltung aus der StuPO | `studyModule` | – | – | – | – | – | Programmierung 1 |
-| Modul-ID | Eindeutige ID eines Moduls | `id` | Long | `id` | `id` | `id` | `module.id` | `12` |
-| Modulhandbuch | Beschreibung aller Module, **ändert sich jedes Semester** | `moduleHandbook` | – | – | – | – | – | – |
-| NV | **Notwendige Voraussetzung**: Modul, das man vorher bestanden haben muss | `requiredPrerequisite` | – | – | – | – | – | – |
-| Rolle | Studierende, Lehrende oder Admin | `role` | – | – | – | – | – | – |
-| RStPO | Rahmenstudien- und Prüfungsordnung, regelt u. a., bis wann man die **ersten 3 Semester** erledigt haben muss | `frameworkRegulation` | – | – | – | – | – | – |
-| StuPO | Studien- und Prüfungsordnung, legt Module und Regeln fest | `studyRegulation` | – | – | – | – | – | – |
-| SWS | Semesterwochenstunden, Aufwand pro Woche | `weeklyHours` | – | – | – | – | – | – |
-| Wahlpflichtmodul | Modul, das man aus einer Auswahl wählen muss | `electiveModule` | – | – | – | – | – | – |
-| Zulassung Bachelorarbeit | Ab 151 ECTS, bis zu 10 ECTS dürfen fehlen | `thesisEligibility` | – | – | – | – | – | – |
+> Der Name in der Spalte „Im Code (Englisch)“ gilt gleich in Entity, DTO/JSON und Frontend. Nur die DB-Spalte weicht ab (`snake_case`).
+
+
+| Fachbegriff (DE) | Beschreibung | Im Code (Englisch) | Typ | DB-Spalte | Beispiel |
+|---|---|---|---|---|---|
+| AWE | Allgemeinwissenschaftliches Ergänzungsfach | `generalElective` | – | – | – |
+| ECTS | Leistungspunkte, die man für ein bestandenes Modul bekommt | `ects` | Integer | `ects` | `5` |
+| EV | **Empfohlene Voraussetzung**: Modul, das man vorher belegt haben sollte | `recommendedPrerequisite` | – | – | – |
+| Fachsemester | Semester, in dem sich eine Person in diesem Studium befindet | `semester` | – | – | – |
+| Fortschritt | Status pro Modul: belegt, nicht bestanden, bestanden mit Note | `moduleProgress` | – | – | – |
+| Jahrgang | Alle, die im selben Semester angefangen haben | `cohort` | – | – | – |
+| Modul | Eine Lehrveranstaltung aus der StuPO | `studyModule` | – | – | Programmierung 1 |
+| Modul-ID | Eindeutige ID eines Moduls | `id` | Long | `id` | `12` |
+| Modulhandbuch | Beschreibung aller Module, **ändert sich jedes Semester** | `moduleHandbook` | – | – | – |
+| NV | **Notwendige Voraussetzung**: Modul, das man vorher bestanden haben muss | `requiredPrerequisite` | – | – | – |
+| Rolle | Studierende, Lehrende oder Admin | `role` | – | – | – |
+| RStPO | Rahmenstudien- und Prüfungsordnung, regelt u. a., bis wann man die **ersten 3 Semester** erledigt haben muss | `frameworkRegulation` | – | – | – |
+| StuPO | Studien- und Prüfungsordnung, legt Module und Regeln fest | `studyRegulation` | – | – | – |
+| SWS | Semesterwochenstunden, Aufwand pro Woche | `weeklyHours` | Integer | `weekly_hours` | `4` |
+| Wahlpflichtmodul | Modul, das man aus einer Auswahl wählen muss | `electiveModule` | – | – | – |
+| Zulassung Bachelorarbeit | Ab 151 ECTS, bis zu 10 ECTS dürfen fehlen | `thesisEligibility` | – | – | – |
 
 ---
 Siehe auch: [[Modulliste]] · [[Features]]
