@@ -106,13 +106,14 @@ Beim Anlegen die Vorlage wählen, die zum Issue-Typ passt, und die vorgesehenen 
 
 ### 7.2 Übersicht
 
-| Vorlage | Verwendung |
-|---|---|
-| **User Story (Orga)** | User Stories im Orga-Repository |
-| **Task (Orga)** | Organisatorische Aufgaben im Orga-Repository |
-| **To Do (Orga)** | Aufgaben, Ideen, Anforderungen oder Konzepte im Orga-Repository |
-| **User Story** | User Stories im backend- oder frontend-Repository |
-| **Task** | Entwicklungsaufgaben im backend- oder frontend-Repository |
+### 7.2 Übersicht
+
+| Vorlage | Datei | Verwendung |
+|---|---|---|
+| **Epic** | `epic.md` | Übergeordnetes Thema, das in mehrere User Stories aufgeteilt wird. |
+| **User Story** | `user-story.md` | Anforderung aus Sicht der Nutzer:innen, in allen Repositories. |
+| **Task** | `task.md` | Konkrete Aufgabe zu einer User Story, in dem Repository, in dem die Arbeit stattfindet. |
+| **To Do** | `to-do.md` | Einzelne Aufgaben, Ideen, Anforderungen oder konzeptionelle Themen, v. a. im Orga-Repository. |
 
 ### 7.3 Technische Voraussetzungen
 
