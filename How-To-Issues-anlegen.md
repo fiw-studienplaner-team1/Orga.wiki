@@ -1,216 +1,128 @@
 # How-to: Issues anlegen
 
-**Stand:** 07.11.2026 (Dokument erstellt am 16.10.26)
-**Status:** Entwurf – einzelne Konventionen müssen noch im Team abgestimmt werden.
+**Stand:** 16.11.2026
 
 ## Inhaltsverzeichnis
 
 1. [Checkliste](#1-checkliste)
-2. [Das richtige Repository auswählen](#2-das-richtige-repository-auswählen)
-3. [Issue erstellen](#3-issue-erstellen)
+2. [Repository auswählen](#2-repository-auswählen)
+3. [Issue anlegen](#3-issue-anlegen)
 4. [Titel und Beschreibung](#4-titel-und-beschreibung)
    - [4.1 Titel](#41-titel)
    - [4.2 Beschreibung](#42-beschreibung)
-   - [4.3 Formatierung mit Markdown](#43-formatierung-mit-markdown)
 5. [Issue-Typ und Felder](#5-issue-typ-und-felder)
-   - [5.1 Issue-Typen](#51-issue-typen)
-   - [5.2 Projektfelder](#52-projektfelder)
-   - [5.3 Regeln für User Stories und Tasks](#53-regeln-für-user-stories-und-tasks)
-6. [Issue erstellen und ergänzen](#6-issue-erstellen-und-ergänzen)
-   - [6.1 Branch erstellen](#61-branch-erstellen)
-   - [6.2 Status aktualisieren](#62-status-aktualisieren)
+6. [Nach dem Anlegen](#6-nach-dem-anlegen)
 7. [Issue-Templates](#7-issue-templates)
    - [7.1 Vorlagen verwenden](#71-vorlagen-verwenden)
-   - [7.2 Übersicht der Vorlagen](#72-übersicht-der-vorlagen)
-   - [7.3 Ablage und technische Voraussetzungen](#73-ablage-und-technische-voraussetzungen)
+   - [7.2 Übersicht](#72-übersicht)
+   - [7.3 Technische Voraussetzungen](#73-technische-voraussetzungen)
    - [7.4 Vorlagen anpassen](#74-vorlagen-anpassen)
 
 ## 1. Checkliste
 
-Bevor du ein neues Issue erstellst, prüfe bitte folgende Punkte:
+- [ ] Richtiges Repository gewählt (siehe 2)
+- [ ] Kein bestehendes Issue zum gleichen Thema vorhanden
+- [ ] Titel folgt der Konvention (siehe 4.1)
+- [ ] Passende Vorlage verwendet, Beschreibung vollständig (siehe 4.2 und 7)
+- [ ] Issue-Typ und Projektfelder gesetzt (siehe 5)
+- [ ] Issue ist dem Projekt **Studienplaner Team1** zugeordnet
 
-- [ ] Das richtige Repository wurde ausgewählt.
-- [ ] Es gibt noch kein bestehendes Issue zum gleichen Thema.
-- [ ] Der Titel ist aussagekräftig und folgt der vereinbarten Titelkonvention.
-- [ ] Die Beschreibung enthält alle relevanten Informationen.
-- [ ] Der passende Issue-Typ wurde ausgewählt.
-- [ ] Die erforderlichen Felder wurden ausgefüllt.
-- [ ] Das Issue wurde dem richtigen Projekt zugeordnet.
-
-## 2. Das richtige Repository auswählen
-
-Je nach Inhalt und Ziel des Issues wird ein anderes Repository verwendet.
+## 2. Repository auswählen
 
 | Repository | Verwendung |
 |---|---|
-| **Orga** | Für die Anforderungsanalyse, konzeptionelle Aufgaben und organisatorische Themen. Dazu gehören beispielsweise das Erheben und Dokumentieren von Anforderungen, fachliche Konzepte, teamübergreifende Abstimmungen, Projektorganisation und Dokumentation. Auch Ideen und Vorschläge können hier als To Dos festgehalten werden. |
-| **backend** | Für Aufgaben und Anforderungen, die die Backend-Entwicklung betreffen, beispielsweise Datenbanken, Schnittstellen oder serverseitige Funktionen. |
-| **frontend** | Für Aufgaben und Anforderungen, die die Frontend-Entwicklung betreffen, beispielsweise Benutzeroberflächen, Komponenten oder die Umsetzung von Designs. |
+| **Orga** | Anforderungsanalyse, Konzepte, Projektorganisation, Dokumentation, teamübergreifende Abstimmungen. Auch Ideen und Vorschläge als To Dos. |
+| **backend** | Datenbanken, Schnittstellen, serverseitige Funktionen. |
+| **frontend** | Benutzeroberflächen, Komponenten, Umsetzung von Designs. |
 
-**Wichtig:** Wähle das Repository danach aus, wo die Aufgabe bearbeitet werden soll – nicht danach, wer das Issue erstellt.
+**Wichtig:** Das Repository richtet sich danach, wo die Aufgabe bearbeitet wird, nicht danach, wer das Issue erstellt.
 
-## 3. Issue erstellen
+## 3. Issue anlegen
 
-Issues werden direkt über das GitHub Project angelegt.
+1. Im GitHub Project die gewünschte Ansicht öffnen.
+2. **Add item → New issue** wählen.
+3. Repository und Vorlage auswählen.
+4. Titel, Beschreibung und Felder ausfüllen, dann **Create** klicken.
 
-1. Öffne das GitHub Project.
-2. Wechsle zur gewünschten Ansicht.
-3. Klicke auf **Add item** bzw. füge eine neue Zeile hinzu.
-4. Wähle **New issue** aus.
-5. Wähle das passende Repository aus.
-6. Wähle gegebenenfalls eine Issue-Vorlage aus.
-7. Fülle Titel, Beschreibung und die erforderlichen Felder aus.
-8. Erstelle das Issue.
-
-Alternativ kann ein Issue direkt im jeweiligen Repository unter **Issues → New issue** erstellt werden.
-
-Achte dabei darauf, dass das Issue anschließend dem richtigen GitHub Project zugeordnet ist.
+Alternativ geht es im Repository unter **Issues → New issue**. Dann muss das Issue anschließend dem Project zugeordnet werden.
 
 ## 4. Titel und Beschreibung
 
 ### 4.1 Titel
 
-Der Titel soll kurz und eindeutig beschreiben, worum es in dem Issue geht.
+| Typ | Format | Beispiel |
+|---|---|---|
+| User Story | `US: ` + kurze Funktion | `US: Registrierungsformular erstellen` |
+| Task | `T: ` + konkrete Aufgabe | `T: Issue-Vorlagen im Orga-Repo anlegen` |
+| To Do | aussagekräftiger Titel, kein Präfix | |
 
-Für User Stories und Tasks im Entwicklungsworkflow verwenden wir folgende Präfixe:
-
-- `US:` für User Stories
-- `T:` für Tasks
-
-Beispiele:
-
-- `US: Studienplan anzeigen`
-- `T: Datenbankstruktur für Studiengänge erstellen`
-
-Für organisatorische Issues im Orga-Repository kann ein aussagekräftiger Titel ohne zusätzliches Präfix verwendet werden.
+Für alle Titel gilt: **keine Umlaute und kein ß** (stattdessen ae, oe, ue, ss), da GitHub den Titel in den Branch-Namen übernimmt. Eigene Nummern wie "US 1.2" gibt es nicht.
 
 ### 4.2 Beschreibung
 
-Die Beschreibung soll ausreichend Informationen enthalten, damit andere Teammitglieder das Issue verstehen und bearbeiten können.
+Die Beschreibung muss ausreichen, damit andere das Issue verstehen und bearbeiten können: Hintergrund, Ziel, Umsetzung und Ergebnis. Die Vorlagen (siehe 7) geben die Struktur vor.
 
-Je nach Issue-Typ sollten folgende Informationen enthalten sein:
-
-- **Hintergrund:** Warum ist die Aufgabe notwendig?
-- **Ziel:** Was soll erreicht werden?
-- **Umsetzung:** Was ist konkret zu tun?
-- **Ergebnis:** Woran erkennen wir, dass die Aufgabe abgeschlossen ist?
-
-Bei User Stories und Tasks sind die jeweiligen Vorlagen zu verwenden. Weitere Informationen dazu findest du in Abschnitt 7.
-
-### 4.3 Formatierung mit Markdown
-
-GitHub unterstützt Markdown zur Formatierung von Beschreibungen.
-
-Beispiele:
-
-- `# Überschrift` für eine Hauptüberschrift
-- `## Unterüberschrift` für eine Unterüberschrift
-- `**Fett**` für fettgedruckten Text
-- `- Punkt` für eine Aufzählung
-- `- [ ] Aufgabe` für eine Checkliste
-- `[Linktext](URL)` für einen Link
-
-Eine übersichtliche Formatierung erleichtert das Lesen und die spätere Bearbeitung.
+GitHub unterstützt Markdown, z. B. `- [ ] Aufgabe` (Checkliste), `**fett**`, `[Text](URL)`, `#12` (Issue verlinken).
 
 ## 5. Issue-Typ und Felder
 
-Beim Erstellen eines Issues müssen der passende Issue-Typ und die relevanten Projektfelder berücksichtigt werden.
-
-### 5.1 Issue-Typen
-
-Die Einordnung richtet sich nach dem Inhalt der Aufgabe:
-
-- **User Story:** Beschreibt eine Anforderung aus Sicht der Nutzerinnen und Nutzer.
-- **Task:** Beschreibt eine konkrete technische oder organisatorische Aufgabe.
-- **To Do:** Dient zur Erfassung einzelner Aufgaben, insbesondere im Orga-Repository, beispielsweise für Anforderungen, Konzepte oder organisatorische Themen.
-
-### 5.2 Projektfelder
-
-Folgende Felder werden im GitHub Project zur Planung und Organisation verwendet:
+**Typen:** **User Story** (Anforderung aus Sicht der Nutzer:innen), **Task** (konkrete technische oder organisatorische Aufgabe), **To Do** (einzelne Aufgaben, Ideen oder Konzepte, v. a. im Orga-Repo).
 
 | Feld | Beschreibung |
 |---|---|
-| **Status** | Zeigt den aktuellen Bearbeitungsstand des Issues an. |
-| **Priority** | Wird im Sprint Planning festgelegt und kann bei Bedarf im Refinement angepasst werden. |
-| **Estimate** | Dient zur Aufwandsschätzung. Wir verwenden hierfür die Fibonacci-Skala. |
-| **Iteration** | Ordnet das Issue dem entsprechenden Sprint zu. |
+| **Status** | Aktueller Bearbeitungsstand, wird laufend im Project gepflegt. |
+| **Priority** | Wird im Sprint Planning festgelegt, im Refinement optional angepasst. |
+| **Estimate** | Aufwandsschätzung nach Fibonacci (1, 2, 3, 5, 8, 13). |
+| **Iteration** | Zuordnung zum Sprint, erfolgt in der Sprintplanung. |
 
-Die Felder können je nach Workflow direkt beim Erstellen oder anschließend im Project ergänzt werden.
+Die Felder können beim Erstellen oder später im Project gesetzt werden. Labels werden aktuell nicht verwendet.
 
-### 5.3 Regeln für User Stories und Tasks
+**User Stories**
 
-Für User Stories und Tasks im Entwicklungsworkflow gelten folgende Regeln:
+- Beschreibung im Format "Als … möchte ich …, um …".
+- Messbare Akzeptanzkriterien.
+- Estimate und Iteration sind gesetzt.
 
-- User Stories enthalten nachvollziehbare Akzeptanzkriterien.
-- Tasks beschreiben eine konkrete, umsetzbare Arbeitseinheit.
-- Die Aufwandsschätzung erfolgt über das Feld **Estimate** anhand der Fibonacci-Skala.
-- Die Priorität wird im Sprint Planning festgelegt und kann im Refinement optional angepasst werden.
-- Die Zuordnung zu einer Iteration erfolgt im Rahmen der Sprintplanung.
+**Tasks**
 
-Für organisatorische Issues im Orga-Repository gelten diese Vorgaben nur, sofern sie für die jeweilige Aufgabe sinnvoll sind.
+- Ein Task ist Sub-Issue genau einer User Story, optional und ohne weitere Verschachtelung. Maximal 10 Tasks pro Story.
+- Er wird in dem Repository angelegt, in dem die Arbeit stattfindet.
+- In der Beschreibung steht, zu welcher Story er gehört: `Gehört zu: #<Nummer>`.
 
-**Hinweis:** Labels werden aktuell nicht zur Priorisierung oder Kategorisierung verwendet.
+To Dos im Orga-Repo müssen diese Vorgaben nur erfüllen, soweit sie sinnvoll sind.
 
-## 6. Issue erstellen und ergänzen
+## 6. Nach dem Anlegen
 
-Nach dem Erstellen des Issues können weitere Informationen ergänzt und die Bearbeitung vorbereitet werden.
-
-### 6.1 Branch erstellen
-
-Wenn an einem Issue im Entwicklungsworkflow gearbeitet wird, kann direkt über das Issue ein Branch erstellt werden.
-
-1. Öffne das entsprechende Issue.
-2. Suche den Bereich **Development**.
-3. Klicke auf **Create a branch**.
-4. Wähle das passende Repository aus.
-5. Erstelle den Branch.
-
-Der Branch-Name wird von GitHub automatisch aus dem Issue-Titel generiert. Eine manuelle Anpassung ist in der Regel nicht erforderlich.
-
-### 6.2 Status aktualisieren
-
-Der Status eines Issues wird im GitHub Project gepflegt.
-
-Aktualisiere den Status entsprechend dem tatsächlichen Bearbeitungsstand, damit das Team jederzeit den Fortschritt nachvollziehen kann.
+- **Branch:** Im Issue unter **Development → Create a branch** einen Branch im passenden Repository erstellen. Branch und Pull Request entstehen aus dem Task. Der Name wird automatisch aus dem Titel gebildet und muss nicht angepasst werden.
+- **Status:** Im Project immer dem tatsächlichen Stand entsprechend aktualisieren.
 
 ## 7. Issue-Templates
 
-Für die Erstellung von Issues stehen zentrale Vorlagen zur Verfügung. Sie sorgen dafür, dass wichtige Informationen einheitlich erfasst werden.
+Alle Vorlagen liegen zentral im Repository [`.github`](https://github.com/fiw-studienplaner-team1/.github) der Organisation, im Ordner `.github/ISSUE_TEMPLATE/`. GitHub bietet sie beim Anlegen eines Issues in allen Repositories der Organisation an.
 
 ### 7.1 Vorlagen verwenden
 
-Beim Erstellen eines neuen Issues im Repository können die verfügbaren Vorlagen ausgewählt werden.
+Beim Anlegen die Vorlage wählen, die zum Issue-Typ passt, und die vorgesehenen Abschnitte ausfüllen.
 
-Wähle die Vorlage, die zum jeweiligen Issue-Typ passt, und fülle die vorgesehenen Abschnitte aus.
-
-### 7.2 Übersicht der Vorlagen
+### 7.2 Übersicht
 
 | Vorlage | Verwendung |
 |---|---|
-| **User Story (Orga)** | Für User Stories im Orga-Repository. |
-| **Task (Orga)** | Für konkrete organisatorische Aufgaben im Orga-Repository. |
-| **To Do (Orga)** | Für einzelne Aufgaben, Ideen, Anforderungen oder konzeptionelle Themen im Orga-Repository. |
-| **User Story** | Für User Stories im Backend- oder Frontend-Repository. |
-| **Task** | Für konkrete Entwicklungsaufgaben im Backend- oder Frontend-Repository. |
+| **User Story (Orga)** | User Stories im Orga-Repository |
+| **Task (Orga)** | Organisatorische Aufgaben im Orga-Repository |
+| **To Do (Orga)** | Aufgaben, Ideen, Anforderungen oder Konzepte im Orga-Repository |
+| **User Story** | User Stories im backend- oder frontend-Repository |
+| **Task** | Entwicklungsaufgaben im backend- oder frontend-Repository |
 
-### 7.3 Ablage und technische Voraussetzungen
+### 7.3 Technische Voraussetzungen
 
-Die Issue-Templates liegen im jeweiligen Repository im Ordner:
-
-`.github/ISSUE_TEMPLATE/`
-
-Die Vorlagen werden als Markdown-Dateien (`.md`) gepflegt.
-
-Damit GitHub die Vorlagen erkennt und beim Erstellen neuer Issues anbietet, müssen sie im richtigen Repository und im entsprechenden Ordner abgelegt sein.
+- Das Repository muss `.github` heißen und öffentlich sein. Die Vorlagen sind Markdown-Dateien (`.md`) im Ordner `.github/ISSUE_TEMPLATE/`.
+- Repositories ohne eigenen Ordner `.github/ISSUE_TEMPLATE/` nutzen automatisch die zentralen Vorlagen. Ein eigener Ordner ersetzt sie komplett (kein Zusammenführen). Deshalb legen wir in den einzelnen Repositories keine eigenen Vorlagen ab.
 
 ### 7.4 Vorlagen anpassen
 
-Wenn eine Vorlage angepasst oder eine neue Vorlage erstellt werden soll:
+1. Im Repository `.github` den Ordner `.github/ISSUE_TEMPLATE/` öffnen.
+2. Die gewünschte Markdown-Datei ändern oder eine neue anlegen.
+3. Die Änderung per Branch und Pull Request nach dem [Git-Workflow](https://github.com/fiw-studienplaner-team1/Orga/wiki/Git-Workflow) einbringen.
 
-1. Öffne das entsprechende Repository.
-2. Navigiere zum Ordner `.github/ISSUE_TEMPLATE/`.
-3. Öffne die gewünschte Markdown-Datei.
-4. Nimm die Änderungen vor.
-5. Speichere die Änderungen und überführe sie in den entsprechenden Branch.
-
-Änderungen an den Vorlagen sollten mit dem Team abgestimmt werden, damit die Struktur und die Anforderungen einheitlich bleiben.
+Die Änderung gilt danach für alle Repositories. Anpassungen bitte mit dem Team abstimmen.
