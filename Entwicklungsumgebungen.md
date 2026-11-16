@@ -34,8 +34,12 @@ Erscheint eine Meldung wie "Befehl nicht gefunden" oder "is not recognized", ist
 
 ## Was zu beachten ist:
 Für Git ist es egal, welche IDE jemand benutzt. Damit es trotzdem keine Probleme gibt, solltet ihr auf vier Dinge achten:
-IDE-Dateien gehören nicht ins Repo. IntelliJ legt .idea/ und *.iml an, Eclipse .project, .classpath und .settings/, VS Code .vscode/. Diese Dateien gehören in die .gitignore. Sonst gibt es ständig Änderungen und Konflikte an Dateien, die nichts mit dem Code zu tun haben.
-Formatierung: Jede IDE formatiert anders (Einrückung, Zeilenumbrüche, Import-Reihenfolge). Wenn jemand eine Datei automatisch formatiert, sieht im Diff plötzlich die ganze Datei geändert aus. Abhilfe schafft eine .editorconfig im Repo, die verstehen alle drei IDEs.
-Zeilenenden (das ist der Punkt mit den Betriebssystemen): Windows benutzt andere Zeilenenden als macOS und Linux. Eine .gitattributes mit * text=auto sorgt dafür, dass das einheitlich bleibt.
-Wiki: Die Terminal-Befehle funktionieren überall gleich. IDE-spezifische Hinweise sollten deshalb nur als Ergänzung dastehen. Das ist in der Git-Übung und im Git-Workflow inzwischen so umgesetzt.
-Punkt 1 bis 3 sind einmalige Dateien pro Repo, also für backend und frontend. Wenn du willst, schreib ich dir eine passende .gitignore, .editorconfig und .gitattributes für Spring Boot und Angular.
+- IDE-Dateien gehören nicht ins Repo. 
+- IntelliJ legt .idea/ und *.iml an, Eclipse .project, .classpath und .settings/, VS Code .vscode/. Diese Dateien gehören in die .gitignore. Sonst gibt es ständig Änderungen und Konflikte an Dateien, die nichts mit dem Code zu tun haben.
+
+Formatierung: 
+1) Jede IDE formatiert anders (Einrückung, Zeilenumbrüche, Import-Reihenfolge). Wenn jemand eine Datei automatisch formatiert, sieht im Diff plötzlich die ganze Datei geändert aus. Abhilfe schafft eine .editorconfig im Repo, die verstehen alle drei IDEs.
+2)Zeilenenden (das ist der Punkt mit den Betriebssystemen): Windows benutzt andere Zeilenenden als macOS und Linux. Eine .gitattributes mit * text=auto sorgt dafür, dass das einheitlich bleibt.
+3) Wiki: Die Terminal-Befehle funktionieren überall gleich. IDE-spezifische Hinweise sollten deshalb nur als Ergänzung dastehen. Das ist in der Git-Übung und im Git-Workflow inzwischen so umgesetzt.
+
+- Punkt 1 bis 3 sind einmalige Dateien pro Repo, also für backend und frontend. 
