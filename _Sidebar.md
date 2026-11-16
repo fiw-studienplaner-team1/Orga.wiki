@@ -33,17 +33,17 @@
 - [Projektaufgabe](Projektaufgabe)
 - [[Produktziel und Vision]]
 - [Stakeholderanalyse](Stakeholderanalyse)
+  - [Kundeninterview](Kundeninterview)
 - [[Use‐Case‐Diagramme]]
 - [[Feature Ideen]]
 - [[Qualitätsanforderungen]]
 - [[FIW‐StuPo und Modulliste]]<br>
   - [[Module und ihre Abhängigkeiten]]
-- [Kundeninterview](Kundeninterview)
 - [Prototyp](Prototyp)
 
 
 **Systemdesign**
-- [Architektur](Architektur)
+- [Backend Architektur](Architektur)
 - [Datenbankschema](Datenbankschema)
 - [Backend-Schichten](Backend-Schichten-(Spring-Boot))
 
