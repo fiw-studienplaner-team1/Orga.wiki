@@ -1,164 +1,134 @@
-# Work in Progress bitte ergänzen
-
 # How-to Projekt-Board
 
-Unser Projekt-Board **Studienplaner Team1** ist der zentrale Ort für alle Aufgaben im Projekt. Hier sieht man, was ansteht, wer woran arbeitet und was fertig ist.
+**Stand:** 16.11.2026
 
----
+Unser Projekt-Board **Studienplaner Team1** ist der zentrale Ort für alle Aufgaben im Projekt: Hier sieht man, was ansteht, wer woran arbeitet und was fertig ist.
 
-## Das Wichtigste vorweg: ein Projekt, mehrere Views
+## Inhaltsverzeichnis
 
-*Backlog board*, *Priority board*, *Team items*, *Roadmap* und *My items* sind **keine getrennten Boards**, sondern verschiedene Ansichten (*Views*) auf **dieselben Issues**. Sie zeigen die Issues nur unterschiedlich an: als Spalten, als Tabelle, als Zeitleiste oder gefiltert.
+1. [Ein Projekt, mehrere Views](#1-ein-projekt-mehrere-views)
+2. [Die Spalten (Status)](#2-die-spalten-status)
+3. [Karten und Spaltenkopf](#3-karten-und-spaltenkopf)
+4. [Filtern](#4-filtern)
+   - [4.1 Nützliche Filter](#41-nützliche-filter)
+   - [4.2 Filter teilen und speichern](#42-filter-teilen-und-speichern)
+5. [View-Einstellungen](#5-view-einstellungen)
+6. [Menü an einer Karte](#6-menü-an-einer-karte)
+7. [Weitere Funktionen und Workflows](#7-weitere-funktionen-und-workflows)
+   - [7.1 Aktive Workflows](#71-aktive-workflows)
 
-Das heißt: Wird ein Issue in einer View verschoben oder geändert, ist es in allen anderen Views genauso geändert.
+## 1. Ein Projekt, mehrere Views
 
-Die Views sind oben als Tabs zu sehen:
+Die Tabs oben sind **keine getrennten Boards**, sondern verschiedene Ansichten (*Views*) auf **dieselben Issues**. Wird ein Issue in einer View geändert, ist es in allen anderen Views genauso geändert.
 
-| View | Wofür | Unterseite |
-|---|---|---|
-| **Backlog board** | Spalten nach Status, Hauptarbeitsansicht | [Backlog board](Projekt-Board-Backlog-board) |
-| **Priority board** | Issues nach Priorität | [Priority board](Projekt-Board-Priority-board) |
-| **Team items** | Tabelle mit allen Issues | [Team items](Projekt-Board-Team-items) |
-| **Roadmap** | Zeitleiste | [Roadmap](Projekt-Board-Roadmap) |
-| **My items** | Nur die eigenen Issues | [My items](Projekt-Board-My-items) |
+| View | Wofür |
+|---|---|
+| [Backlog board](Projekt-Board-Backlog-board) | Spalten nach Status, Hauptarbeitsansicht |
+| [Priority board](Projekt-Board-Priority-board) | Issues nach Priorität |
+| [Team items](Projekt-Board-Team-items) | Tabelle mit allen Issues |
+| [Roadmap](Projekt-Board-Roadmap) | Zeitleiste |
+| [My items](Projekt-Board-My-items) | nur die eigenen Issues |
 
 <img width="1300" alt="image" src="https://github.com/user-attachments/assets/7bb5f904-e9ed-4761-808d-20150e7c77df" />
 
----
+## 2. Die Spalten (Status)
 
-## Die Spalten (Status)
+Jedes Issue hat einen **Status**, im Backlog board entspricht jeder Status einer Spalte. Der Weg eines Issues:
 
-Jedes Issue hat einen **Status**. Im Backlog board entspricht jeder Status einer Spalte.
+**Backlog → Sprint Backlog → In progress → Ready for Team-Review → Review → Done**
 
-| Status | Bedeutung | Wer verschiebt hierhin | Wann |
-|---|---|---|---|
-| **Backlog** | Noch nicht begonnen | automatisch / wer das Issue anlegt | beim Anlegen |
-| **Sprint Backlog** | Für den aktuellen Sprint eingeplant | *(ergänzen)* | im Sprint Planning |
-| **In progress** | Wird gerade bearbeitet | die zugewiesene Person | sobald sie mit der Arbeit anfängt |
-| **Ready for Team-Review** | Fertig, wartet auf Review durchs Team | die zugewiesene Person | wenn die Arbeit erledigt ist |
-| **Ready for Review** | Vom Team geprüft, wird den Profs im Review gezeigt | *(ergänzen)* | *(ergänzen)* |
-| **Done** | Abgeschlossen | **nur die Profs** | im Sprint-Review |
+| Status | Bedeutung | Verschoben von / wann |
+|---|---|---|
+| **Backlog** | Vorhaben und Ideen, noch nicht begonnen | automatisch / wer das Issue anlegt, beim Anlegen |
+| **Sprint Backlog** | Aufgaben zum Sprintziel | *(ergänzen)*, im Sprint Planning |
+| **In progress** | Jemand arbeitet daran, der Branch wird aus dem Issue erstellt | die zugewiesene Person, sobald sie anfängt |
+| **Ready for Team-Review** | Der Pull Request wird vom Team geprüft | **automatisch**, sobald der Pull Request mit dem Issue verknüpft ist |
+| **Review** | Für uns „Done“: gemergt, Issue geschlossen, bereit für die Profs | **automatisch**, wenn der Pull Request gemergt oder das Issue geschlossen wird |
+| **Done** | Von den Profs abgenommen | **nur die Profs**, im Sprint-Review |
+
+Bis einschließlich *Ready for Team-Review* ist das Issue offen.
 
 > [!IMPORTANT]
-> Issues werden automatisch **geschlossen**, sobald sie nach *Ready for Team-Review* verschoben werden. Sie bleiben trotzdem auf dem Board und wandern weiter durch die Spalten.
+> Ab dem Pull Request läuft alles automatisch, sofern der Pull Request mit dem Issue **verknüpft** ist: im Issue unter **Development** oder mit `Closes #<Nummer>` in der Beschreibung des Pull Requests. Beim Merge landet das Issue in *Review* und wird dabei automatisch geschlossen.
 
 > [!WARNING]
 > Nach **Done** verschieben ausschließlich die Profs. Bitte keine Issues selbst nach Done ziehen.
 
-Verschieben geht per Drag-and-drop im Backlog board oder im Issue selbst über **Projects → Studienplaner Team1 → Status**.
+Verschieben geht per Drag-and-drop im Backlog board oder im Issue über **Projects → Studienplaner Team1 → Status**.
 
----
-
-## Was man auf einer Karte sieht
+## 3. Karten und Spaltenkopf
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/d66ebe31-e266-418f-b170-e3a0db0ee6fe" />
 
-- **Repository und Nummer**, z. B. `Orga #12` oder `backend #48`
-- **Titel** des Issues
-- **Icon**: offener Kreis = Issue ist offen, lila Haken = Issue ist geschlossen
-- **Avatare** der zugewiesenen Personen (oben rechts)
-- **Sprint**, z. B. `Sprint 1`
-- **Issue type**: Epic, User Story, Task, Feature, Bug
-- **Fortschrittsbalken** (bei Issues mit Sub-Issues), z. B. `2 / 5` = 2 von 5 Sub-Issues erledigt
+Auf einer Karte sieht man:
 
-Ein Klick auf die Karte öffnet das Issue in einer Seitenleiste, wo alle Felder bearbeitet werden können.
+- **Repository und Nummer**, z. B. `Orga #12`, und den **Titel**
+- **Icon**: offener Kreis = Issue offen, lila Haken = geschlossen
+- **Avatare** der zugewiesenen Personen
+- **Sprint** und **Issue type** (Epic, User Story, Task, Feature, Bug)
+- **Fortschrittsbalken** bei Issues mit Sub-Issues, z. B. `2 / 5` = 2 von 5 Sub-Issues erledigt
 
----
+Ein Klick auf die Karte öffnet das Issue in einer Seitenleiste, in der alle Felder bearbeitet werden können.
 
-## Spaltenkopf
+Im Kopf jeder Spalte stehen die **Anzahl** der Issues, die Summe der **Estimates**, das Menü **…** (z. B. Spaltenbeschreibung bearbeiten) und **+**, um direkt in dieser Spalte ein Issue anzulegen (siehe [How-to Issues anlegen](How-to-Issues-anlegen)).
 
-Im Kopf jeder Spalte stehen:
+## 4. Filtern
 
-- die **Anzahl** der Issues in der Spalte
-- **Estimate**: die Summe aller Estimate-Werte der Issues in dieser Spalte
-- **…**: Menü der Spalte (z. B. Spaltenbeschreibung bearbeiten)
-- **+**: neues Issue direkt in dieser Spalte anlegen (siehe [How-to Issues anlegen](How-to-Issues-anlegen))
+Im Feld **Filter by keyword or by field** über dem Board kann man ein Stichwort eintippen oder nach Feldern filtern. Mehrere Filter werden mit Leerzeichen kombiniert, z. B. `sprint:@current assignee:@me`.
 
----
-
-## Filtern
-
-Oben über dem Board ist das Feld **Filter by keyword or by field**. Man kann einfach ein Stichwort eintippen oder nach Feldern filtern.
-
-### Nützliche Filter
+### 4.1 Nützliche Filter
 
 | Filter | Zeigt |
 |---|---|
-| `sprint:"Sprint 1"` | alle Issues aus Sprint 1 |
-| `sprint:@current` | alle Issues aus dem aktuellen Sprint (passt sich automatisch an) |
-| `sprint:@next` | alle Issues aus dem nächsten Sprint |
-| `assignee:@me` | alle Issues, die mir zugewiesen sind |
-| `assignee:github-name` | alle Issues einer bestimmten Person |
-| `no:assignee` | alle Issues ohne zugewiesene Person |
-| `status:"In progress"` | alle Issues mit diesem Status |
-| `milestone:"Review 1"` | alle Issues für Review 1 |
+| `sprint:@current` | Issues aus dem aktuellen Sprint (passt sich automatisch an) |
+| `sprint:"Sprint 1"` | Issues aus einem bestimmten Sprint |
+| `assignee:@me` | Issues, die mir zugewiesen sind |
+| `no:assignee` | Issues ohne zugewiesene Person |
+| `status:"In progress"` | Issues mit diesem Status |
 | `repo:fiw-studienplaner-team1/backend` | nur Issues aus dem Backend-Repo |
 | `is:open` / `is:closed` | nur offene / nur geschlossene Issues |
 | `-status:Done` | alles außer Done (ein `-` davor schließt aus) |
 
-Mehrere Filter können kombiniert werden, einfach mit Leerzeichen getrennt, z. B. `sprint:@current assignee:@me`.
-
 <img width="1300" alt="image" src="https://github.com/user-attachments/assets/01ec354d-f31b-46d1-948b-a2237f3d430c" />
 
-### Gefilterte Ansicht teilen
+### 4.2 Filter teilen und speichern
 
-Der Filter steht automatisch in der Adresszeile des Browsers. Um eine gefilterte Ansicht mit anderen zu teilen:
-
-1. Filter eingeben
-2. URL aus der Adresszeile kopieren
-3. Link teilen, z. B. im Chat oder im Wiki
-
-### Save oder Discard?
-
-Sobald gefiltert wird, erscheinen rechts neben dem Filterfeld **Discard** und **Save**.
+Der Filter steht automatisch in der Adresszeile. Zum Teilen die URL kopieren und z. B. im Chat oder Wiki einfügen. Danach rechts neben dem Filterfeld **Discard** klicken.
 
 > [!CAUTION]
 > **Save** speichert den Filter dauerhaft in der View, und zwar **für alle**. Danach sehen alle anderen die View nur noch gefiltert.
-> Zum Teilen reicht es, den Link zu kopieren. Danach bitte **Discard** klicken.
 
----
+## 5. View-Einstellungen
 
-## View-Einstellungen
+Über den Pfeil neben dem Namen der View (oder das Zahnrad **View**) lassen sich **Layout** (Board, Table, Roadmap), **Group by**, **Sort by**, **Fields** und **Slice by** einstellen.
 
-Über den Pfeil neben dem Namen der View (bzw. das Zahnrad **View** rechts) lassen sich einstellen:
+Gespeicherte Änderungen gelten für alle. Zum Ausprobieren legt man sich über **+ New view** eine eigene View an.
 
-- **Layout**: Board, Table oder Roadmap
-- **Group by**: wonach gruppiert wird (z. B. Status, Priority, Sprint)
-- **Sort by**: wonach sortiert wird
-- **Fields**: welche Felder auf den Karten bzw. in der Tabelle angezeigt werden
-- **Slice by**: schnelles Aufteilen nach einem Feld in einer Seitenleiste
-
-> [!CAUTION]
-> Auch hier gilt: Änderungen an einer View, die gespeichert werden, gelten für alle. Wer etwas ausprobieren will, legt sich lieber über **+ New view** eine eigene View an.
-
----
-
-## Das Menü an einer Karte
-
-Über **…** an einer Karte gibt es u. a.:
+## 6. Menü an einer Karte
 
 | Option | Was passiert |
 |---|---|
-| **Archive** | Karte verschwindet vom Board, bleibt aber im Projekt und kann wiederhergestellt werden |
-| **Remove from project** | Karte wird aus dem Projekt entfernt, das Issue selbst bleibt im Repository bestehen |
+| **Archive** | Die Karte verschwindet vom Board, bleibt im Projekt und kann wiederhergestellt werden. |
+| **Remove from project** | Die Karte wird aus dem Projekt entfernt, das Issue bleibt im Repository bestehen. |
 
-Ein Issue wird **nicht** über das Board gelöscht, sondern nur im Issue selbst. Bitte vorher im Team absprechen.
+Gelöscht wird ein Issue nicht über das Board, sondern nur im Issue selbst, bitte vorher im Team absprechen.
 
----
+## 7. Weitere Funktionen und Workflows
 
-## Weitere Funktionen oben rechts
+Oben rechts gibt es drei Funktionen:
 
-| Funktion | Wofür |
-|---|---|
-| **Add status update** | Kurzer Statusbericht zum Projekt (z. B. „on track“) mit Text |
-| **Insights** | Diagramme zum Projekt, z. B. wie viele Issues in welchem Status sind oder ein Burndown pro Sprint |
-| **Workflows** | Automatisierungen, die Karten selbstständig verschieben oder Felder setzen (siehe unten) |
+- **Add status update**: kurzer Statusbericht zum Projekt (z. B. „on track“)
+- **Insights**: Diagramme, z. B. Issues pro Status oder ein Burndown pro Sprint
+- **Workflows**: Automatisierungen, die Karten selbstständig verschieben oder Felder setzen
 
-### Aktive Workflows
+### 7.1 Aktive Workflows
 
-Damit sich niemand wundert, warum eine Karte von selbst wandert, hier die aktiven Automatisierungen:
+Damit sich niemand wundert, warum eine Karte von selbst wandert:
 
 | Workflow | Was er macht |
 |---|---|
-| *(ergänzen)* | *(ergänzen)* |
-| *(ergänzen)* | *(ergänzen)* |
+| **Pull request linked to issue** | Wird ein Pull Request mit einem Issue verknüpft, springt das Issue auf *Ready for Team-Review*. |
+| **Pull request merged** | Wird ein Pull Request gemergt, wird der Status auf *Review* gesetzt. |
+| **Item closed** | Wird ein Issue oder Pull Request geschlossen, wird der Status auf *Review* gesetzt. |
+| **Auto-close issue** | Wechselt der Status auf *Review*, wird das Issue automatisch geschlossen. |
+| **Auto-add sub-issues to project** | Sub-Issues eines Items im Project werden automatisch ins Project aufgenommen. |
