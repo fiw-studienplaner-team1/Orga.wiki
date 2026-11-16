@@ -39,7 +39,7 @@ Für Git ist es egal, welche IDE jemand benutzt. Damit es trotzdem keine Problem
 
 Formatierung: 
 1) Jede IDE formatiert anders (Einrückung, Zeilenumbrüche, Import-Reihenfolge). Wenn jemand eine Datei automatisch formatiert, sieht im Diff plötzlich die ganze Datei geändert aus. Abhilfe schafft eine .editorconfig im Repo, die verstehen alle drei IDEs.
-2)Zeilenenden (das ist der Punkt mit den Betriebssystemen): Windows benutzt andere Zeilenenden als macOS und Linux. Eine .gitattributes mit * text=auto sorgt dafür, dass das einheitlich bleibt.
+2) Zeilenenden (das ist der Punkt mit den Betriebssystemen): Windows benutzt andere Zeilenenden als macOS und Linux. Eine .gitattributes mit * text=auto sorgt dafür, dass das einheitlich bleibt.
 3) Wiki: Die Terminal-Befehle funktionieren überall gleich. IDE-spezifische Hinweise sollten deshalb nur als Ergänzung dastehen. Das ist in der Git-Übung und im Git-Workflow inzwischen so umgesetzt.
 
 - Punkt 1 bis 3 sind einmalige Dateien pro Repo, also für backend und frontend. 
