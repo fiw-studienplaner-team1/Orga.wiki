@@ -20,7 +20,7 @@ Branches gibt es für User Stories oder Tasks. Ein Issue, ein Branch.
  
 Rechts in der Leiste unter **Development** auf **Create a branch** klicken.
 
-<img width="838" alt="Bildschirmfoto 2026-11-17 um 20 45 18" src="https://github.com/user-attachments/assets/9c9caa9c-1f0c-46bb-bfed-8d9fdf4fac3a" />
+<img width="400" alt="Bildschirmfoto 2026-11-17 um 20 45 18" src="https://github.com/user-attachments/assets/9c9caa9c-1f0c-46bb-bfed-8d9fdf4fac3a" />
 
 ### 3. Im Fenster Name und Repo prüfen
  
@@ -34,7 +34,7 @@ Es öffnet sich ein Fenster mit drei Dingen:
  
 Darunter „Checkout locally“ ausgewählt lassen und auf **Create branch** klicken.
  
-<img width="353" alt="Bildschirmfoto 2026-11-17 um 21 09 04" src="https://github.com/user-attachments/assets/d16ecd8c-d79a-4f99-aecc-72afef6243a3" />
+<img width="400" alt="Bildschirmfoto 2026-11-17 um 21 09 04" src="https://github.com/user-attachments/assets/d16ecd8c-d79a-4f99-aecc-72afef6243a3" />
 
  
 > [!WARNING]
