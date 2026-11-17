@@ -18,7 +18,7 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 
 >Stand 17.11.2026
 
-**MÜSSEN WIR FESTLEGEN**: Diese Datei ist die **Single Source of Truth** für alle Benennungen im Quellcode und der Datenbank. Sie stellt sicher, dass das Team in Fachgesprächen, im Java-Code, in der REST-API und in der Datenbank exakt dieselben Begriffe verwendet.
+🚨 **MÜSSEN WIR FESTLEGEN**: Diese Datei ist die **Single Source of Truth** für alle Benennungen im Quellcode und der Datenbank. Sie stellt sicher, dass das Team in Fachgesprächen, im Java-Code, in der REST-API und in der Datenbank exakt dieselben Begriffe verwendet.
 
 ## Allgemeine Formatierungsregeln
 * **Java-Klassen / Enums:** `PascalCase` (z. B. `StudyModule`)
