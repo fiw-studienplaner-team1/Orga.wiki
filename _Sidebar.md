@@ -66,6 +66,7 @@
 - [Sprint 3](Sprint-3)
   - [[12.11.26 Sprint Planning]]
   - [[15.11.26 Online-Meeting]]
+  - [[17.11.26 Dienstags-Daily]]
 
 
 **Vorlagen**
