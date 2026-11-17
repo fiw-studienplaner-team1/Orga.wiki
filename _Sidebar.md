@@ -13,8 +13,9 @@
 
 **How-to GitHub**
 - [[Git-Workflow]]
-  - [[Git-einrichten]]
+  - [[Git einrichten]]
   - [[Branch anlegen]]
+  - [[Commits]]
 
 
 
