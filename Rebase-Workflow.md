@@ -9,7 +9,7 @@ Während du an deinem Branch arbeitest, wird `main` weiterentwickelt. Mit einem 
 - löst du Merge-Konflikte selbst, lokal in deiner IDE, und nicht erst im Pull Request
 - prüfst du, dass dein Code mit dem aktuellen `main` zusammen funktioniert
 - bleibt die History übersichtlich, also ohne zusätzliche Merge-Commits
-**Regel:** Rebase nur auf deinem eigenen Feature-Branch, niemals auf `main` oder auf einem Branch, an dem gerade jemand anderes mitarbeitet.
+- **Regel:** Rebase nur auf deinem eigenen Feature-Branch, niemals auf `main` oder auf einem Branch, an dem gerade jemand anderes mitarbeitet.
  
 ---
  
