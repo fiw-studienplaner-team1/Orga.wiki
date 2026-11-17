@@ -42,13 +42,13 @@ flowchart LR
 
 **Blau:** macht die Autorin · **Orange:** macht die Reviewerin of the week · **Grau:** passiert automatisch
 
-## Grundregeln
-
-- **Nie direkt auf `main` arbeiten oder committen.** `main` wird nur über Pull Requests geändert.
-- Ein Issue, ein Branch, ein Pull Request.
-- Code (Variablen, Methoden, Klassen) auf Englisch, Commit-Nachrichten auf Deutsch.
-- **Keine Umlaute und kein ß, nirgendwo:** nicht im Code, in Kommentaren, Dateinamen, Commit-Nachrichten, Titeln von Issues und Pull Requests oder Branch-Namen. Statt ä, ö, ü, ß schreiben wir ae, oe, ue, ss.
-- **Code-Freeze:** Ab Mittwoch, 18 Uhr vor jedem Review kommt nichts mehr auf `main`.
+> [!IMPORTANT]  
+>## Grundregeln
+>- **Nie direkt auf `main` arbeiten oder committen.** `main` wird nur über Pull Requests geändert.
+>- Ein Issue, ein Branch, ein Pull Request.
+>- Code (Variablen, Methoden, Klassen) auf Englisch, Commit-Nachrichten auf Deutsch.
+>- **Keine Umlaute und kein ß, nirgendwo:** nicht im Code, in Kommentaren, Dateinamen, Commit-Nachrichten, Titeln von Issues und Pull Requests oder Branch-Namen. Statt ä, ö, ü, ß schreiben wir ae, oe, ue, ss.
+>- **Code-Freeze:** Ab Mittwoch, 18 Uhr vor jedem Review kommt nichts mehr auf `main`.
 
 ---
 
@@ -118,9 +118,9 @@ Bei Konflikten: in der IDE lösen, die Dateien adden, dann
 git rebase --continue
 ```
 
-**`git rebase --continue` wird leicht vergessen.** Mit `git status` prüfen: Steht dort `rebase in progress`, ist der Rebase noch nicht fertig.
-
-Danach kurz testen, ob alles läuft.
+> [!Warning]
+> **`git rebase --continue` wird leicht vergessen.** Mit `git status` prüfen: Steht dort `rebase in progress`, ist der Rebase noch nicht fertig.
+> Danach kurz testen, ob alles läuft.
 
 Details: [[Rebase-Workflow]]
 
@@ -138,7 +138,8 @@ War er schon auf GitHub:
 git push --force-with-lease
 ```
 
-**Wird der Push abgelehnt, nicht `git pull` machen**, auch wenn Git das vorschlägt. Details: [[Rebase-Workflow]]
+> [!CAUTION]
+> **Wird der Push abgelehnt, nicht `git pull` machen**, auch wenn Git das vorschlägt. Details: [[Rebase-Workflow]]
 
 ### 6. Pull Request erstellen
 
@@ -179,12 +180,6 @@ Begriffe und Befehle zum Nachschlagen: [[Begriffe und Befehle]]
 
 ---
 
-## Offene Fragen
-
-- Werden Commits beim Merge zusammengefasst (Squash)? Bisher nicht, die Entscheidung ist vertagt.
-- Ist `main` in allen Repos (backend, frontend, Orga) geschützt, sodass nur Pull Requests möglich sind?
-
----
 
 ## Kurzfassung
 
