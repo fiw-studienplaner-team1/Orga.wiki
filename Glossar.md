@@ -16,7 +16,9 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 
 # Code Naming Conventions, Dictionary & Meanings
 
-Diese Datei ist die **Single Source of Truth** für alle Benennungen im Quellcode und der Datenbank. Sie stellt sicher, dass das Team in Fachgesprächen, im Java-Code, in der REST-API und in der Datenbank exakt dieselben Begriffe verwendet.
+>Stnd 17.11.2026
+
+MÜSSEN WIR FESTLEGEN noch: Diese Datei ist die **Single Source of Truth** für alle Benennungen im Quellcode und der Datenbank. Sie stellt sicher, dass das Team in Fachgesprächen, im Java-Code, in der REST-API und in der Datenbank exakt dieselben Begriffe verwendet.
 
 ## Allgemeine Formatierungsregeln
 * **Java-Klassen / Enums:** `PascalCase` (z. B. `StudyModule`)
