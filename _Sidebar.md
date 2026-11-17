@@ -12,8 +12,8 @@
 - [[Herausforderungen]]
 
 **How-to GitHub**
-* [[Git-Workflow]]
-  * [[Git-einrichten]]
+- [[Git-Workflow]]
+  - [[Git-einrichten]]
 
 
 
