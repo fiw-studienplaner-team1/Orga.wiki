@@ -129,6 +129,6 @@ Damit sich niemand wundert, warum eine Karte von selbst wandert:
 |---|---|
 | **Pull request linked to issue** | Wird ein Pull Request mit einem Issue verknüpft, springt das Issue auf *Ready for Team-Review*. |
 | **Pull request merged** | Wird ein Pull Request gemergt, wird der Status auf *Review* gesetzt. |
-| **Item closed** | Wird ein Issue oder Pull Request geschlossen, wird der Status auf *Review* gesetzt. |
+| **Item closed** | Wird ein Issue oder Pull Request geschlossen, wird der Status auf *Ready for Team-Review* gesetzt. |
 | **Auto-close issue** | Wechselt der Status auf *Review*, wird das Issue automatisch geschlossen. |
 | **Auto-add sub-issues to project** | Sub-Issues eines Items im Project werden automatisch ins Project aufgenommen. |
