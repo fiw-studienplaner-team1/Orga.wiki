@@ -18,6 +18,20 @@ Die Seite hat drei Bereiche:
 2. [PR reviewen](#pr-reviewen) (Reviewerin of the week)
 3. [PR mergen](#pr-mergen) (Autorin)
 Dazu: [Konflikte im offenen PR](#konflikte-im-offenen-pr)
+
+### Allgemeiner Ablauf
+| Schritt | Was | Wo |
+|---|---|---|
+| 1 | Issue auswählen, Status auf `In progress` setzen | GitHub Project |
+| 2 | Branch aus `main` anlegen | Terminal |
+| 3 | Implementieren, committen, pushen | IDE + Terminal |
+| 4 | Pull Request erstellen, Status auf `In review` setzen | GitHub |
+| 5 | Review durch eine andere Person | GitHub |
+| 6 | Mergen, Branch löschen | GitHub |
+| 7 | Lokalen Stand aktualisieren | Terminal |
+
+> [!Note]
+> Das gilt für **jedes** Issue einzeln: ein Issue, ein Branch, ein Pull Request.
  
 ---
  
