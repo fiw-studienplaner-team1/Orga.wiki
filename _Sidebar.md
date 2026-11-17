@@ -11,7 +11,7 @@
 - [[Testen mit MockMvc]]
 - [[Herausforderungen]]
 
-**How-to GitHub**
+**How-to Git und GitHub**
 - [[Git-Workflow]]
   - [[Git einrichten]]
   - [[Branch anlegen]]
@@ -20,26 +20,13 @@
   - [[Pull Request]]
   - [[Begriffe und Befehle]]
   - [[Wenn etwas schiefgeht]]
-
-
-
-
-
-* [Git und GitHub-Workflow](Git-und-GitHub-Workflow)
-  * [[Git-Übung]]
-  * [[Pull‐Requests‐Workflow]]
-  * [[main‐Branch im GitHub Repo schützen]]
-* [How-to Issues anlegen](How-to-Issues-anlegen)
-  * [Templates zu Epics und Tasks](Templates-Issues)
-  * [Templates zu User Story](Templates-zu-User-Story)
-* [How-to Projekt-Board](How-to-Projekt-Board)
-  * [Backlog board](Projekt-Board-Backlog-board)
-  * [Priority board](Projekt-Board-Priority-board)
-  * [Team items](Projekt-Board-Team-items)
-  * [Roadmap](Projekt-Board-Roadmap)
-  * [My items](Projekt-Board-My-items)
-* [How-to Wiki](How-to-Wiki)
-
+  - [[main‐Branch im GitHub Repo schützen]]
+  - [[Git-Übung]]
+- [How-to Issues anlegen](How-to-Issues-anlegen)
+  - [Templates zu Epics und Tasks](Templates-Issues)
+  - [Templates zu User Story](Templates-zu-User-Story)
+- [How-to Projekt-Board](How-to-Projekt-Board)  
+- [How-to Wiki](How-to-Wiki)
 
 **Produkt**
 - [Projektaufgabe](Projektaufgabe)
@@ -95,3 +82,12 @@
 - [Jesse](Notizen-–-Jesse)
 - [Kassandra](Notizen-–-Kassandra)
 - [Lucija](Notizen-–-Lucija)
+
+**Archiv**
+* [Git und GitHub-Workflow](Git-und-GitHub-Workflow)
+  * [[Pull‐Requests‐Workflow]]
+- [Backlog board](Projekt-Board-Backlog-board)
+  - [Priority board](Projekt-Board-Priority-board)
+  - [Team items](Projekt-Board-Team-items)
+  - [Roadmap](Projekt-Board-Roadmap)
+  - [My items](Projekt-Board-My-items)
