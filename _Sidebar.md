@@ -18,6 +18,7 @@
   - [[Commits]]
   - [[Rebase Workflow]]
   - [[Pull Request]]
+  - [[Begriffe und Befehle]]
 
 
 
