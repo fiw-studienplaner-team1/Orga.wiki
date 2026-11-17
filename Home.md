@@ -8,9 +8,9 @@ Semesterprojekt Wintersemester 2026/27.
 </div>
 
 > [!Note]
-> **Aktueller Sprint:** [Sprint 2](Sprint-2) · bis 11.11.2026<br>
-> **Sprintziel:** Am Ende des Sprints haben wir uns mit den Grundlagen für das Backend (ER-Modell, erste API-Endpunkte...) auseiandergesetzt,  es teilweise implementiert und die Datenbank mit Strukturentwurf angelegt.<br>
-> [Hier klicken für das Board des aktuellen Sprints](https://github.com/orgs/fiw-studienplaner-team1/projects/2/views/1?filterQuery=sprint%3A%40current)<br>
+> **Aktueller Sprint:** [Sprint 3](Sprint-3) · bis 03.12.2026<br>
+> **Sprintziel:** Am Ende des Sprints kann man aus den Modulen einen Semesterplan erstellen. Dazu gibt es eine strukturierte Gesamtansicht des Modulplaners(pro Semester), sowie die Modulübersicht und eine Moduldetailansicht.<br>
+> [Hier klicken für das Board des aktuellen Sprints]([Sprint 3 auf dem Board](https://github.com/orgs/fiw-studienplaner-team1/projects/2/views/1?filterQuery=iteration%3A%22Iteration+3%22))<br>
 
 <div align="center">
 
