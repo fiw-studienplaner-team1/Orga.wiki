@@ -78,7 +78,7 @@
 - [Elwira](Notizen-–-Elwira)
   - [[Git‐Katalog]]
   - [[GitHub Actions: Checks]]
-  - [[Code-Review Backend]]
+  - [[Code‐Review Backend]]
 - [Janina](Notizen-–-Janina)
 - [Jesse](Notizen-–-Jesse)
 - [Kassandra](Notizen-–-Kassandra)
