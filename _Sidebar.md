@@ -44,7 +44,7 @@
 
 **Systemdesign**
 - Frontend
-  - [Frontend Architektur](Frontend Architektur)
+  - [Frontend Architektur](Frontend-Architektur)
   - [Frontend-Schichten](Frontend-Schichten-(Spring-Boot))
 - Backend
   - [Backend Architektur](Architektur)
