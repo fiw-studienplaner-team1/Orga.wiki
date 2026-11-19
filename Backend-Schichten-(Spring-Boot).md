@@ -267,24 +267,6 @@ Zwei allgemeine Exceptions (`NotFoundException`, `ConflictException`) mit versch
 
 ---
 
-## 7. Entscheidungen
-
-| Thema | Optionen | Vorschlag | Status |
-|---|---|---|---|
-| Fehlerbehandlung | `ResponseStatusException` im Service · eigene Exceptions + `@RestControllerAdvice` (siehe 7.) | eigene Exceptions + Handler | offen |
-| Validierung | keine · Bean Validation (`@Valid`) | Bean Validation | offen |
-| Mapping | Mapper-Klassen · im DTO · im Service | wie [Abschnitt 5](#5-mapping) | offen |
-| API-Doku | keine · Swagger (springdoc) | Swagger | offen |
-| DTO-Ordner | alle in `dto/` · `request/` + `response/` | aufteilen | offen |
-| Ordnerstruktur | A nach Schichten · B nach Fachthemen (siehe 2.) | A | offen |
-| Namen | Deutsch · Englisch nach [[Glossar]] | Englisch | beschlossen (Daily 17.11.), Glossar offen |
-| Turnus / Semestertyp | ein Enum · zwei Enums | zwei Enums. Vorher klären: was heißt `SONST`? | offen |
-| Transaktionen | keine · `@Transactional` im Service | `@Transactional` bei mehreren Schreibvorgängen | offen |
-
-Beschlossene Punkte wandern ins [[Entscheidungslog]] und werden oben als Regel übernommen.
-
----
-
 ## 8. Neuen Endpunkt bauen: Reihenfolge
 
 1. **Entity:** Braucht es eine neue Tabelle oder ein neues Feld? Pflichtfelder `nullable = false`, Eindeutiges als `@UniqueConstraint`.
@@ -296,4 +278,16 @@ Beschlossene Punkte wandern ins [[Entscheidungslog]] und werden oben als Regel �
 7. **Prüfen:** in Swagger bzw. Postman ausprobieren, PR-Beschreibung mit Endpunkt und Testanleitung.
 
 ---
-Siehe auch: [[Code-Review Backend]] · [[Glossar]] · [[Datenbankschema]] · [[Entscheidungslog]] · [[Testen mit MockMvc]]
+
+## 7. Offene Entscheidungen
+
+| Thema | Optionen | Vorschlag | Status |
+|---|---|---|---|
+| Fehlerbehandlung | `ResponseStatusException` im Service · eigene Exceptions + `@RestControllerAdvice` (siehe 7.) | eigene Exceptions + Handler | offen |
+| Validierung | keine · Bean Validation (`@Valid`) | Bean Validation | offen |
+| Ordnerstruktur | A nach Schichten · B nach Fachthemen (siehe 2.) | B | offen |
+
+Beschlossene Punkte werden oben als Regel übernommen.
+---
+
+Siehe auch: · [[Glossar]] · [[Datenbankschema]] · [[Entscheidungslog]] · [[Testen mit MockMvc]]
