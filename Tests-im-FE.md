@@ -17,13 +17,13 @@ Unsere Regeln (beschlossen im Treffen am 19.11.2026):
 
 Zu jeder Datei gibt es eine Testdatei mit demselben Namen und `.spec.ts` am Ende. Sie liegt im selben Ordner.
 
-​```
+```
 modulplaner/
 ├── modulplaner.ts
 ├── modulplaner.html
 ├── modulplaner.css
 └── modulplaner.spec.ts   <- hier stehen die Tests
-​```
+```
 
 Wer eine Komponente oder einen Service mit `ng generate` anlegt, bekommt die `.spec.ts` automatisch dazu. Fehlt sie, von Hand anlegen.
 
@@ -51,9 +51,9 @@ Ein guter Startpunkt sind die Akzeptanzkriterien des Issues: Zu jedem Kriterium 
 
 Im Terminal im Ordner `frontend`:
 
-​```
+```
 ng test
-​```
+```
 
 Das führt **alle** Testdateien im Projekt aus, nicht nur deine. Der Testlauf bleibt danach offen und startet bei jedem Speichern neu. Beenden mit `Strg + C`.
 
@@ -84,7 +84,7 @@ Hast du Code geändert, den auch andere Komponenten nutzen (z. B. einen Service)
 
 ## Kurzfassung
 
-​```
+```
 # 1. Code fertig
 # 2. Tests in die .spec.ts schreiben
 # 3. im Ordner frontend:
@@ -92,7 +92,7 @@ ng test          # oder: npm test
 # 4. alles grün? -> rebasen, PR erstellen
 #    etwas rot?  -> beheben, auch in anderen Komponenten
 # Strg + C beendet den Testlauf
-​```
+```
 
 ---
 
