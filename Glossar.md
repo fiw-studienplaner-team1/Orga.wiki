@@ -136,12 +136,13 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 * **Attribute:**
   * `id` (`id`): Long in Java, Big_Int in Datenbank
   * `name` (`name`): Name des Moduls. (dazu gehören auch AWE, Praktikum, Bachelorarbeit)
-  * `moduleNumber`(`moduleNumber`): String Modul Nummer (z. B. "B31" oder "B32") als fachliches Kürzel
+  * `moduleNumber`(`module_number`): String Modul Nummer (z. B. "B31" oder "B32") als fachliches Kürzel
   * `moduleType` (`art`): Die Art des Moduls (z. B. "Pflichtmodul", "Wahlpflicht"). **ENUM**
   * `ects` (`ects`): Die Leistungspunkte bei erfolgreichem Bestehen.
   * `weeklyHours` (`sws`): Semesterwochenstunden (Präsenzzeit).
   * `recommendedSemester` (`recommended_semester`): Das Semester, in dem das Modul laut StuPO gehört (Regelsemester).
   * `moduleForm` (`module_form`): Form der Lehrveranstaltung (z. B. "SL", "PCÜ", "PÜ", "PS", "Bachelorarbeit", "null"). **ENUM**
+  * `cycle`(`cycle`): WISE, SOME, SONST, Semester Rotation, mit Kommentar drin, dass ist des Turnus für Modul und Semester benutzt.  **ENUM**
 
 **//TODO: Später sobald wir es brauchen:**
   * `validFrom` (`valid_from`): Gültigkeitsbeginn des Moduls in der StuPO.
@@ -151,8 +152,8 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 #### `Prerequisite` (Klasse) / `prerequisites` (Tabelle)
 * **Bedeutung:** Drückt Modulabhängigkeiten aus. Ein Modul kann ein anderes Modul als Voraussetzung haben.
 * **Attribute:**
-  * `id` (`prerequisite_id`): Eindeutige ID der Regelung.
-  * `type` (`type`): Unterscheidung zwischen **Notwendiger Voraussetzung (NV)** (`requiredPrerequisite`) und **Empfohlener Voraussetzung (EV)** (`recommendedPrerequisite`).
+  * `id` (`id`): Eindeutige ID der Regelung.
+  * `rerequisiteMode` (`prequisite_mode`): Unterscheidung zwischen **Notwendiger Voraussetzung (NV)** (`REQUIRED`) und **Empfohlener Voraussetzung (EV)** (`RECOMMENDED`). **ENUM**
   * `predecessorModuleId` (`predecessor_module_id`): Das Modul, das vorher absolviert werden muss (Vorgänger).
   * `successorModuleId` (`successor_module_id`): Das Modul, das freigeschaltet wird (Nachfolger).
 
