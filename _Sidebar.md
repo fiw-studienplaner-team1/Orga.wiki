@@ -66,6 +66,7 @@
   - [[12.11.26 Sprint Planning]]
   - [[15.11.26 Online-Meeting]]
   - [[17.11.26 Dienstags-Daily]]
+  - [[19.11.26 Großes Donnerstagtreffen]]
 
 
 **Vorlagen**
