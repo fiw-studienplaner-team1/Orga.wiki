@@ -9,43 +9,19 @@ Diese Seite legt fest, **wie wir das Backend aufbauen**. Sie ist die Grundlage z
 
 Paket: `src/main/java/htw/team1/studyPlanner/`
 
-**Variante A: nach Schichten** (so ist es heute)
-```
-├── config/          technische Einstellungen (CORS, später Security, Swagger)
-├── controller/      alle REST-Endpunkte
-├── service/         alle fachlichen Regeln
-├── repository/      alle Datenbankabfragen
-├── entity/          alle Tabellen als Klassen + Enums
-├── dto/
-│   ├── request/     was das Frontend schickt          🔴 heute alle in dto/
-│   └── response/    was das Backend zurückgibt        🔴
-├── exception/       eigene Exceptions + Handler       🔴 siehe Abschnitt 3
-└── security/        Login, Rollen                     🔴 eigene User Story
-```
 
 **Variante B: nach Entitäten**
 ```
-├── common/
-│   ├── config/      CORS, Security, Swagger
+|   ── config        CORS, Security, Swagger
+├── shared/
 │   └── exception/   Handler + allgemeine Exceptions
     └── security/    Login, Rollen, Zugriffsschutz 
+    └── enums        ENUM, die von anderen Ordner genutzt werden
 ├── module/          ModuleController, ModuleService, ModuleRepository, StudyModule, Module…DTO
 ├── semester/        SemesterService, SemesterRepository, Semester
 ├── semesterplan/    SemesterplanController, …Service, …Repository, Semesterplan, Semesterplan…DTO
 └── enrollment/      BelegungController, …Service, …Repository, Belegung, Modulangebot, Belegung…DTO
 ```
-
-| | A: nach Schichten | B: nach Fachthemen |
-|---|---|---|
-| Schichten erkennen | ✅ auf einen Blick, gut zum Lernen | ⚪ nur über die Klassennamen |
-| Eine User Story ändern | ⚪ Dateien in 4–5 Ordnern | ✅ meist ein Ordner |
-| Bei vielen Klassen | ⚪ Ordner werden lang | ✅ bleibt übersichtlich |
-| Merge-Konflikte | ⚪ alle arbeiten in denselben Ordnern | ✅ weniger, weil Themen getrennt sind |
-| Passt zu Skript, Wiki, Miro | ✅ | ⚪ alles müsste angepasst werden |
-| Umstellung | ✅ keine | ⚪ alle Klassen verschieben, alle offenen Branches betroffen |
-| Zuordnung unklarer Klassen | ✅ eindeutig | ⚪ z. B. `Modulangebot`: zu `module/` oder `enrollment/`? |
-
-**Vorschlag:** A behalten. B lohnt sich erst bei deutlich mehr Fachthemen (Login, Prüfungsversuche, Voraussetzungen …). Neue Ordner nur nach Team-Entscheidung anlegen.
 
 ---
 
