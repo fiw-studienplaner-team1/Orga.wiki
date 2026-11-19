@@ -138,7 +138,7 @@ trim_trailing_whitespace = false
 | Entity | Bildet eine Tabelle ab | Logik |
 | DTO | Daten, die zwischen Frontend und Backend hin- und hergehen | Logik |
  
-### Exceptions (beschlossen)
+### Exceptions
  
 Exceptions werden zentral behandelt. Statt im Code eine allgemeine Exception mit Text zu werfen, schreiben wir eigene Exception-Klassen und werfen die.
  
@@ -152,9 +152,9 @@ throw new ModuleOfferingNotFoundException(moduleOfferingId);
  
 Wo die Exception in einen Statuscode übersetzt wird, steht an einer zentralen Stelle (in Spring mit `@RestControllerAdvice`). So muss sich nicht jeder Controller selbst darum kümmern.
  
-### Ordnerstruktur (noch offen)
+### Ordnerstruktur
  
-Nach Schichten oder nach Fachthemen? Der aktuelle Stand steht unter [[Architektur]]. Fest ist bisher nur: **Enums bekommen einen eigenen Unterordner**, damit keine doppelt angelegt werden.
+Im Backend machen wir die Ordnerstruktur nach Fachthemen/ Entities. Der aktuelle Stand steht unter [[Architektur]]. **Enums bekommen einen eigenen Unterordner**, damit keine doppelt angelegt werden.
  
 ---
  
