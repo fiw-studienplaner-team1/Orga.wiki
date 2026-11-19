@@ -8,7 +8,8 @@
 - [Definition of Done and Ready](Definition-of-Done-and-Ready)
 - [Entscheidungslog](Entscheidungslog)
 - [Glossar](Glossar)
-
+  - [Backend](Backend-Glossar)
+  - [Frontend](Frontend-Glossar)
 - [[Testen mit MockMvc]]
 - [[Herausforderungen]]
 
