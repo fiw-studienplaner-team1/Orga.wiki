@@ -43,13 +43,13 @@
 
 
 **Systemdesign**
-Frontend
-- [Frontend Architektur](Architektur)
-- [Frontend-Schichten](Frontend-Schichten-(Spring-Boot))
-Backend
-- [Backend Architektur](Architektur)
-- [Datenbankschema](Datenbankschema)
-- [Backend-Schichten](Backend-Schichten-(Spring-Boot))
+- Frontend
+  - [Frontend Architektur](Architektur)
+  - [Frontend-Schichten](Frontend-Schichten-(Spring-Boot))
+- Backend
+  - [Backend Architektur](Architektur)
+  - [Datenbankschema](Datenbankschema)
+  - [Backend-Schichten](Backend-Schichten-(Spring-Boot))
 
 **Sprints**
 - [Sprint-Übersicht](Sprint-Übersicht)
