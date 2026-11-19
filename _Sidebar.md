@@ -53,6 +53,7 @@
   - [Backend-Schichten](Backend-Schichten-(Spring-Boot))
 - Tests
   - [[Tests im FE]]
+- [[Best Practices im Code]]
 
 **Sprints**
 - [Sprint-Übersicht](Sprint-Übersicht)
