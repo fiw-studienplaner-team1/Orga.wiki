@@ -95,9 +95,9 @@ Zwei allgemeine Exceptions (`NotFoundException`, `ConflictException`) mit versch
 
 | Thema | Optionen | Vorschlag | Status |
 |---|---|---|---|
-| Fehlerbehandlung | `ResponseStatusException` im Service · eigene Exceptions + `@RestControllerAdvice` (siehe 3.) | eigene Exceptions + Handler | offen |
+| Fehlerbehandlung | `ResponseStatusException` im Service · eigene Exceptions + `@RestControllerAdvice` (siehe 3.) | eigene Exceptions + Handler | JA |
 | Validierung | keine · Bean Validation (`@Valid`) | Bean Validation | offen |
-| Ordnerstruktur | A nach Schichten · B nach Fachthemen (siehe 1.) | B | offen |
+| Ordnerstruktur | A nach Schichten · B nach Fachthemen (siehe 1.) | B | JA, B |
 
 Beschlossene Punkte werden oben als Regel übernommen.
 ---
