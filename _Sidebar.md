@@ -45,7 +45,7 @@
 **Systemdesign**
 - Frontend
   - [Frontend Architektur](Frontend-Architektur)
-  - [Frontend-Schichten](Frontend-Schichten-(Spring-Boot))
+  - [Frontend-Schichten](Frontend-Schichten)
 - Backend
   - [Backend Architektur](Architektur)
   - [Datenbankschema](Datenbankschema)
