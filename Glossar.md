@@ -129,18 +129,19 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 
 ---
 
-### 3. Module & Voraussetzungen (Course Catalog)
+### 3. Module & Voraussetzungen 
 
 #### `StudyModule` (Klasse) / `modules` (Tabelle)
-* **Bedeutung:** Ein abstraktes Modul laut Studienordnung (z. B. "Programmierung 1"). Es existiert unabhängig davon, ob es in einem bestimmten Semester stattfindet.
+* **Bedeutung:** Ein abstraktes Modul laut Studienordnung (z. B. "Programmierung 1"). Es existiert unabhängig davon, ob es in einem bestimmten Semester stattfindet. StudyModul ist nur in der Entität so benannt. Überall anders ist es Module. 
 * **Attribute:**
-  * `id` (`id`): **Wichtig:** Ein Text-String (z. B. "B31" oder "B32") als fachliches Kürzel. * 🚨 MUSS NOCH FINALL ENTSCHIEDEN WERDEN !*
-  * `name` (`name`): Name des Moduls.
-  * `moduleType` (`art`): Die Art des Moduls (z. B. "Pflichtmodul", "Wahlpflicht", "AWE").
+  * `id` (`id`): Long in Java, Big_Int in Datenbank
+  * `name` (`name`): Name des Moduls. (dazu gehören auch AWE, Praktikum, Bachelorarbeit)
+  * `moduleNumber`(`moduleNumber`): String Modul Nummer (z. B. "B31" oder "B32") als fachliches Kürzel
+  * `moduleType` (`art`): Die Art des Moduls (z. B. "Pflichtmodul", "Wahlpflicht"). **ENUM**
   * `ects` (`ects`): Die Leistungspunkte bei erfolgreichem Bestehen.
   * `weeklyHours` (`sws`): Semesterwochenstunden (Präsenzzeit).
   * `recommendedSemester` (`recommended_semester`): Das Semester, in dem das Modul laut StuPO gehört (Regelsemester).
-  * `moduleForm` (`module_form`): Form der Lehrveranstaltung (z. B. "Integrierter Unterricht", "Seminar").
+  * `moduleForm` (`module_form`): Form der Lehrveranstaltung (z. B. "SL", "PCÜ", "PÜ PS", "Bachelorarbeit", "null"). **ENUM**
   * `validFrom` (`valid_from`): Gültigkeitsbeginn des Moduls in der StuPO.
   * `validTo` (`valid_to`): Gültigkeitsende des Moduls.
   * `regulationVersionId` (`regulation_version_id`): Fremdschlüssel auf die zugehörige StuPO.
