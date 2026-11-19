@@ -11,37 +11,28 @@ Diese Seite zeigt den ganzen Ablauf auf einen Blick. Die Details stehen jeweils 
 ```mermaid
 %%{init: {"flowchart": {"nodeSpacing": 30, "rankSpacing": 35, "padding": 10}, "themeVariables": {"fontSize": "35px"}}}%%
 flowchart LR
-    A["1. Issue auswählen<br/>Status auf In progress"] --> B["2. Branch aus dem Issue erzeugen"]
-    B --> C["3. Arbeiten und committen"]
-    C --> D["4. Rebase auf main"]
-    D --> E{"Konflikte?"}
-    E -- ja --> F["In der IDE lösen,<br/>adden, git rebase --continue"]
-    F --> E
-    E -- nein --> G["5. Pushen"]
-    G --> H["6. Pull Request erstellen"]
-    H --> I["7. Review"]
-    I --> J{"Ergebnis?"}
-    J -- Request changes --> K["Kommentare einarbeiten,<br/>pushen, Re-request review"]
-    K --> I
-    J -- Approve --> S1["Status springt auf Review"]
-    S1 --> L{"Konflikt im PR?"}
-    L -- ja --> M["Konflikt lösen"]
-    M --> N
-    L -- nein --> N["8. Mergen und Branch löschen"]
-    N --> S2["Issue schließt sich,<br/>bleibt auf Review"]
-    S2 --> O["Lokal main aktualisieren"]
+    A["1. Code fertig schreiben"] --> B["2. Tests in die .spec.ts schreiben"]
+    B --> C["3. ng test ausführen"]
+    C --> S1["Alle Testdateien<br/>im Projekt laufen"]
+    S1 --> D{"Alles grün?"}
+    D -- nein --> E{"Welcher Test<br/>ist rot?"}
+    E -- eigener --> F["Code oder Test korrigieren<br/>und speichern"]
+    E -- andere Komponente --> G["Deren Tests anpassen<br/>und speichern"]
+    F --> S2["Tests laufen<br/>beim Speichern neu"]
+    G --> S2
+    S2 --> D
+    D -- ja --> H["4. Weiter mit Rebase<br/>und Pull Request"]
 
     classDef autorin fill:#cfe2ff,stroke:#3d6fb6,color:#000
-    classDef reviewerin fill:#ffe0b3,stroke:#c77700,color:#000
     classDef automatisch fill:#e2e2e2,stroke:#888,color:#000
 
-    class A,B,C,D,F,G,H,K,N,O autorin
-    class I,M reviewerin
+    class A,B,C,F,G,H autorin
     class S1,S2 automatisch
 ```
 
-**Blau:** macht die Autorin · **Orange:** macht die Reviewerin of the week · **Grau:** passiert automatisch
+**Blau:** macht die Autorin · **Grau:** passiert automatisch
 
+---
 > [!IMPORTANT]  
 >## Grundregeln
 >- **Nie direkt auf `main` arbeiten oder committen.** `main` wird nur über Pull Requests geändert.
