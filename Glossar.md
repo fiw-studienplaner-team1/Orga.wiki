@@ -161,23 +161,23 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 
 ### 4. Durchführung & Semesterplanung (Execution & Planning)
 
-#### `Semester` (Klasse) / `semester` (Tabelle)
+#### `Semester` (Klasse) / `semesters` (Tabelle)
 * **Bedeutung:** Ein konkreter Zeitraum in der Realität (z. B. "Wintersemester 2026/27").
 * **Attribute:**
-  * `id` (`semester_id`): Eindeutiger Primärschlüssel.
-  * `type` (`type`): Typ des Semesters (z. B. "Winter", "Summer").
+  * `id` (`id`): Eindeutiger Primärschlüssel.
+  * cycle`(`cycle`): WISE, SOME, SONST wie im StuyModule (dasselbe **ENUM**)
   * `year` (`year`): Das Kalenderjahr.
-  * `startDate` (`start_date`): Beginn des Semesters (`LocalDate`).
-  * `endDate` (`end_date`): Ende des Semesters (`LocalDate`).
-  * *Constraint:* Die Kombination aus `type` und `year` ist einzigartig (`Unique`).
+  * `startDate` (`start_date`): Beginn des Semesters (`LocalDate` als Wertetyp).
+  * `endDate` (`end_date`): Ende des Semesters (`LocalDate` als WerteTyp ).
+  * *Constraint:* Die Kombination aus `cycel` und `year` ist einzigartig (`Unique`).
 
 #### `ModuleOffering` (Klasse) / `module_offerings` (Tabelle)
 * **Bedeutung:** Das **Modulangebot**. Die konkrete Instanz eines Moduls, die in einem bestimmten Semester stattfindet.
 * **Attribute:**
-  * `id` (`module_offering_id`): Eindeutiger Primärschlüssel.
-  * `examType` (`exam_type`): Die Prüfungsform in diesem Semester (z. B. "Klausur", "Portfolioprüfung").
-  * `moduleId` (`module_id`): Fremdschlüssel auf das abstrakte Modul.
-  * `semesterId` (`semester_id`): Fremdschlüssel auf das Semester, in dem es stattfindet.
+  * `id` (`id`): Eindeutiger Primärschlüssel.
+  * `examType` (`exam_type`): kann null sein, weil später im FE kann befüllt werden 
+  * `studyModule.id` (`fk_module_id`): Fremdschlüssel auf das abstrakte Modul.
+  * `semester.id` (`fk_semester_id`): Fremdschlüssel auf das Semester, in dem es stattfindet.
 
 #### `TeacherAssignment` (Klasse) / `offering_teachers` (Tabelle)
 * **Bedeutung:** Die Lehrendenzuordnung. Verknüpft ein konkretes Modulangebot mit den Lehrenden, die es in dem Semester unterrichten.
