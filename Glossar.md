@@ -23,7 +23,7 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 ## Allgemeine Formatierungsregeln
 * **Java-Klassen / Enums:** `PascalCase` (z. B. `StudyModule`)
 * **Java-Felder / API-Properties (JSON):** `camelCase` (z. B. `weeklyHours`)
-* **Datenbank (Tabellen & Spalten):** `snake_case` (z. B. `weekly_hours`)
+* **Datenbank (Tabellen & Spalten):** `snake_case` (z. B. `weekly_hours`) und ACHTUNG: Entity als EInzahl, aber der Name der Tabelle in Plural
 
 
 - [1. Benutzerverwaltung & Rollen (User Management)](#1-benutzerverwaltung--rollen-user-management)
