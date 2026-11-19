@@ -178,6 +178,7 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
   * `examType` (`exam_type`): kann null sein, weil später im FE kann befüllt werden 
   * `studyModule.id` (`fk_module_id`): Fremdschlüssel auf das abstrakte Modul.
   * `semester.id` (`fk_semester_id`): Fremdschlüssel auf das Semester, in dem es stattfindet.
+  * *Constraint:* Die Kombination aus `fk_module_id` und `fk_semester_id` ist einzigartig (`Unique`).
 
 #### `TeacherAssignment` (Klasse) / `offering_teachers` (Tabelle)
 * **Bedeutung:** Die Lehrendenzuordnung. Verknüpft ein konkretes Modulangebot mit den Lehrenden, die es in dem Semester unterrichten.
