@@ -23,7 +23,7 @@ Paket: `src/main/java/htw/team1/studyPlanner/`
 └── security/        Login, Rollen                     🔴 eigene User Story
 ```
 
-**Variante B: nach Fachthemen**
+**Variante B: nach Entitäten**
 ```
 ├── common/
 │   ├── config/      CORS, Security, Swagger
