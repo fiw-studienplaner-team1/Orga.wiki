@@ -5,12 +5,12 @@ Diese Seite legt fest, **wie wir das Backend aufbauen**. Sie ist die Grundlage z
 🔴 = gibt es noch nicht, wird bei Bedarf eingeführt
 
 ---
-## 1. Ordnerstruktur (zur Abstimmung)
+## 1. Ordnerstruktur 
 
 Paket: `src/main/java/htw/team1/studyPlanner/`
 
 
-**Variante B: nach Entitäten**
+** nach Entitäten**
 ```
 |   ── config        CORS, Security, Swagger
 ├── shared/
