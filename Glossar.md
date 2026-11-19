@@ -154,8 +154,8 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 * **Attribute:**
   * `id` (`id`): Eindeutige ID der Regelung.
   * `rerequisiteMode` (`prequisite_mode`): Unterscheidung zwischen **Notwendiger Voraussetzung (NV)** (`REQUIRED`) und **Empfohlener Voraussetzung (EV)** (`RECOMMENDED`). **ENUM**
-  * `predecessorModuleId` (`predecessor_module_id`): Das Modul, das vorher absolviert werden muss (Vorgänger).
-  * `successorModuleId` (`successor_module_id`): Das Modul, das freigeschaltet wird (Nachfolger).
+  * `predecessorModule` (`fk_predecessor_module_id`): Das Modul, das vorher absolviert werden muss (Vorgänger).
+  * `successorModule` (`fk_successor_module_id`): Das Modul, das freigeschaltet wird (Nachfolger).
 
 ---
 
