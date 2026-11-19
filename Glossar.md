@@ -141,10 +141,12 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
   * `ects` (`ects`): Die Leistungspunkte bei erfolgreichem Bestehen.
   * `weeklyHours` (`sws`): Semesterwochenstunden (Präsenzzeit).
   * `recommendedSemester` (`recommended_semester`): Das Semester, in dem das Modul laut StuPO gehört (Regelsemester).
-  * `moduleForm` (`module_form`): Form der Lehrveranstaltung (z. B. "SL", "PCÜ", "PÜ PS", "Bachelorarbeit", "null"). **ENUM**
+  * `moduleForm` (`module_form`): Form der Lehrveranstaltung (z. B. "SL", "PCÜ", "PÜ", "PS", "Bachelorarbeit", "null"). **ENUM**
+
+**//TODO: Später sobald wir es brauchen:**
   * `validFrom` (`valid_from`): Gültigkeitsbeginn des Moduls in der StuPO.
   * `validTo` (`valid_to`): Gültigkeitsende des Moduls.
-  * `regulationVersionId` (`regulation_version_id`): Fremdschlüssel auf die zugehörige StuPO.
+  * `stupo.id` (`id`): Fremdschlüssel auf die zugehörige StuPO.
 
 #### `Prerequisite` (Klasse) / `prerequisites` (Tabelle)
 * **Bedeutung:** Drückt Modulabhängigkeiten aus. Ein Modul kann ein anderes Modul als Voraussetzung haben.
