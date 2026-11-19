@@ -5,6 +5,8 @@
 Ein Branch ist deine eigene Arbeitskopie des Codes. Du arbeitest darin an genau einem Issue, ohne `main` zu verändern. Wenn du fertig bist, kommt dein Branch über einen Pull Request nach `main`.
  
 **Branches werden bei uns immer direkt aus dem Issue erzeugt, und der Name wird nicht geändert.** Dadurch sind Issue und Branch auf GitHub miteinander verknüpft. Wird der Pull Request gemergt, schließt sich das Issue automatisch.
+> [!IMPORTANT]
+> **Das Issue muss in dem Repo liegen, in dem du den Branch erstellst.** Arbeitest du im frontend, muss auch das Issue im frontend liegen. Sonst sind Issue, Branch und Pull Request nicht miteinander verknüpft, das Issue schließt sich nach dem Merge nicht und das Board zeigt einen falschen Stand.
  
 Branches gibt es für User Stories oder Tasks. Ein Issue, ein Branch.
  
@@ -29,7 +31,7 @@ Es öffnet sich ein Fenster mit drei Dingen:
 | Feld | Was tun |
 |---|---|
 | **Branch name** | GitHub setzt den Namen aus Issue-Nummer und Titel zusammen, z. B. `34-registrierungsformular-erstellen`. **Nicht ändern.** |
-| **Repository destination** | **Prüfen, ob das richtige Repo ausgewählt ist** (backend oder frontend). Ein Issue liegt nur in einem Repo, der Branch muss aber in das Repo, in dem du den Code schreibst. Wenn nötig, hier ändern. |
+| **Repository destination** | Muss das Repo sein, in dem auch das Issue liegt. Wenn das Issue im falschen Repo liegt, dann muss das Issue in das andere Repo verschoben werden, bevor der Branch erstellt wird |
 | **Branch source** | Muss `main` sein. Das ist normalerweise schon so eingestellt. |
  
 Darunter „Checkout locally“ ausgewählt lassen und auf **Create branch** klicken.
@@ -38,7 +40,7 @@ Darunter „Checkout locally“ ausgewählt lassen und auf **Create branch** kli
 
  
 > [!WARNING]
-> Das falsche Repo wird leicht übersehen, besonders bei Stories, die Backend und Frontend betreffen.
+> Liegt das Issue im falschen Repo, also nicht dort, wo du den Code schreibst, erstelle den Branch **nicht** und stell hier auch nicht das Repo um. Verschieb zuerst das Issue ins richtige Repo: rechts unten im Issue **Transfer issue** klicken und das Repo auswählen. Danach den Branch aus dem verschobenen Issue erzeugen. Das passiert leicht bei Stories, die Backend und Frontend betreffen.
  
 ### 4. Branch lokal holen und wechseln
  
@@ -76,7 +78,7 @@ Ohne Terminal sieht man den aktuellen Branch auch in der IDE:
 | Meldung / Problem | Was tun |
 |---|---|
 | `fatal: invalid reference: <branch>` | `git fetch origin` wurde vergessen, oder der Branch wurde im anderen Repo erzeugt. Erst `git fetch origin`, dann nochmal `git switch`. Hilft das nicht, auf GitHub nachsehen, in welchem Repo der Branch liegt. |
-| Branch im falschen Repo erzeugt | Auf GitHub im falschen Repo unter **Branches** den Branch löschen (Mülleimer-Symbol). Dann im Issue neu erzeugen und dabei das richtige Repo auswählen. |
+| Branch in einem anderen Repo erzeugt als dem, in dem das Issue liegt | Auf GitHub im Repo des Branches unter **Branches** den Branch löschen (Mülleimer-Symbol). Dann das Issue mit **Transfer issue** ins richtige Repo verschieben und den Branch dort neu erzeugen. |
 | `Your local changes ... would be overwritten` | Du hast noch Uncommittetes auf dem alten Branch. Erst committen (oder mit `git stash` beiseitelegen), dann wechseln. |
 | Issue-Titel enthält Umlaute, jetzt steht das im Branch-Namen | Branch-Namen nicht ändern. Beim nächsten Mal den Issue-Titel ohne Umlaute schreiben (siehe [[How-to Issues anlegen]]). |
 | Aus Versehen auf `main` committet, **noch nicht gepusht** | Siehe unten. |
@@ -112,8 +114,7 @@ git reset --hard origin/main
  
 ```
 # im Issue: Development -> Create a branch
-#   Name nicht aendern, richtiges Repo auswaehlen, Source: main
- 
+#   Name nicht aendern, Issue und Branch im selben Repo, Source: main 
 git status                      # nichts Uncommittetes?
 git fetch origin
 git switch <branch>
