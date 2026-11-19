@@ -29,7 +29,7 @@ Die Details stehen in den Abschnitten unten.
  
 ## 1. Kommentare
  
-### TODO-Kommentare (beschlossen)
+### TODO-Kommentare
  
 Code, von dem wir wissen, dass er sich noch ändert, kennzeichnen wir mit `TODO`. So sehen wir am Ende des Projekts schnell, wo noch etwas fehlt.
  
