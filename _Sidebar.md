@@ -8,6 +8,7 @@
 - [Definition of Done and Ready](Definition-of-Done-and-Ready)
 - [Entscheidungslog](Entscheidungslog)
 - [Glossar](Glossar)
+
 - [[Testen mit MockMvc]]
 - [[Herausforderungen]]
 
@@ -42,6 +43,10 @@
 
 
 **Systemdesign**
+Frontend
+- [Frontend Architektur](Architektur)
+- [Frontend-Schichten](Frontend-Schichten-(Spring-Boot))
+Backend
 - [Backend Architektur](Architektur)
 - [Datenbankschema](Datenbankschema)
 - [Backend-Schichten](Backend-Schichten-(Spring-Boot))
