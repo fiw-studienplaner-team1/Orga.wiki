@@ -28,6 +28,33 @@ modulplaner/
 Wer eine Komponente oder einen Service mit `ng generate` anlegt, bekommt die `.spec.ts` automatisch dazu. Fehlt sie, von Hand anlegen.
 
 ---
+## Der Ablauf als Bild
+
+```mermaid
+%%{init: {"flowchart": {"nodeSpacing": 30, "rankSpacing": 35, "padding": 10}, "themeVariables": {"fontSize": "35px"}}}%%
+flowchart LR
+    A["1. Code fertig schreiben"] --> B["2. Tests in die .spec.ts schreiben"]
+    B --> C["3. ng test ausführen"]
+    C --> S1["Alle Testdateien<br/>im Projekt laufen"]
+    S1 --> D{"Alles grün?"}
+    D -- nein --> E{"Welcher Test<br/>ist rot?"}
+    E -- eigener --> F["Code oder Test korrigieren<br/>und speichern"]
+    E -- andere Komponente --> G["Deren Tests anpassen<br/>und speichern"]
+    F --> S2["Tests laufen<br/>beim Speichern neu"]
+    G --> S2
+    S2 --> D
+    D -- ja --> H["4. Weiter mit Rebase<br/>und Pull Request"]
+
+    classDef autorin fill:#cfe2ff,stroke:#3d6fb6,color:#000
+    classDef automatisch fill:#e2e2e2,stroke:#888,color:#000
+
+    class A,B,C,F,G,H autorin
+    class S1,S2 automatisch
+```
+
+**Blau:** macht die Autorin · **Grau:** passiert automatisch
+
+---
 
 ## Ablauf
 
