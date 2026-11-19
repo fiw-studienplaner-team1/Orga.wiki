@@ -180,36 +180,42 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
   * `semester.id` (`fk_semester_id`): Fremdschlüssel auf das Semester, in dem es stattfindet.
   * *Constraint:* Die Kombination aus `fk_module_id` und `fk_semester_id` ist einzigartig (`Unique`).
 
+**//TODO: noch besprechen!!** ehe Lecturer nehmen 
 #### `TeacherAssignment` (Klasse) / `offering_teachers` (Tabelle)
 * **Bedeutung:** Die Lehrendenzuordnung. Verknüpft ein konkretes Modulangebot mit den Lehrenden, die es in dem Semester unterrichten.
 * **Attribute:**
   * `offeringId` (`module_offering_id`): Fremdschlüssel auf das Modulangebot.
   * `teacherId` (`teacher_id`): Fremdschlüssel auf die lehrende Person.
 
+
 #### `SemesterPlan` (Klasse) / `semester_plans` (Tabelle)
 * **Bedeutung:** Der persönliche Semesterplan einer Studentin. Hier plant sie, wie viele ECTS/SWS sie in einem bestimmten Semester belegen möchte.
 * **Attribute:**
-  * `id` (`plan_id`): Eindeutiger Primärschlüssel.
-  * `targetEcts` (`target_ects`): Die gewünschte/geplante ECTS-Anzahl für dieses Semester.
-  * `targetWeeklyHours` (`target_weekly_hours`): Die gewünschte SWS-Anzahl.
-  * `studentId` (`student_id`): Fremdschlüssel auf die Studentin, der dieser Plan gehört.
-  * `semesterId` (`semester_id`): Fremdschlüssel auf das betroffene Semester.
+  * `id` (`id`): Eindeutiger Primärschlüssel.
+  * `targetEcts` (`target_ects`): Die gewünschte/geplante ECTS-Anzahl für dieses Semester, kann null sein (im FE kann ein Default Wert sein)
+  * `targetWeeklyHours` (`target_weekly_hours`): Die gewünschte SWS-Anzahl, kann null sein (im FE kann ein Default Wert sein).
+ 
+**//TODO:** Naming nochmal anschauen 
+  * `user.id` (`fk_user_id`): Fremdschlüssel auf den User, der dieser Plan gehört.
+  * `semester.id` (`fk_semester_id`): Fremdschlüssel auf das betroffene Semester.
 
 #### `Enrollment` (Klasse) / `enrollments` (Tabelle)
-* **Bedeutung:** Die **Belegung**. Ein konkreter Eintrag im Plan einer Studentin, dass sie an einem bestimmten Modulangebot teilnimmt. Hält den aktuellen Status und die Endnote.
+* **Bedeutung:** Die **Belegung**. Ein konkreter Eintrag im Plan eines Users, dass sie an einem bestimmten Modulangebot teilnimmt. Hält den aktuellen Status und die Endnote.
 * **Attribute:**
-  * `id` (`enrollment_id`): Eindeutiger Primärschlüssel.
-  * `grade` (`grade`): Die erzielte Note (z. B. `1.3`, `numeric`).
-  * `status` (`status`): Der Modulfortschritt (z. B. "belegt", "bestanden", "nicht_bestanden").
-  * `planId` (`plan_id`): Fremdschlüssel zum übergeordneten Semesterplan.
-  * `offeringId` (`module_offering_id`): Fremdschlüssel zum belegten Modulangebot.
+  * `id` (`id`): Eindeutiger Primärschlüssel.
+  * `semsterplan.id` (`fk_plan_id`): Fremdschlüssel zum übergeordneten Semesterplan.
+  * `moduleOffering.id` (`fk_module_offering_id`): Fremdschlüssel zum belegten Modulangebot.
+ 
 
+**//TODO: mit Statistiken besprechen und in Datenbank anpassen**
 #### `ExamAttempt` (Klasse) / `exam_attempts` (Tabelle)
 * **Bedeutung:** Ein konkreter **Prüfungsversuch** innerhalb einer Belegung (Fortlaufend gezählt: 1. Versuch, 2. Versuch etc.).
 * **Attribute:**
-  * `id` (`attempt_id`): Eindeutiger Primärschlüssel.
+  * `id` (`id`): Eindeutiger Primärschlüssel.
   * `attemptNumber` (`attempt_number`): Die Versuchsnummer (`Integer`).
-  * `enrollmentId` (`enrollment_id`): Fremdschlüssel zur zugehörigen Belegung.
+  * `enrollment.id` (`fk_enrollment_id`): Fremdschlüssel zur zugehörigen Belegung.
+  * `grade` (`grade`): Die erzielte Note (z. B. `1.3`, `BigDecimal`)., kann null sein
+  * `status` (`status`): Der Modulstatus (z. B. "belegt", "bestanden", "nicht_bestanden", null). **ENUM**
 
 ---
 
