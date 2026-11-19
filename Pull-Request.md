@@ -120,6 +120,8 @@ Dann **Submit review** klicken.
 Nach dem **Approve** springt der Status im Board automatisch auf `Review`.
  
 ### Nach „Request changes“
+
+Um die Kommentare der Reviewerin in VS-Code zu sehen, muss man das Plugin GitHub-PullRequest installieren und nen Rebase machen
  
 1. Die Autorin arbeitet die Kommentare ein, committet auf demselben Branch und pusht (`git push`).
 2. Sie antwortet auf jeden Kommentar (z. B. „erledigt“ oder mit Begründung).
