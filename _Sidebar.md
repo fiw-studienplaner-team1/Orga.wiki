@@ -51,6 +51,8 @@
   - [Backend Architektur](Architektur)
   - [Datenbankschema](Datenbankschema)
   - [Backend-Schichten](Backend-Schichten-(Spring-Boot))
+- Tests
+  - [[Tests im FE]]
 
 **Sprints**
 - [Sprint-Übersicht](Sprint-Übersicht)
