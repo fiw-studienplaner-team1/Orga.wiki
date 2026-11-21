@@ -121,9 +121,9 @@
   * `id` (`id`): Long in Java, Big_Int in Datenbank
   * `name` (`name`): Name des Moduls. (dazu gehören auch AWE, Praktikum, Bachelorarbeit)
   * `moduleNumber`(`module_number`): String Modul Nummer (z. B. "B31" oder "B32") als fachliches Kürzel
-  * `moduleType` (`art`): Die Art des Moduls (z. B. "Pflichtmodul", "Wahlpflicht"). **ENUM**
+  * `moduleType` (`module_type`): Die Art des Moduls (z. B. "Pflichtmodul", "Wahlpflicht"). **ENUM**
   * `ects` (`ects`): Die Leistungspunkte bei erfolgreichem Bestehen.
-  * `weeklyHours` (`sws`): Semesterwochenstunden (Präsenzzeit).
+  * `weeklyHours` (`weekly_hours`): Semesterwochenstunden (Präsenzzeit).
   * `recommendedSemester` (`recommended_semester`): Das Semester, in dem das Modul laut StuPO gehört (Regelsemester).
   * `moduleForm` (`module_form`): Form der Lehrveranstaltung (z. B. "SL", "PCÜ", "PÜ", "PS", "Bachelorarbeit", "null"). **ENUM**
   * `cycle`(`cycle`): WISE, SOME, SONST, Semester Rotation, mit Kommentar drin, dass ist des Turnus für Modul und Semester benutzt.  **ENUM**
@@ -160,15 +160,15 @@
 * **Attribute:**
   * `id` (`id`): Eindeutiger Primärschlüssel.
   * `examType` (`exam_type`): kann null sein, weil später im FE kann befüllt werden 
-  * `studyModule.id` (`fk_module_id`): Fremdschlüssel auf das abstrakte Modul.
-  * `semester.id` (`fk_semester_id`): Fremdschlüssel auf das Semester, in dem es stattfindet.
+  * `studyModule(.id)` (`fk_module_id`): Fremdschlüssel auf das abstrakte Modul.
+  * `semester(.id)` (`fk_semester_id`): Fremdschlüssel auf das Semester, in dem es stattfindet.
   * *Constraint:* Die Kombination aus `fk_module_id` und `fk_semester_id` ist einzigartig (`Unique`).
 
 **//TODO: noch besprechen!!** ehe Lecturer nehmen 
 #### `TeacherAssignment` (Klasse) / `offering_teachers` (Tabelle)
 * **Bedeutung:** Die Lehrendenzuordnung. Verknüpft ein konkretes Modulangebot mit den Lehrenden, die es in dem Semester unterrichten.
 * **Attribute:**
-  * `offeringId` (`module_offering_id`): Fremdschlüssel auf das Modulangebot.
+  * `moduleOffering(.id)` (`module_offering_id`): Fremdschlüssel auf das Modulangebot.
   * `teacherId` (`teacher_id`): Fremdschlüssel auf die lehrende Person.
 
 
@@ -180,15 +180,15 @@
   * `targetWeeklyHours` (`target_weekly_hours`): Die gewünschte SWS-Anzahl, kann null sein (im FE kann ein Default Wert sein).
  
 **//TODO:** Naming nochmal anschauen 
-  * `user.id` (`fk_user_id`): Fremdschlüssel auf den User, der dieser Plan gehört.
-  * `semester.id` (`fk_semester_id`): Fremdschlüssel auf das betroffene Semester.
+  * `user(.id)` (`fk_user_id`): Fremdschlüssel auf den User, der dieser Plan gehört.
+  * `semester(.id)` (`fk_semester_id`): Fremdschlüssel auf das betroffene Semester.
 
 #### `Enrollment` (Klasse) / `enrollments` (Tabelle)
 * **Bedeutung:** Die **Belegung**. Ein konkreter Eintrag im Plan eines Users, dass sie an einem bestimmten Modulangebot teilnimmt. Hält den aktuellen Status und die Endnote.
 * **Attribute:**
   * `id` (`id`): Eindeutiger Primärschlüssel.
-  * `semsterplan.id` (`fk_plan_id`): Fremdschlüssel zum übergeordneten Semesterplan.
-  * `moduleOffering.id` (`fk_module_offering_id`): Fremdschlüssel zum belegten Modulangebot.
+  * `semsterPlan(.id)` (`fk_plan_id`): Fremdschlüssel zum übergeordneten Semesterplan.
+  * `moduleOffering(.id)` (`fk_module_offering_id`): Fremdschlüssel zum belegten Modulangebot.
  
 
 **//TODO: mit Statistiken besprechen und in Datenbank anpassen**
@@ -197,7 +197,7 @@
 * **Attribute:**
   * `id` (`id`): Eindeutiger Primärschlüssel.
   * `attemptNumber` (`attempt_number`): Die Versuchsnummer (`Integer`).
-  * `enrollment.id` (`fk_enrollment_id`): Fremdschlüssel zur zugehörigen Belegung.
+  * `enrollment(.id)` (`fk_enrollment_id`): Fremdschlüssel zur zugehörigen Belegung.
   * `grade` (`grade`): Die erzielte Note (z. B. `1.3`, `BigDecimal`)., kann null sein
   * `status` (`status`): Der Modulstatus (z. B. "belegt", "bestanden", "nicht_bestanden", null). **ENUM**
 
