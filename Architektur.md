@@ -69,12 +69,10 @@ src/main/java/htw/team1/studyPlanner/
     └── dto/
         ├── EnrollmentRequestDTO.java
         └── EnrollmentResponseDTO.java
-
----
+```
 
 
 ```
-
 src/test/java/htw/team1/studyPlanner/
 ├── StudyplannerApplicationTests.java
 ├── module/
@@ -91,7 +89,7 @@ src/test/java/htw/team1/studyPlanner/
 └── semester/
     └── service/
         └── SemesterServiceTest.java
----
+```
 
 ## 2. Endpunkte → Swagger
 
