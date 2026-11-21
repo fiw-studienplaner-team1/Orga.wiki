@@ -69,11 +69,12 @@ src/main/java/htw/team1/studyPlanner/
     └── dto/
         ├── EnrollmentRequestDTO.java
         └── EnrollmentResponseDTO.java
----
-
-** test-Strucktur**
 
 ---
+
+
+---
+
 src/test/java/htw/team1/studyPlanner/
 ├── StudyplannerApplicationTests.java
 ├── module/
