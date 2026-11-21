@@ -24,7 +24,7 @@
     - [`StudyModule` (Klasse) / `modules` (Tabelle)](#studymodule-klasse--modules-tabelle)
     - [`Prerequisite` (Klasse) / `prerequisites` (Tabelle)](#prerequisite-klasse--prerequisites-tabelle)
 - [4. Durchführung & Semesterplanung (Execution & Planning)](#4-durchführung--semesterplanung-execution--planning)
-    - [`Semester` (Klasse) / `semester` (Tabelle)](#semester-klasse--semester-tabelle)
+    - [`Semester` (Klasse) / `semesters` (Tabelle)](#semester-klasse--semester-tabelle)
     - [`ModuleOffering` (Klasse) / `module_offerings` (Tabelle)](#moduleoffering-klasse--module_offerings-tabelle)
     - [`TeacherAssignment` (Klasse) / `offering_teachers` (Tabelle)](#teacherassignment-klasse--offering_teachers-tabelle)
     - [`SemesterPlan` (Klasse) / `semester_plans` (Tabelle)](#semesterplan-klasse--semester_plans-tabelle)
@@ -119,7 +119,7 @@
 * **Bedeutung:** Ein abstraktes Modul laut Studienordnung (z. B. "Programmierung 1"). Es existiert unabhängig davon, ob es in einem bestimmten Semester stattfindet. StudyModul ist nur in der Entität so benannt. Überall anders ist es Module. 
 * **Attribute:**
   * `id` (`id`): Long in Java, Big_Int in Datenbank
-  * `name` (`name`): Name des Moduls. (dazu gehören auch AWE, Praktikum, Bachelorarbeit)
+  * `name` (`name`): Name des Moduls. (dazu gehören auch AWE, Praktikum, Bachelorarbeit) 
   * `moduleNumber`(`module_number`): String Modul Nummer (z. B. "B31" oder "B32") als fachliches Kürzel
   * `moduleType` (`module_type`): Die Art des Moduls (PFLICHT, WAHLPFLICHT). **ENUM**
   * `ects` (`ects`): Die Leistungspunkte bei erfolgreichem Bestehen.
@@ -178,6 +178,8 @@
   * `id` (`id`): Eindeutiger Primärschlüssel.
   * `targetEcts` (`target_ects`): Die gewünschte/geplante ECTS-Anzahl für dieses Semester, kann null sein (im FE kann ein Default Wert sein)
   * `targetWeeklyHours` (`target_weekly_hours`): Die gewünschte SWS-Anzahl, kann null sein (im FE kann ein Default Wert sein).
+  * Constraint:* Die Kombination aus (fk_user_id, fk_semester_id) ist einzigartig (`Unique`).
+
  
 **//TODO:** Naming nochmal anschauen 
   * `user(.id)` (`fk_user_id`): Fremdschlüssel auf den User, der dieser Plan gehört.
@@ -189,6 +191,7 @@
   * `id` (`id`): Eindeutiger Primärschlüssel.
   * `semsterPlan(.id)` (`fk_plan_id`): Fremdschlüssel zum übergeordneten Semesterplan.
   * `moduleOffering(.id)` (`fk_module_offering_id`): Fremdschlüssel zum belegten Modulangebot.
+  * Constraint:* Die Kombination aus (fk_plan_id, fk_module_offering_id) ist einzigartig (`Unique`).
  
 
 **//TODO: mit Statistiken besprechen und in Datenbank anpassen**
