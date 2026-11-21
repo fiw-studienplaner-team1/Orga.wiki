@@ -41,6 +41,7 @@
 - [[FIW‐StuPo und Modulliste]]<br>
   - [[Module und ihre Abhängigkeiten]]
 - [Prototyp](Prototyp)
+- [[Personas]]
 
 
 **Systemdesign**
