@@ -73,7 +73,7 @@ src/main/java/htw/team1/studyPlanner/
 ---
 
 
----
+```
 
 src/test/java/htw/team1/studyPlanner/
 ├── StudyplannerApplicationTests.java
