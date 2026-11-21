@@ -149,7 +149,7 @@
 * **Bedeutung:** Ein konkreter Zeitraum in der Realität (z. B. "Wintersemester 2026/27").
 * **Attribute:**
   * `id` (`id`): Eindeutiger Primärschlüssel.
-  * cycle`(`cycle`): WISE, SOME, SONST wie im StuyModule (dasselbe **ENUM**)
+  * cycle`(`cycle`): WISE, SOSE, SONST wie im StuyModule (dasselbe **ENUM**)
   * `year` (`year`): Das Kalenderjahr.
   * `startDate` (`start_date`): Beginn des Semesters (`LocalDate` als Wertetyp).
   * `endDate` (`end_date`): Ende des Semesters (`LocalDate` als WerteTyp ).
