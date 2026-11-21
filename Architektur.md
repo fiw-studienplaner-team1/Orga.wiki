@@ -12,17 +12,84 @@ Paket: `src/main/java/htw/team1/studyPlanner/`
 
 ** nach Entitäten**
 ```
-|   ── config        CORS, Security, Swagger
-├── shared/
-│   └── exception/   Handler + allgemeine Exceptions
-    └── security/    Login, Rollen, Zugriffsschutz 
-    └── enums        ENUM, die von anderen Ordner genutzt werden
-├── module/          ModuleController, ModuleService, ModuleRepository, StudyModule, Module…DTO
-├── semester/        SemesterService, SemesterRepository, Semester
-├── semesterplan/    SemesterplanController, …Service, …Repository, Semesterplan, Semesterplan…DTO
-└── enrollment/      BelegungController, …Service, …Repository, Belegung, Modulangebot, Belegung…DTO
-```
+src/main/java/htw/team1/studyPlanner/
+├── StudyplannerApplication.java
+├── config/
+│   └── CorsConfig.java
+├── enums/
+│   ├── Cycle.java          (von module, semester genutzt)
+│   ├── ModuleType.java     (von module genutzt)
+│   └── ModuleForm.java     (von module genutzt)
+├── exceptions/
+│   └── (leer, für zukünftige globale Handler)
+├── module/
+│   ├── controller/
+│   │   └── ModuleController.java
+│   ├── service/
+│   │   └── ModuleService.java
+│   ├── repository/
+│   │   ├── ModuleRepository.java
+│   │   └── ModuleOfferingRepository.java
+│   ├── entity/
+│   │   ├── StudyModule.java
+│   │   └── ModuleOffering.java
+│   └── dto/
+│       ├── ModuleRequestDTO.java
+│       └── ModuleResponseDTO.java
+├── semester/
+│   ├── service/
+│   │   └── SemesterService.java
+│   ├── repository/
+│   │   └── SemesterRepository.java
+│   └── entity/
+│       └── Semester.java
+├── semesterplan/
+│   ├── controller/
+│   │   └── SemesterPlanController.java
+│   ├── service/
+│   │   └── SemesterPlanService.java
+│   ├── repository/
+│   │   └── SemesterPlanRepository.java
+│   ├── entity/
+│   │   └── SemesterPlan.java
+│   └── dto/
+│       ├── SemesterPlanRequestDTO.java
+│       ├── SemesterPlanResponseDTO.java
+│       ├── SemesterPlanDetailDTO.java
+│       └── PlannedModuleDTO.java
+└── enrollment/
+    ├── controller/
+    │   └── EnrollmentController.java
+    ├── service/
+    │   └── EnrollmentService.java
+    ├── repository/
+    │   └── EnrollmentRepository.java
+    ├── entity/
+    │   └── Enrollment.java
+    └── dto/
+        ├── EnrollmentRequestDTO.java
+        └── EnrollmentResponseDTO.java
+---
 
+** test-Strucktur**
+
+---
+src/test/java/htw/team1/studyPlanner/
+├── StudyplannerApplicationTests.java
+├── module/
+│   └── controller/
+│       └── ModuleControllerTest.java
+├── semesterplan/
+│   └── controller/
+│       └── SemesterPlanControllerTest.java
+├── enrollment/
+│   ├── controller/
+│   │   └── EnrollmentControllerTest.java
+│   └── repository/
+│       └── EnrollmentRepositoryTest.java
+└── semester/
+    └── service/
+        └── SemesterServiceTest.java
 ---
 
 ## 2. Endpunkte → Swagger
