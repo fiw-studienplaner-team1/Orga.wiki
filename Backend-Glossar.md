@@ -121,7 +121,7 @@
   * `id` (`id`): Long in Java, Big_Int in Datenbank
   * `name` (`name`): Name des Moduls. (dazu gehören auch AWE, Praktikum, Bachelorarbeit)
   * `moduleNumber`(`module_number`): String Modul Nummer (z. B. "B31" oder "B32") als fachliches Kürzel
-  * `moduleType` (`module_type`): Die Art des Moduls (z. B. "Pflichtmodul", "Wahlpflicht"). **ENUM**
+  * `moduleType` (`module_type`): Die Art des Moduls (PFLICHT, WAHLPFLICHT). **ENUM**
   * `ects` (`ects`): Die Leistungspunkte bei erfolgreichem Bestehen.
   * `weeklyHours` (`weekly_hours`): Semesterwochenstunden (Präsenzzeit).
   * `recommendedSemester` (`recommended_semester`): Das Semester, in dem das Modul laut StuPO gehört (Regelsemester).
