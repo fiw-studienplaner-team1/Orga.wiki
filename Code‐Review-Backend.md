@@ -61,13 +61,13 @@
 📖 [Kommentar-Bausteine zum Kopieren](Code-Review-Backend-Nachschlagen#kommentar-bausteine)
 
 ACHTUNG: Neuen Endpunkt bauen: Reihenfolge
-Entity: Braucht es eine neue Tabelle oder ein neues Feld? Pflichtfelder nullable = false, Eindeutiges als @UniqueConstraint.
-Repository: Welche Abfragen braucht der Service? Als Methodenname, bei mehreren Tabellen mit @EntityGraph.
-DTOs: Request (nur Auswahl der Nutzerin) und Response (mit from()).
-Service: Regeln prüfen, Fehlerfälle → Statuscode nach [Fehlerbehandlung](https://github.com/fiw-studienplaner-team1/Orga/wiki/Backend-Architektur#3-fehlerbehandlung-und-exceptions).
-Controller: Pfad nach Konvention, Service aufrufen, Status zurückgeben.
-Tests: Erfolgsfall und jeder Fehlerfall aus Schritt 4 (siehe [Testen mit MockMvc](https://github.com/fiw-studienplaner-team1/Orga/wiki/Testen-mit-MockMvc)).
-Prüfen: in Swagger bzw. Postman ausprobieren, PR-Beschreibung mit Endpunkt und Testanleitung.
+- Entity: Braucht es eine neue Tabelle oder ein neues Feld? Pflichtfelder nullable = false, Eindeutiges als @UniqueConstraint.
+- Repository: Welche Abfragen braucht der Service? Als Methodenname, bei mehreren Tabellen mit @EntityGraph.
+- DTOs: Request (nur Auswahl der Nutzerin) und Response (mit from()).
+- Service: Regeln prüfen, Fehlerfälle → Statuscode nach [Fehlerbehandlung](https://github.com/fiw-studienplaner-team1/Orga/wiki/Backend-Architektur#3-fehlerbehandlung-und-exceptions).
+- Controller: Pfad nach Konvention, Service aufrufen, Status zurückgeben.
+- Tests: Erfolgsfall und jeder Fehlerfall aus Schritt 4 (siehe [Testen mit MockMvc](https://github.com/fiw-studienplaner-team1/Orga/wiki/Testen-mit-MockMvc)).
+- Prüfen: in Swagger bzw. Postman ausprobieren, PR-Beschreibung mit Endpunkt und Testanleitung.
 
 ---
 Siehe auch: [[Pull‐Requests‐Workflow]] · [[Definition of Done and Ready]]
