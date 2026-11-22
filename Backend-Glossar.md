@@ -189,9 +189,9 @@
 * **Bedeutung:** Die **Belegung**. Ein konkreter Eintrag im Plan eines Users, dass sie an einem bestimmten Modulangebot teilnimmt. Hält den aktuellen Status und die Endnote.
 * **Attribute:**
   * `id` (`id`): Eindeutiger Primärschlüssel.
-  * `semsterPlan(.id)` (`fk_plan_id`): Fremdschlüssel zum übergeordneten Semesterplan.
+  * `semsterPlan(.id)` (`fk_semester_plan_id`): Fremdschlüssel zum übergeordneten Semesterplan.
   * `moduleOffering(.id)` (`fk_module_offering_id`): Fremdschlüssel zum belegten Modulangebot.
-  * Constraint:* Die Kombination aus (fk_plan_id, fk_module_offering_id) ist einzigartig (`Unique`).
+  * Constraint:* Die Kombination aus (fk_semester_plan_id, fk_module_offering_id) ist einzigartig (`Unique`).
  
 
 **//TODO: mit Statistiken besprechen und in Datenbank anpassen**
