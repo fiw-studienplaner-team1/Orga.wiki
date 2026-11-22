@@ -77,6 +77,7 @@
   - [[15.11.26 Online-Meeting]]
   - [[17.11.26 Dienstags-Daily]]
   - [[19.11.26 Großes Donnerstagtreffen]]
+  - [[22.11.26 Online-Meeting]]
 
 
 **Vorlagen**
