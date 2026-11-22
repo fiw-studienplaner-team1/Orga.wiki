@@ -10,85 +10,97 @@ Diese Seite legt fest, **wie wir das Backend aufbauen**. Sie ist die Grundlage z
 Paket: `src/main/java/htw/team1/studyPlanner/`
 
 
-** nach Entitäten**
+** nach Fachthemen / Entitäten**
 ```
-src/main/java/htw/team1/studyPlanner/
-├── StudyplannerApplication.java
-├── config/
-│   └── CorsConfig.java
-├── enums/
-│   ├── Cycle.java          (von module, semester genutzt)
-│   ├── ModuleType.java     (von module genutzt)
-│   └── ModuleForm.java     (von module genutzt)
-├── exceptions/
-│   └── (leer, für zukünftige globale Handler)
-├── module/
-│   ├── controller/
-│   │   └── ModuleController.java
-│   ├── service/
-│   │   └── ModuleService.java
-│   ├── repository/
-│   │   ├── ModuleRepository.java
-│   │   └── ModuleOfferingRepository.java
-│   ├── entity/
-│   │   ├── StudyModule.java
-│   │   └── ModuleOffering.java
-│   └── dto/
-│       ├── ModuleRequestDTO.java
-│       └── ModuleResponseDTO.java
-├── semester/
-│   ├── service/
-│   │   └── SemesterService.java
-│   ├── repository/
-│   │   └── SemesterRepository.java
-│   └── entity/
-│       └── Semester.java
-├── semesterplan/
-│   ├── controller/
-│   │   └── SemesterPlanController.java
-│   ├── service/
-│   │   └── SemesterPlanService.java
-│   ├── repository/
-│   │   └── SemesterPlanRepository.java
-│   ├── entity/
-│   │   └── SemesterPlan.java
-│   └── dto/
-│       ├── SemesterPlanRequestDTO.java
-│       ├── SemesterPlanResponseDTO.java
-│       ├── SemesterPlanDetailDTO.java
-│       └── PlannedModuleDTO.java
-└── enrollment/
-    ├── controller/
-    │   └── EnrollmentController.java
-    ├── service/
-    │   └── EnrollmentService.java
-    ├── repository/
-    │   └── EnrollmentRepository.java
-    ├── entity/
-    │   └── Enrollment.java
-    └── dto/
-        ├── EnrollmentRequestDTO.java
-        └── EnrollmentResponseDTO.java
-```
-
-
-```
-src/test/java/htw/team1/studyPlanner/
-├── StudyplannerApplicationTests.java
-├── module/
-│   └── controller/
-│       └── ModuleControllerTest.java
-├── semesterplan/
-│   └── controller/
-│       └── SemesterPlanControllerTest.java
-├── enrollment/
-│   ├── controller/
-│   │   └── EnrollmentControllerTest.java
-│   └── repository/
-│       └── EnrollmentRepositoryTest.java
-└── semester/
-    └── service/
-        └── SemesterServiceTest.java
+backend/
+├── HELP.md
+├── README.md
+├── modulplanner.iml
+├── mvnw
+├── mvnw.cmd
+├── pom.xml
+└── src/
+    ├── main/
+    │   ├── java/htw/team1/studyPlanner/
+    │   │   ├── StudyplannerApplication.java
+    │   │   ├── config/
+    │   │   │   └── CorsConfig.java
+    │   │   ├── enums/
+    │   │   │   ├── Cycle.java
+    │   │   │   ├── ModuleForm.java
+    │   │   │   └── ModuleType.java
+    │   │   ├── exceptions/
+    │   │   ├── enrollment/
+    │   │   │   ├── controller/
+    │   │   │   │   └── EnrollmentController.java
+    │   │   │   ├── dto/
+    │   │   │   │   ├── EnrollmentRequestDTO.java
+    │   │   │   │   └── EnrollmentResponseDTO.java
+    │   │   │   ├── entity/
+    │   │   │   │   └── Enrollment.java
+    │   │   │   ├── repository/
+    │   │   │   │   └── EnrollmentRepository.java
+    │   │   │   └── service/
+    │   │   │       └── EnrollmentService.java
+    │   │   ├── module/
+    │   │   │   ├── controller/
+    │   │   │   │   └── ModuleController.java
+    │   │   │   ├── dto/
+    │   │   │   │   ├── ModuleRequestDTO.java
+    │   │   │   │   └── ModuleResponseDTO.java
+    │   │   │   ├── entity/
+    │   │   │   │   ├── ModuleOffering.java
+    │   │   │   │   └── StudyModule.java
+    │   │   │   ├── repository/
+    │   │   │   │   ├── ModuleOfferingRepository.java
+    │   │   │   │   └── ModuleRepository.java
+    │   │   │   └── service/
+    │   │   │       └── ModuleService.java
+    │   │   ├── semester/
+    │   │   │   ├── entity/
+    │   │   │   │   └── Semester.java
+    │   │   │   ├── repository/
+    │   │   │   │   └── SemesterRepository.java
+    │   │   │   └── service/
+    │   │   │       └── SemesterService.java
+    │   │   └── semesterplan/
+    │   │       ├── controller/
+    │   │       │   └── SemesterPlanController.java
+    │   │       ├── dto/
+    │   │       │   ├── SemesterPlanCreateResponseDTO.java
+    │   │       │   ├── SemesterPlanEmptyRequestDTO.java
+    │   │       │   └── SemesterPlanFilledResponseDTO.java
+    │   │       ├── entity/
+    │   │       │   └── SemesterPlan.java
+    │   │       ├── repository/
+    │   │       │   └── SemesterPlanRepository.java
+    │   │       └── service/
+    │   │           └── SemesterPlanService.java
+    │   └── resources/
+    │       ├── application.properties
+    │       ├── application-local.properties
+    │       ├── data.sql
+    │       ├── static/
+    │       └── templates/
+    └── test/
+        ├── java/htw/team1/studyPlanner/
+        │   ├── StudyplannerApplicationTests.java
+        │   ├── enrollment/
+        │   │   ├── controller/
+        │   │   │   └── EnrollmentControllerTest.java
+        │   │   └── repository/
+        │   │       └── EnrollmentRepositoryTest.java
+        │   ├── module/
+        │   │   └── controller/
+        │   │       └── ModuleControllerTest.java
+        │   ├── semester/
+        │   │   └── service/
+        │   │       └── SemesterServiceTest.java
+        │   └── semesterplan/
+        │       └── controller/
+        │           └── SemesterPlanControllerTest.java
+        └── resources/
+            └── application.properties
 ```
 
 ## 2. Endpunkte → Swagger
