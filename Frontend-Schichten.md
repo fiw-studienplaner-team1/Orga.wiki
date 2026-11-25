@@ -116,32 +116,7 @@ Name: `<fachthema>-api.ts`, Klasse `<Fachthema>Api`. Methoden nach Endpunkt: `ge
 
 ---
 
-## 3. Vom Backend-JSON zur Anzeige
-
-Gegenstück zum [Mapping im Backend](Backend-Schichten-(Spring-Boot)#3-mapping): Das Frontend übernimmt das JSON **unverändert** als Interface. Umgewandelt wird nur für die Anzeige.
-
-| Schritt | Wo | Beispiel |
-|---|---|---|
-| Backend-DTO → Interface | `models/` | `ModuleResponseDTO` ↔ `Modul` (`id`, `name`, `ects`, `art`, `turnus` …) |
-| Enum-Wert → Anzeigetext | `models/`, als Konstante | `'WISE'` → „Wintersemester“ |
-| fehlender Wert → Ersatztext | Template | `m.art ? MODUL_ART_LABEL[m.art] : 'k. A.'` |
-| Werte berechnen (ECTS-Summe …) | Seite, als `computed()` | `ectsSumme = computed(() => …)` |
-
-```ts
-// models/modul.ts
-export type ModulArt = 'PFLICHT' | 'WAHLPFLICHT';
-
-export const MODUL_ART_LABEL: Record<ModulArt, string> = {
-  PFLICHT: 'Pflichtmodul',
-  WAHLPFLICHT: 'Wahlpflichtmodul',
-};
-```
-
-Ändert das Backend ein Feld, muss das Interface mit. Das Interface kennt die Oberfläche nicht, **nie umgekehrt**.
-
----
-
-## 4. Neue Seite bauen: Reihenfolge
+## 3. Neue Seite bauen: Reihenfolge
 
 1. **Model:** Interface nach dem Response-DTO des Backends (Felder 1:1), Labels für Enums.
 2. **Service:** Methode pro Endpunkt, Rückgabe `Observable<Typ>`. Test mit `HttpTestingController` (richtige URL, richtige Methode).
