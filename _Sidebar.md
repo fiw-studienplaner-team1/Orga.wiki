@@ -88,6 +88,7 @@
 - [Anna](Notizen-–-Anna)
 - [Brenda](Notizen-–-Brenda)
 - [Elwira](Notizen-–-Elwira)
+  - [[Frontend-Fachbegriffe]]
   - [[Git‐Katalog]]
   - [[GitHub Actions: Checks]]
   - [[Code‐Review Backend]]
