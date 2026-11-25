@@ -120,9 +120,9 @@ Frontend-Models liegen in `src/app/models/`: nur Typen, kein Code zur Laufzeit, 
 | `stupo.id` *(TODO)* | `id` | | |
 | **`Prerequisite`** | `prerequisites` | 🟡 `Prerequisite` / `PrerequisiteEdge` (`models/prerequisite.ts`, nur Branch `188-…`) | **Bedeutung:** Drückt Modulabhängigkeiten aus. Ein Modul kann ein anderes Modul als Voraussetzung haben. |
 | `id` | `id` | 🟡 `modulPrerequisiteId: number` | Eindeutige ID der Regelung. ⚠️ FE-Name weicht ab (deutsch „modul“, anderer Name) → Vorschlag `id` |
-| `rerequisiteMode` **ENUM** | `prequisite_mode` | 🟡 `mode: PrerequisiteMode` | Unterscheidung zwischen **Notwendiger Voraussetzung (NV)** (`REQUIRED`) und **Empfohlener Voraussetzung (EV)** (`RECOMMENDED`). ⚠️ FE-Wert heißt `'NECESSARY'` statt `'REQUIRED'`: passt nicht zum Backend-JSON! ⚠️ BE-Glossar: Tippfehler `rerequisiteMode` / `prequisite_mode` |
+| `prerequisiteMode` **ENUM** | `prequisite_mode` | 🟡 `mode: PrerequisiteMode` | Unterscheidung zwischen **Notwendiger Voraussetzung (NV)** (`REQUIRED`) und **Empfohlener Voraussetzung (EV)** (`RECOMMENDED`). ⚠️ FE-Wert heißt `'NECESSARY'` statt `'REQUIRED'`: passt nicht zum Backend-Glossar!
 | `predecessor` | `fk_predecessor_id` | 🟡 `predecessorId: number` (in `PrerequisiteEdge`) | Das Modul, das vorher absolviert werden muss (Vorgänger). |
-| `successor` | `fk_successor_id` | 🟡 `successorId: number` (in `PrerequisiteEdge`) | Das Modul, das freigeschaltet wird (Nachfolger). |
+| `successor` | `fk_successor_id` | 🟡 `successorId: number` (in `PrerequisiteEdge`) | Das Modul, das las Voraussetzung für den Nachfolger  wird (Nachfolger). |
 | *(nur FE)* | – | 🟡 `ModuleWithPrerequisites`, `PrerequisiteNode` | Hilfsstrukturen fürs Anzeigen (Vorgänger/Nachfolger-Listen, Baum). Kein BE-Gegenstück |
 
 #### 1.4 Durchführung & Semesterplanung (Execution & Planning)
