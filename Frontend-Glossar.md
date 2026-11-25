@@ -74,7 +74,7 @@ Frontend-Models liegen in `src/app/models/`: nur Typen, kein Code zur Laufzeit, 
 | **`UserAssignment`** | `user_roles` | 🔴 | |
 | `roleId` | `role_id` | | |
 | `userId` | `user_id` | | |
-| `assignedAt` | `assigned_am` | | ⚠️ Spalte im BE-Glossar vermutlich `assigned_at` |
+| `assignedAt` | `assigned_am` | |
 
 #### 1.2 Ordnungen & Strukturen (Regulations)
 
