@@ -23,7 +23,7 @@ Damit alle dieselben Wörter benutzen, im Gespräch und im Code.
 | Moduldetail | `ModuleDetail` | – (nur FE-Route `/module/:id`, Daten von `GET /modules/{id}`) |
 | Modulplan / Modulplaner / „Mein Modulplan“ | `Moduleplanner` | – (nur FE-Route `/moduleplanner`) |
 | Semesterplan (eine Karte im Planer) | `Semesterplan` | `SemesterPlan` |
-| Einplanen / eingeplant | `addModule()` ⚠️ Vorschlag `addModuleToPlan()`, `isPlanned()` | `Enrollment` anlegen (Service: `addEnrollModule` ⚠️ Vorschlag `createEnrollment`) |
+| Einplanen / eingeplant | `addModule()` ⚠️ Vorschlag `addModuleToPlan()`, `isPlanned()` | `Enrollment` anlegen|
 | Belegung | `Enrollment` | `Enrollment` |
 | Pflicht-/Wahlpflichtmodul | `ModuleType` | `moduleType` |
 | Turnus (WiSe/SoSe) | `Cycle` | `cycle` |
