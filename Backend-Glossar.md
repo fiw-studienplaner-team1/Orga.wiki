@@ -125,8 +125,8 @@
   * `ects` (`ects`): Die Leistungspunkte bei erfolgreichem Bestehen.
   * `weeklyHours` (`weekly_hours`): Semesterwochenstunden (Präsenzzeit).
   * `recommendedSemester` (`recommended_semester`): Das Semester, in dem das Modul laut StuPO gehört (Regelsemester).
-  * `moduleForm` (`module_form`): Form der Lehrveranstaltung (z. B. "SL", "PCÜ", "PÜ", "PS", "Bachelorarbeit", "null"). **ENUM**
-  * `cycle`(`cycle`): WISE, SOME, SONST, Semester Rotation, mit Kommentar drin, dass ist des Turnus für Modul und Semester benutzt.  **ENUM**
+  * `moduleForm` (`module_form`): Form der Lehrveranstaltung (z. B. "SL", "PCÜ", "PÜ", "PS", "null"). **ENUM**
+  * `cycle`(`cycle`): WISE, SOSE, SONST, Semester Rotation, mit Kommentar drin, dass ist des Turnus für Modul und Semester benutzt.  **ENUM**
 
 **//TODO: Später sobald wir es brauchen:**
   * `validFrom` (`valid_from`): Gültigkeitsbeginn des Moduls in der StuPO.
