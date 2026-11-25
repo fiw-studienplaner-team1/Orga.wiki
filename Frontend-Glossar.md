@@ -173,31 +173,34 @@ Frontend-Models liegen in `src/app/models/`: nur Typen, kein Code zur Laufzeit, 
 
 **Seiten** (eine Komponente pro Route) und **Bausteine** (ohne Route, werden in Seiten eingebaut). Vorschläge folgen der Regel Ordner = Selector = Route, Code englisch.
 
-| Klasse | Ordner / Datei | Selector | Route | Bedeutung | Status / Quelle |
+Endpunkte: ✅ = im Backend auf `main` · 🟡 = nur auf einem offenen Backend-Branch · 🔴 = Vorschlag, gibt es im Backend noch nicht (Namen mit BE abstimmen)
+
+| Klasse | Ordner / Datei | Selector | Route | Bedeutung | Endpunkte (Backend) |
 |---|---|---|---|---|---|
 | **Gibt es schon** | | | | | |
-| `App` | `app.ts` | `app-root` | – | Wurzel: Navbar + `<router-outlet>` | ✅ `main` |
-| `Navbar` | `navbar/` | `app-navbar` | – | Navigation „Alle Module“ / „Modulplaner“ | ✅ `main` (TODO: sitzt nur vorläufig in `app.html`) |
-| `ModuleUebersicht` | `module-uebersicht/` | `app-module-uebersicht` | `/module` (Start, `''` leitet hierhin) | Liste aller Module (Modulkatalog) | ✅ `main` ⚠️ Vorschlag `ModuleList` / `module-list/` / `app-module-list` |
-| `ModuleDetail` | `module-detail/` | `app-module-detail` | `/module/:id` | Ein Modul im Detail | ✅ `main` |
-| `Moduleplanner` | `moduleplanner/` | `app-modulplaner` ⚠️ | `/moduleplanner` | Semesterkarten + Modulkatalog mit Einplanen / Drag & Drop | ✅ `main` ⚠️ Vorschlag `ModulePlanner` / `module-planner/` / `app-module-planner` / `/module-planner` |
-| `ModulePrerequisites` | `module-detail/module-prerequisites/` | `app-module-prerequisites` | – (Baustein in `ModuleDetail`, `input` `moduleId`) | Vorgänger und Nachfolger eines Moduls | 🟡 Branch `188-…` |
+| `App` | `app.ts` | `app-root` | – | Wurzel: Navbar + `<router-outlet>` | – |
+| `Navbar` | `navbar/` | `app-navbar` | – | Navigation „Alle Module“ / „Modulplaner“. TODO: sitzt nur vorläufig in `app.html` | – (später 🔴 `GET /users/me` für Name/Rolle) |
+| `ModuleUebersicht` | `module-uebersicht/` | `app-module-uebersicht` | `/module` (Start, `''` leitet hierhin) | Liste aller Module (Modulkatalog). ⚠️ Vorschlag `ModuleList` / `module-list/` / `app-module-list` | ✅ `GET /modules` |
+| `ModuleDetail` | `module-detail/` | `app-module-detail` | `/module/:id` | Ein Modul im Detail | ✅ `GET /modules/{id}` |
+| `Moduleplanner` | `moduleplanner/` | `app-modulplaner` ⚠️ | `/moduleplanner` | Semesterkarten + Modulkatalog mit Einplanen / Drag & Drop. ⚠️ **Angleichen:** vier Schreibweisen für eine Seite → Vorschlag einheitlich `ModulePlanner` / `module-planner/` / `app-module-planner` / `/module-planner`. Betroffen: Ordner `src/app/moduleplanner/` (+ Dateinamen `moduleplanner.*`) · Klasse `moduleplanner.ts:24` (`export class Moduleplanner`) · Selector `moduleplanner.ts:20` (`'app-modulplaner'`) · Route `app.routes.ts:8` (`path: 'moduleplanner'`) + Import `app.routes.ts:3` · Link `navbar.html:7` (`routerLink="/moduleplanner"`) · Test `moduleplanner.spec.ts` (Import + `describe`) | ✅ `GET /semesterplans` · ✅ `GET /modules` · ✅ `POST /semesterplans/{semesterPlanId}/enrollments` · ✅ `POST /semesterplans` (vom FE noch nicht genutzt) |
+| `ModulePrerequisites` | `module-detail/module-prerequisites/` | `app-module-prerequisites` | – (Baustein in `ModuleDetail`, `input` `moduleId`) | Vorgänger und Nachfolger eines Moduls. 🟡 nur auf FE-Branch `188-…` | 🟡 `GET /predecessor/{id}` · 🟡 `GET /successor/{id}` (BE-Branch `166-…`) · 🔴 `GET /prerequisites` (TODO im FE, ersetzt Mock) ⚠️ FE ruft mit `moduleNumber` auf, BE erwartet `id` |
 | **Seiten, die noch kommen können** | | | | | |
-| `Login` | `login/` | `app-login` | `/login` | Anmelden mit Hochschul-E-Mail und Passwort | 🔴 Prototyp Seite 1 · Must-have 2 |
-| `Register` | `register/` | `app-register` | `/register` | Konto anlegen (Name, E-Mail, Passwort) | 🔴 Prototyp Seite 2 · Must-have 2 |
-| `Dashboard` | `dashboard/` | `app-dashboard` | `/dashboard` (Start nach Login, `''` leitet dann hierhin) | Kennzahlen (ECTS, Notenschnitt, abgeschlossene Module), Termine, aktuelles Semester | 🔴 Prototyp Seite 3 |
-| `Statistics` | `statistics/` | `app-statistics` | `/statistics` | Studienstatistiken (Studierende), später Jahrgangsstatistik (Lehrende) | 🔴 Prototyp Seite 7 · Must-have 6 |
-| `Profile` | `profile/` | `app-profile` | `/profile` | Eigene Daten, Passwort, Benachrichtigungen, Abmelden | 🔴 Prototyp Seite 8 |
-| `NotFound` | `not-found/` | `app-not-found` | `**` | Seite für unbekannte URLs | 🔴 fehlt heute (leere Seite) |
-| `Imprint` | `imprint/` | `app-imprint` | `/imprint` | Impressum | 🔴 Feature-Ideen „neu“ |
-| `PrivacyPolicy` | `privacy-policy/` | `app-privacy-policy` | `/privacy-policy` | Datenschutzhinweis | 🔴 Feature-Ideen „neu“ |
+| `Login` | `login/` | `app-login` | `/login` | Anmelden mit Hochschul-E-Mail und Passwort | 🔴 `POST /auth/login` · 🔴 `POST /auth/logout` |
+| `Register` | `register/` | `app-register` | `/register` | Konto anlegen (Name, E-Mail, Passwort) | 🔴 `POST /auth/register` |
+| `Dashboard` | `dashboard/` | `app-dashboard` | `/dashboard` (Start nach Login, `''` leitet dann hierhin) | Kennzahlen (ECTS, Notenschnitt, abgeschlossene Module), Termine, aktuelles Semester | 🔴 `GET /users/me` · ✅ `GET /semesterplans` · 🔴 `GET /statistics/me` |
+| `Statistics` | `statistics/` | `app-statistics` | `/statistics` | Studienstatistiken (Studierende), später Jahrgangsstatistik (Lehrende) | 🔴 `GET /statistics/me` · 🔴 `GET /statistics/cohorts/{year}` (Lehrende) |
+| `Profile` | `profile/` | `app-profile` | `/profile` | Eigene Daten, Passwort, Benachrichtigungen, Abmelden | 🔴 `GET /users/me` · 🔴 `PUT /users/me` · 🔴 `PUT /users/me/password` · 🔴 `POST /auth/logout` |
+| `NotFound` | `not-found/` | `app-not-found` | `**` | Seite für unbekannte URLs | – (kein Backend) |
+| `Imprint` | `imprint/` | `app-imprint` | `/imprint` | Impressum | – (statischer Text) |
+| `PrivacyPolicy` | `privacy-policy/` | `app-privacy-policy` | `/privacy-policy` | Datenschutzhinweis | – (statischer Text) |
 | **Bausteine, die noch kommen können** | | | | | |
-| `ModuleCard` | `module-card/` | `app-module-card` | – (`input` `module`) | Ein Modul als Karte/Listeneintrag, wiederverwendbar in Katalog und Planer | 🔴 Frontend-Architektur Variante B |
-| `SemesterCard` | `semester-card/` | `app-semester-card` | – (`input` `plan`, `output` `moduleDropped`) | Eine Semesterkarte im Planer, ausgelagert aus `Moduleplanner` | 🔴 Frontend-Architektur Variante B |
-| `ModuleFilter` | `module-filter/` | `app-module-filter` | – (`output` mit Such-/Filter-/Sortierwerten) | Suche, Filter (ECTS, SWS, Modulart, Turnus) und Sortierung in der Modulübersicht | 🔴 US #115 |
-| `EctsProgress` | `ects-progress/` | `app-ects-progress` | – (`input` erreichte / Ziel-ECTS) | ECTS-Fortschrittsbalken (Dashboard, Semesterkarte) | 🔴 Feature-Ideen |
+| `ModuleCard` | `module-card/` | `app-module-card` | – (`input` `module`) | Ein Modul als Karte/Listeneintrag, wiederverwendbar in Katalog und Planer | – (Daten per `input` von der Seite) |
+| `SemesterCard` | `semester-card/` | `app-semester-card` | – (`input` `plan`, `output` `moduleDropped`) | Eine Semesterkarte im Planer, ausgelagert aus `Moduleplanner` | – (meldet per `output`, die Seite ruft auf): ✅ `POST /semesterplans/{semesterPlanId}/enrollments` · 🔴 `PUT /semesterplans/{semesterPlanId}/enrollments/{id}` (verschieben) · 🔴 `DELETE /semesterplans/{semesterPlanId}/enrollments/{id}` (löschen, BE-Branch `170-…` ohne Endpunkt) |
+| `ModuleFilter` | `module-filter/` | `app-module-filter` | – (`output` mit Such-/Filter-/Sortierwerten) | Suche, Filter (ECTS, SWS, Modulart, Turnus) und Sortierung in der Modulübersicht | – (filtert die geladene Liste im FE, laut US #115 ohne weitere Aufrufe) |
+| `EctsProgress` | `ects-progress/` | `app-ects-progress` | – (`input` erreichte / Ziel-ECTS) | ECTS-Fortschrittsbalken (Dashboard, Semesterkarte) | – (Daten per `input`; Ziel aus 🔴 `SemesterPlan.targetEcts`, noch nicht im DTO) |
 
-Die Routen hängen an der offenen Entscheidung „Sprache der Namen“ in [Frontend-Architektur](Frontend-Architektur#4-offene-entscheidungen). Fällt sie auf deutsche Fachbegriffe, heißen sie z. B. `/anmelden`, `/profil`, `/impressum`.
+
+Die Routen hängen an der offenen Entscheidung „Sprache der Namen“ in [Frontend-Architektur](Frontend-Architektur#4-offene-entscheidungen).
 
 
 **Wichtige Methoden im `Moduleplanner`:**
