@@ -76,7 +76,7 @@
 * **Attribute:**
   * `roleId` (`role_id`): Fremdschlüssel auf die Rolle.
   * `userId` (`user_id`): Fremdschlüssel auf den Benutzer.
-  * `assignedAt` (`assigned_am`): Datum, an dem die Rolle vergeben wurde.
+  * `assignedAt` (`assigned_at`): Datum, an dem die Rolle vergeben wurde.
 
 ---
 
