@@ -219,10 +219,10 @@ Die Routen hängen an der offenen Entscheidung „Sprache der Namen“ in [Front
 Stellen im Code mit ⚠️-Vorschlägen. Erst gemeinsam entscheiden, dann umbenennen.
 
 - In den Services einigen auf Methodennamen
-  - POST -> create*()
-  - PUT/ POST -> update*(id)
-  - READ -> get*ById(id) / getAll*()
-  - DELETE -> delete*ById(id) / deleteAll*()
+  - POST -> createXYZ()
+  - PUT/ POST -> updateXYZ(id)
+  - READ -> getXYZById(id) / getAllXYZ()
+  - DELETE -> deleteXYZById(id) / deleteAllXYZ()
 
 #### 3.1 Services (Datenzugriff)
 
