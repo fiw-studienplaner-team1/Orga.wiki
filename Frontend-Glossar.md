@@ -218,6 +218,12 @@ Die Routen hängen an der offenen Entscheidung „Sprache der Namen“ in [Front
 
 Stellen im Code mit ⚠️-Vorschlägen. Erst gemeinsam entscheiden, dann umbenennen.
 
+- In den Services einigen auf Methodennamen
+  - POST -> create*()
+  - PUT/ POST -> update*(id)
+  - READ -> get*ById(id) / getAll*()
+  - DELETE -> delete*ById(id) / deleteAll*()
+
 #### 3.1 Services (Datenzugriff)
 
 Ordner: `src/app/services/`. Klassen mit `@Injectable({ providedIn: 'root' })`, sprechen per `HttpClient` mit dem Backend.
