@@ -13,7 +13,7 @@ Angular-Grundbegriffe (Signal, Service, Route …) erklärt [Frontend-Fachbegrif
 
 ## Allgemeine Formatierungsregeln
 
-* **Interfaces / Types / Klassen:** `PascalCase` (z. B. `Module`, `SemesterplanApi`)
+* **Interfaces / Types / Klassen:** `PascalCase` (z. B. `Module`, `SemesterPlanApi`)
 * **Felder / Signals / Methoden:** `camelCase`. Felder im Interface heißen **exakt wie das JSON-Feld vom Backend** (z. B. `weeklyHours`)
 * **Interface-Name = Backend-Klassenname** (Ausnahme: Entity `StudyModule` → überall sonst `Module`)
 * **Konstanten:** `UPPER_SNAKE_CASE` (z. B. `CYCLE_LABEL`)
