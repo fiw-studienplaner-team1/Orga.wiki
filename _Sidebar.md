@@ -12,6 +12,7 @@
   - [Frontend](Frontend-Glossar)
 - [[Testen mit MockMvc]]
 - [[Herausforderungen]]
+- [[Checkliste neuer Endpunkt (Backend)]]
 
 **How-to Git und GitHub**
 - [[Git-Workflow]]
