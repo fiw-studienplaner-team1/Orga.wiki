@@ -119,8 +119,8 @@ Frontend-Models liegen in `src/app/models/`: nur Typen, kein Code zur Laufzeit, 
 | `validTo` *(TODO)* | `valid_to` | | |
 | `stupo.id` *(TODO)* | `id` | | |
 | **`Prerequisite`** | `prerequisites` | 🟡 `Prerequisite` / `PrerequisiteEdge` (`models/prerequisite.ts`, nur Branch `188-…`) | **Bedeutung:** Drückt Modulabhängigkeiten aus. Ein Modul kann ein anderes Modul als Voraussetzung haben. |
-| `id` | `id` | 🟡 `modulPrerequisiteId: number` | Eindeutige ID der Regelung. ⚠️ FE-Name weicht ab (deutsch „modul“, anderer Name) → Vorschlag `id` |
-| `prerequisiteMode` **ENUM** | `prequisite_mode` | 🟡 `mode: PrerequisiteMode` | Unterscheidung zwischen **Notwendiger Voraussetzung (NV)** (`REQUIRED`) und **Empfohlener Voraussetzung (EV)** (`RECOMMENDED`). ⚠️ FE-Wert heißt `'NECESSARY'` statt `'REQUIRED'`: passt nicht zum Backend-Glossar!
+| `id` | `id` | nur BE | WOrk in Progress, wird im FE wohl nicht genutzt bis jetzt! ⚠️ CHECKEN |
+| `prerequisiteMode` **ENUM** | `prequisite_mode` | 🟡 `mode: PrerequisiteMode` | ⚠️  ENUM im Backend und Frontend auf Deutsch!
 | `predecessor` | `fk_predecessor_id` | 🟡 `predecessorId: number` (in `PrerequisiteEdge`) | Das Modul, das vorher absolviert werden muss (Vorgänger). |
 | `successor` | `fk_successor_id` | 🟡 `successorId: number` (in `PrerequisiteEdge`) | Das Modul, das las Voraussetzung für den Nachfolger  wird (Nachfolger). |
 | *(nur FE)* | – | 🟡 `ModuleWithPrerequisites`, `PrerequisiteNode` | Hilfsstrukturen fürs Anzeigen (Vorgänger/Nachfolger-Listen, Baum). Kein BE-Gegenstück |
@@ -150,7 +150,7 @@ Frontend-Models liegen in `src/app/models/`: nur Typen, kein Code zur Laufzeit, 
 | `user(.id)` | `fk_user_id` | | |
 | `semester(.id)` | `fk_semester_id` | `semesterId: number` | ✅ |
 | *(nur im DTO)* | – | `semesterLabel: string` | Fertiger Anzeigetext vom Backend, z. B. `"WiSe 2026/27"` |
-| *(nur im DTO)* | – | `modules: Enrollment[]` | Die Belegungen dieses Plans. ⚠️ enthält Belegungen, keine Module → Vorschlag `enrollments` (muss Backend mitziehen) |
+| *(nur im DTO)* | – | `modules: Enrollment[]` | semsterplan.ts Interfcae anpassen -> liste soll enrollments heißen und nicht modules  ⚠️ |
 | **`Enrollment`** | `enrollments` | **`Enrollment`** (`models/semesterplan.ts`) | ✅ Belegung = eingeplantes Modul, kommt als flaches DTO |
 | `id` | `id` | `id: number` | ✅ |
 | `semsterPlan(.id)` | `fk_semester_plan_id` | `semesterPlanId: number` | ✅ ⚠️ BE-Glossar: Tippfehler `semsterPlan` |
