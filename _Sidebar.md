@@ -13,6 +13,7 @@
 - [[Testen mit MockMvc]]
 - [[Herausforderungen]]
 - [[Checkliste neuer Endpunkt (Backend)]]
+- [[Code‐Formatierung]]
 
 **How-to Git und GitHub**
 - [[Git-Workflow]]
