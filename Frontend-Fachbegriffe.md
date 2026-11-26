@@ -6,22 +6,7 @@ Begriffe, die im Frontend-Code, in Reviews und in [Frontend-Architektur](Fronten
 
 ---
 
-## 1. Fachbegriffe: Frontend ↔ Backend
-
-Gleiche Sache = gleicher Name. Bis die [Namensfrage](Frontend-Architektur#4-offene-entscheidungen) entschieden ist, gilt diese Zuordnung:
-
-| Fachbegriff | Backend (Entity / DTO) | Frontend heute | JSON-Feld |
-|---|---|---|---|
-| Modul | `StudyModule` / `ModuleResponseDTO` | `Modul` (`models/modul.ts`) | `id`, `name`, `semester`, `ects`, `sws`, `art`, `turnus` |
-| Modulart | `ModulArt` | `ModulArt` | `'PFLICHT'`, `'WAHLPFLICHT'` |
-| Turnus | `ModulTurnus` | `ModulTurnus` | `'WISE'`, `'SOSE'`, `'SONST'` |
-| Semesterplan | `Semesterplan` / `SemesterplanResponseDTO` | 🔴 | `planId`, `semesterId`, `semesterLabel` |
-| Belegung (eingeplantes Modul) | `Belegung` / `PlannedModuleDTO` | 🔴 | `enrollmentId`, `moduleId`, … |
-| Modulangebot | `Modulangebot` | 🔴 | |
-
----
-
-## 2. Angular-Grundbegriffe
+## 1. Angular-Grundbegriffe
 
 | Begriff | Bedeutung | Bei uns |
 |---|---|---|
@@ -38,7 +23,7 @@ Gleiche Sache = gleicher Name. Bis die [Namensfrage](Frontend-Architektur#4-offe
 
 ---
 
-## 3. Template-Syntax
+## 2. Template-Syntax
 
 | Begriff | Bedeutung | Beispiel |
 |---|---|---|
@@ -51,7 +36,7 @@ Gleiche Sache = gleicher Name. Bis die [Namensfrage](Frontend-Architektur#4-offe
 
 ---
 
-## 4. Reaktivität: Signals und Observables
+## 3. Reaktivität: Signals und Observables
 
 | Begriff | Bedeutung | Bei uns |
 |---|---|---|
@@ -65,7 +50,7 @@ Gleiche Sache = gleicher Name. Bis die [Namensfrage](Frontend-Architektur#4-offe
 
 ---
 
-## 5. Komponenten verbinden
+## 4. Komponenten verbinden
 
 | Begriff | Bedeutung | Beispiel |
 |---|---|---|
@@ -76,7 +61,7 @@ Gleiche Sache = gleicher Name. Bis die [Namensfrage](Frontend-Architektur#4-offe
 
 ---
 
-## 6. Routing
+## 5. Routing
 
 | Begriff | Bedeutung | Bei uns |
 |---|---|---|
@@ -90,7 +75,7 @@ Gleiche Sache = gleicher Name. Bis die [Namensfrage](Frontend-Architektur#4-offe
 
 ---
 
-## 7. HTTP und Backend
+## 6. HTTP und Backend
 
 | Begriff | Bedeutung | Bei uns |
 |---|---|---|
@@ -103,7 +88,7 @@ Gleiche Sache = gleicher Name. Bis die [Namensfrage](Frontend-Architektur#4-offe
 
 ---
 
-## 8. Aussehen
+## 7. Aussehen
 
 | Begriff | Bedeutung | Bei uns |
 |---|---|---|
@@ -116,7 +101,7 @@ Gleiche Sache = gleicher Name. Bis die [Namensfrage](Frontend-Architektur#4-offe
 
 ---
 
-## 9. Werkzeuge und Tests
+## 8. Werkzeuge und Tests
 
 | Begriff | Bedeutung | Bei uns |
 |---|---|---|
