@@ -45,6 +45,7 @@
   - [[Module und ihre Abhängigkeiten]]
 - [Prototyp](Prototyp)
 - [[Personas]]
+- [[Wie vermarkten wir den StudyPlanner]]
 
 
 **Systemdesign**
