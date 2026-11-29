@@ -56,6 +56,9 @@
   * `enrollmentNumber` (`enrollment_number`): Die eindeutige Matrikelnummer.
   * `regulationVersionId` (`regulation_version_id`): Fremdschlüssel auf die Studienordnung (`StuPO`), nach der studiert wird.
 
+//TODO: 
+Fachsemster/Studienbeginn?
+
 #### `Teacher` (Klasse) / `teachers` (Tabelle)
 * **Bedeutung:** Erweitert den `User` um spezifische Daten für das Lehrpersonal. Steht in einer `1:0..1` Beziehung zu `User`.
 * **Attribute:**
