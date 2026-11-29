@@ -23,7 +23,7 @@
 
 ## 3. DTO (was nach außen geht)
 - [ ] Eigene Klasse für die Antwort, z. B. `ModuleResponseDTO`. Die Entity wird **nicht** direkt zurückgegeben.
-- [ ] Bei `POST`/`PUT`: eigene Klasse für die Anfrage, z. B. `ModuleRequestDTO`, mit Validierung (`@NotBlank`, `@Min` …)
+- [ ] Bei `POST`/`PUT`: eigene Klasse für die Anfrage, z. B. `ModuleRequestDTO`, mit Validierung (`@NotBlank`, `@Min` …) - noch offen
 - [ ] Feldnamen passen zum Glossar und zum Frontend
 
 ## 4. Service (Logik)
@@ -47,12 +47,15 @@
 | Nicht angemeldet | `401 Unauthorized` |
 | Keine Berechtigung | `403 Forbidden` |
 | Nicht gefunden | `404 Not Found` |
-| Gibt es schon | `409 Conflict` |
+| Passt nicht zum Datenstand (gibt es schon, nicht angeboten …) | `409 Conflict` |
+| Unerwarteter Fehler | `500 Internal Server Error` (kommt automatisch vom Fallback-Handler) |
 
 ## 6. Fehlerbehandlung [Exceptions](https://github.com/fiw-studienplaner-team1/Orga/wiki/Architektur#3-fehlerbehandlung-und-exceptions)
-- [ ] Neue Fehlerfälle haben eine eigene Exception-Klasse
-- [ ] Der zentrale Exception-Handler (`@RestControllerAdvice`) übersetzt sie in den richtigen Statuscode
-- [ ] Fehlermeldungen sind verständlich (Story #152)
+- [ ] Der **Service** wirft die passende Exception aus `exception/`:
+  `ResourceNotFoundException` → 404 · `InvalidRequestException` → 400 · `ConflictException` → 409
+- [ ] Eine neue Exception-Klasse nur, wenn das Frontend den Fall unterscheiden muss (dann mit Handler und Statuscode-Kommentar)
+- [ ] Kein `ResponseStatusException` und kein `try/catch` im Controller, der `GlobalExceptionHandler` übersetzt zentral
+- [ ] Fehlermeldungen sind verständlich und enthalten keine internen Details
 
 ## 7. Tests
 Siehe [[Testen mit MockMvc]].
