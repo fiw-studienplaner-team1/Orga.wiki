@@ -150,7 +150,7 @@ Frontend-Models liegen in `src/app/models/`: nur Typen, kein Code zur Laufzeit, 
 | `user(.id)` | `fk_user_id` | | |
 | `semester(.id)` | `fk_semester_id` | `semesterId: number` | ✅ |
 | *(nur im DTO)* | – | `semesterLabel: string` | Fertiger Anzeigetext vom Backend, z. B. `"WiSe 2026/27"` |
-| *(nur im DTO)* | – | `modules: Enrollment[]` | semsterplan.ts Interfcae anpassen -> liste soll enrollments heißen und nicht modules  ⚠️ wird mit Issue #171 angepasst |
+| *(nur im DTO)* | – | `modules: Enrollment[]` | semsterplan.ts Interfcae anpassen -> liste soll enrollments heißen und nicht modules  ⚠️ |
 | **`Enrollment`** | `enrollments` | **`Enrollment`** (`models/semesterplan.ts`) | ✅ Belegung = eingeplantes Modul, kommt als flaches DTO |
 | `id` | `id` | `id: number` | ✅ |
 | `semsterPlan(.id)` | `fk_semester_plan_id` | `semesterPlanId: number` | ✅ ⚠️ BE-Glossar: Tippfehler `semsterPlan` |
