@@ -93,6 +93,7 @@
 - [Anna](Notizen-–-Anna)
 - [Brenda](Notizen-–-Brenda)
 - [Elwira](Notizen-–-Elwira)
+  - [[171-Issue]]
   - [[Frontend-Fachbegriffe]]
   - [[Git‐Katalog]]
   - [[GitHub Actions: Checks]]
