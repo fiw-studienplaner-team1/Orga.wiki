@@ -49,7 +49,7 @@
 | Nicht gefunden | `404 Not Found` |
 | Gibt es schon | `409 Conflict` |
 
-## 6. Fehlerbehandlung
+## 6. Fehlerbehandlung [Expetions](https://github.com/fiw-studienplaner-team1/Orga/wiki/Architektur#3-fehlerbehandlung-und-exceptions)
 - [ ] Neue Fehlerfälle haben eine eigene Exception-Klasse
 - [ ] Der zentrale Exception-Handler (`@RestControllerAdvice`) übersetzt sie in den richtigen Statuscode
 - [ ] Fehlermeldungen sind verständlich (Story #152)
