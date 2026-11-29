@@ -40,7 +40,7 @@
 #### `User` (Klasse) / `users` (Tabelle)
 * **Bedeutung:** Die gemeinsame Basis-Tabelle für alle Personen im System. Sie hält die zentralen Login- und Accountdaten, um Redundanzen zu vermeiden.
 * **Attribute:**
-  * `id` (`user_id`): Eindeutiger, numerischer Primärschlüssel.
+  * `id` (`id`): Eindeutiger, numerischer Primärschlüssel.
   * `emailAddress` (`email_address`): E-Mail-Adresse für den Login (Eindeutig).
   * `username` (`username`): Der Benutzername im System.
   * `password` (`password`): Das verschlüsselte Passwort (Hash).
@@ -51,10 +51,11 @@
 #### `Student` (Klasse) / `students` (Tabelle)
 * **Bedeutung:** Erweitert den `User` um spezifische Daten für Studierende. Steht in einer `1:0..1` Beziehung zu `User`.
 * **Attribute:**
-  * `id` (`user_id`): Primärschlüssel und gleichzeitig Fremdschlüssel auf `User`.
+  * `id` (`fk_user_id`): Primärschlüssel und gleichzeitig Fremdschlüssel auf `User`.
   * `studyMode` (`study_mode`): Studienform (z. B. "Vollzeit" / "Teilzeit").
-  * `enrollmentNumber` (`enrollment_number`): Die eindeutige Matrikelnummer.
-  * `regulationVersionId` (`regulation_version_id`): Fremdschlüssel auf die Studienordnung (`StuPO`), nach der studiert wird.
+  * `matriculationNumber` (`matriculation_number`): Die eindeutige Matrikelnummer.
+  * `matriculationSemester` (`matriculation_semester`): Das immatrikulationssemester.
+  * `regulationVersionId` (`fk_regulation_version_id`): Fremdschlüssel auf die Studienordnung (`StuPO`), nach der studiert wird.
 
 //TODO: 
 Fachsemster/Studienbeginn?
