@@ -126,8 +126,6 @@ Welche Endpunkte es gibt, mit welchen Feldern und Statuscodes, steht **nicht** i
 
 ## 3. Fehlerbehandlung und Exceptions
 
-## 3. Fehlerbehandlung und Exceptions
-
 ### Aufbau
 Der **Service** wirft eine fachliche Exception, ohne etwas über HTTP zu wissen. Der **`GlobalExceptionHandler`** übersetzt sie zentral in den Statuscode und schickt alle Fehler im gleichen JSON-Format ans Frontend.
 
