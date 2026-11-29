@@ -71,9 +71,8 @@ backend/
     │   │       ├── controller/
     │   │       │   └── SemesterPlanController.java
     │   │       ├── dto/
-    │   │       │   ├── SemesterPlanCreateResponseDTO.java
-    │   │       │   ├── SemesterPlanEmptyRequestDTO.java
-    │   │       │   └── SemesterPlanFilledResponseDTO.java
+    │   │       │   ├── SemesterPlanResponseDTO.java
+    │   │       │   ├── SemesterPlanRequestDTO.java
     │   │       ├── entity/
     │   │       │   └── SemesterPlan.java
     │   │       ├── repository/
