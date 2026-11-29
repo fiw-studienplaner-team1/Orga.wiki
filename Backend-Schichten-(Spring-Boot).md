@@ -156,16 +156,4 @@ Das DTO darf die Entity kennen, **nie umgekehrt**.
 
 ---
 
-## 4. Neuen Endpunkt bauen: Reihenfolge
-
-1. **Entity:** Braucht es eine neue Tabelle oder ein neues Feld? Pflichtfelder `nullable = false`, Eindeutiges als `@UniqueConstraint`.
-2. **Repository:** Welche Abfragen braucht der Service? Als Methodenname, bei mehreren Tabellen mit `@EntityGraph`.
-3. **DTOs:** Request (nur Auswahl der Nutzerin) und Response (mit `from()`).
-4. **Service:** Regeln prüfen, Fehlerfälle → Statuscode nach [Fehlerbehandlung](Backend-Architektur#3-fehlerbehandlung-und-exceptions).
-5. **Controller:** Pfad nach Konvention, Service aufrufen, Status zurückgeben.
-6. **Tests:** Erfolgsfall und jeder Fehlerfall aus Schritt 4 (siehe [[Testen mit MockMvc]]).
-7. **Prüfen:** in Swagger bzw. Postman ausprobieren, PR-Beschreibung mit Endpunkt und Testanleitung.
-
----
-
 Siehe auch: [Backend-Architektur](Backend-Architektur) · [[Glossar]] · [[Datenbankschema]] · [[Entscheidungslog]] · [[Testen mit MockMvc]]
