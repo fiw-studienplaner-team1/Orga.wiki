@@ -23,6 +23,9 @@ Angular-Grundbegriffe (Signal, Service, Route …) erklärt [Frontend-Fachbegrif
 * **Routen:** `kebab-case`, klein geschrieben (z. B. `/module`)
 * **Sprache:** Code englisch, sichtbare UI-Texte deutsch
 
+## Fragen / Anmerkungen / Ideen
+- in den APIs @Service statt @Injectable -> ist die neuere, coolere, kompaktere Schreibweise
+
 ---
 
 - [1. Spiegelung: Backend-Glossar ↔ Frontend (Models)](#1-spiegelung-backend-glossar--frontend-models)
