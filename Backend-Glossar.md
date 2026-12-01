@@ -124,18 +124,29 @@ Fachsemster/Studienbeginn?
 * **Attribute:**
   * `id` (`id`): Long in Java, Big_Int in Datenbank
   * `name` (`name`): Name des Moduls. (dazu gehören auch AWE, Praktikum, Bachelorarbeit) 
+  * `shortName` (`short_name`): Kurzname des Moduls für die Anzeige (z. B. "Prog1", "DB").
   * `moduleNumber`(`module_number`): String Modul Nummer (z. B. "B31" oder "B32") als fachliches Kürzel
   * `moduleType` (`module_type`): Die Art des Moduls (PFLICHT, WAHLPFLICHT). **ENUM**
   * `ects` (`ects`): Die Leistungspunkte bei erfolgreichem Bestehen.
   * `weeklyHours` (`weekly_hours`): Semesterwochenstunden (Präsenzzeit).
   * `recommendedSemester` (`recommended_semester`): Das Semester, in dem das Modul laut StuPO gehört (Regelsemester).
-  * `moduleForm` (`module_form`): Form der Lehrveranstaltung (z. B. "SL", "PCÜ", "PÜ", "PS", "null"). **ENUM**
+  * `moduleForm` (`module_form`): Form der Lehrveranstaltung laut Studienplanübersicht der StuPO: `SL`, `PCÜ`, `PÜ`, `PS`, die Kombinationen `SL_PCÜ` und `SL_PÜ` (in der StuPO "SL/PCÜ" bzw. "SL/PÜ"), `PRAKTIKUM` (Fachpraktikum) und `BA` (Bachelorarbeit, Bachelorseminar und Abschlusskolloquium). Kann `null` sein, wenn die StuPO keine Form angibt (z. B. B35). **ENUM**
   * `cycle`(`cycle`): WISE, SOSE, SONST, Semester Rotation, mit Kommentar drin, dass ist des Turnus für Modul und Semester benutzt.  **ENUM**
+  * `moduleDescription` (keine eigene Spalte): Modulbeschreibung, siehe `ModuleDescription`. Mit `@Embedded` eingebunden, die vier Felder liegen als eigene Spalten direkt in `modules`.
 
 **//TODO: Später sobald wir es brauchen:**
   * `validFrom` (`valid_from`): Gültigkeitsbeginn des Moduls in der StuPO.
   * `validTo` (`valid_to`): Gültigkeitsende des Moduls.
   * `stupo.id` (`id`): Fremdschlüssel auf die zugehörige StuPO.
+
+#### `ModuleDescription` (Klasse, `@Embeddable`) / keine eigene Tabelle
+* **Bedeutung:** Die Modulbeschreibung, nach der StuPO 2024 aufbereitet. Keine eigene Entität und keine eigene Tabelle: Die Felder werden als Spalten in `modules` gespeichert. Im Code ist sie trotzdem eine eigene Klasse, damit `StudyModule` übersichtlich bleibt.
+* **Attribute:** Alle Felder sind `String` (`varchar(2000)`). Ein Feld enthält mehrere Stichpunkte, getrennt durch Zeilenumbrüche. Die Felder können `null` sein.
+  * `learningContent` (`learning_content`): Lerninhalte. Was lerne ich in dem Modul?
+  * `tools` (`tools`): Werkzeuge. Mit welchen Werkzeugen, Sprachen oder Technologien wird gearbeitet? Bleibt leer, wenn die StuPO keine nennt.
+  * `practice` (`practice`): Praxis. Was macht man im Modul praktisch?
+  * `methodCompetence` (`method_competence`): Methodenkompetenz, inklusive Soft Skills wie Teamarbeit und Präsentieren.
+* **Im API:** Die Beschreibung gibt es nur über `GET /modules/{id}/details` (`ModuleDetailResponseDTO`). Der `ModuleDescriptionMapper` zerlegt die Texte dort in `List<String>` (`ModuleDescriptionDTO`). Ist ein Feld leer, kommt eine leere Liste. `GET /modules` und `GET /modules/{id}` liefern die Beschreibung nicht mit.
 
 #### `Prerequisite` (Klasse) / `prerequisites` (Tabelle)
 * **Bedeutung:** Drückt Modulabhängigkeiten aus. Ein Modul kann ein anderes Modul als Voraussetzung haben.
