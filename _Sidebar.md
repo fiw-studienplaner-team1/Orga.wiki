@@ -45,6 +45,7 @@
   - [[Module und ihre Abhängigkeiten]]
 - [Prototyp](Prototyp)
 - [[Personas]]
+- [[User Journey: Lea plant ihr nächstes Semester]]
 - [[Wie vermarkten wir den StudyPlanner]]
 
 
