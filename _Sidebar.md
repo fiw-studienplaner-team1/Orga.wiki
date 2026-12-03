@@ -13,7 +13,6 @@
 - [[Testen mit MockMvc]]
 - [[Herausforderungen]]
 - [[Checkliste neuer Endpunkt (Backend)]]
-- [[Code‐Formatierung]]
 - [[Code-Review Workflow]]
 - [[Fehlerbehandlung (Exception Handling)]]
 
