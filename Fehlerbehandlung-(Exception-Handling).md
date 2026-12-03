@@ -68,8 +68,8 @@ const message = isClientError && backendMessage ? backendMessage : fallbackMessa
 | | Nicht eingeloggt / Token abgelaufen, ⚠️ ohne Body | Spring Security |
 | **404** Not Found | Semesterplan, Belegung, Modul oder Semester nicht gefunden | `ResourceNotFoundException` |
 | | Fremder Semesterplan, bewusst kein 403 | `ResourceNotFoundException` |
-| | Unbekannter Pfad (`/semesterplanz`) | Spring, über den Fallback |
-| **405** Method Not Allowed | Falsche HTTP-Methode (`DELETE /modules`) | Spring, über den Fallback |
+| | Unbekannter Pfad (`/semesterplanz`) | Spring, über den Fallback, siehe unten  |
+| **405** Method Not Allowed | Falsche HTTP-Methode (`DELETE /modules`) | Spring, über den Fallback, Spring erkennt den Fehler selbst, unser Fallback-Handler übernimmt nur den Statuscode und gibt ihn im einheitlichen Format zurück. Bei DELETE /modules kommt zum Beispiel Status 405 mit "message": "Method 'DELETE' is not supported." zurück, nicht 500. |
 | **409** Conflict | Plan für dieses Semester existiert schon | `ConflictException` |
 | | Plan enthält noch Module (beim Löschen) | `ConflictException` |
 | | Modul schon im Plan | `ConflictException` |
