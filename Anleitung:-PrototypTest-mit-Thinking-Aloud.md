@@ -1,4 +1,4 @@
-# Thinking-Aloud-Test: Modulplaner
+## Thinking-Aloud-Test: Modulplaner
 
 Diese Anleitung ist komplett vorbereitet: ausdrucken bzw. öffnen und loslegen. Pro Test brauchst du **ca. 20 Min.**
 
