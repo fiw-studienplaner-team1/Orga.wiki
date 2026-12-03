@@ -8,52 +8,24 @@ Technik: Angular 22 (Standalone-Komponenten, Signals, **ohne zone.js**), Angular
 
 ---
 
-## 1. Ordnerstruktur (zur Abstimmung)
+## 1. Ordnerstruktur 
 
 Pfad: `src/app/`
-
-**Variante A: flach** (so ist es heute)
-```
-├── app.config.ts · app.routes.ts · app.ts
-├── models/              modul.ts
-├── services/            modul-api.ts
-├── navbar/
-├── module-uebersicht/   Seite
-├── moduleplanner/       Seite
-└── module-detail/       Seite (Branch 165)
 ```
 
 **Variante B: nach Art des Bausteins** (wie Backend „nach Schichten“)
 ```
-├── app.config.ts · app.routes.ts · app.ts
-├── pages/               eine Komponente pro Route
+├── app.config.ts ·        app.routes.ts · app.ts
+├── pages/                 eine Landinpage pro Route
 │   ├── module-overview/
 │   ├── module-detail/
 │   └── module-planner/
-├── components/          wiederverwendbare Bausteine (Navbar, Modulkarte, Semesterkachel …)
-├── services/            Backend-Aufrufe, eine Datei pro Fachthema
+├── shared/              wiederverwendbare Bausteine (Navbar, Modulkarte, Semesterkachel …)
+├── services/            Backend-Aufrufe, eine Datei pro Fachthema / Interceptor, API-Adresse
 ├── models/              TypeScript-Typen + Anzeige-Texte (Labels)
-└── core/                🔴 Interceptor, API-Adresse
+
 ```
 
-**Variante C: nach Fachthemen**
-```
-├── core/                Navbar, Interceptor, API-Adresse
-├── shared/              Bausteine, die überall vorkommen
-├── module/              Übersicht, Detail, modul-api.ts, modul.ts
-└── modulplan/           Planer-Seite, Semesterkachel, semesterplan-api.ts, semesterplan.ts
-```
-
-| | A: flach | B: nach Baustein | C: nach Fachthemen |
-|---|---|---|---|
-| Seite vs. Baustein erkennen | ⚪ nur am Namen | ✅ am Ordner | ⚪ nur am Namen |
-| Bei vielen Komponenten | ⚪ `app/` wird lang | ✅ | ✅ |
-| Eine User Story ändern | ⚪ mehrere Ordner | ⚪ 3–4 Ordner | ✅ meist ein Ordner |
-| Passt zum Backend (Variante A) | ⚪ | ✅ gleiche Denkweise | ⚪ |
-| Umstellung | ✅ keine | ⚪ 4 Ordner verschieben, offene Branches betroffen | ⚪ alles verschieben |
-| Zuordnung unklarer Teile | ✅ | ✅ | ⚪ z. B. Modulkarte: `module/` oder `modulplan/`? |
-
-**Vorschlag:** B. Die App ist noch klein, die Umstellung kostet jetzt wenig. C erst, wenn es deutlich mehr Fachthemen gibt (Login, Profil, Prüfungen …).
 
 ---
 
