@@ -143,14 +143,25 @@ Die Wahlpflichtmodule WP1–WP15 haben nur EV und sind nicht eingezeichnet.
 
 ### Wie eine Voraussetzung im Backend aussieht
 
-- Eine **Prerequisite** besteht aus:
-  - einer **Liste von Modulen**
-  - einer **Mindestanzahl an ECTS**
-- Damit lassen sich alle Fälle aus Teil 1 abbilden:
-  - normales Modul mit NV: Modulliste gefüllt, keine Mindest-ECTS
-  - Fachpraktikum: keine Module, 60 ECTS
-  - Bachelorarbeit: keine Module, 151 ECTS
-  - Kolloquium: 177 ECTS inkl. BA
+Jede Zeile in der Prerequisite-Tabelle sagt entweder „Modul A braucht Modul B“ oder „Modul A braucht X ECTS“. In jeder Zeile ist also **entweder** „braucht Modul“ **oder** „braucht ECTS“ ausgefüllt.
+
+| modul | braucht Modul | braucht ECTS | type |
+|---|---|---|---|
+| SE-Projekt | Prog 1 | – | NOTWENDIG |
+| Prog 2 | Prog 1 | – | EMPFOHLEN |
+| Fachpraktikum | – | 60 | NOTWENDIG |
+| BA | – | 141 | NOTWENDIG |
+| BA | – | 151 | EMPFOHLEN |
+| Kolloquium | BA | – | NOTWENDIG_ABER_IM_SELBEN_SEMESTER_ERLAUBT |
+| Kolloquium | – | 177 | NOTWENDIG_ABER_IM_SELBEN_SEMESTER_ERLAUBT |
+
+Werte für `type`:
+
+- **EMPFOHLEN:** fehlt sie, gibt es einen Hinweis, man kann aber trotzdem einplanen
+- **NOTWENDIG:** fehlt sie, kann das Modul nicht eingeplant werden; muss in einem **früheren** Semester liegen
+- **NOTWENDIG_ABER_IM_SELBEN_SEMESTER_ERLAUBT:** wie NOTWENDIG, darf aber auch im **selben** Semester liegen
+
+Warnungen und Hinweise blockieren nichts, man kann trotzdem einplanen.
 
 ### Status von Modulen
 
@@ -160,25 +171,30 @@ Damit geprüft werden kann, braucht jedes Modul einen Status:
 - **eingeplant:** in einem Semester geplant, aber noch nicht bestanden
 - **bestanden**
 
-### Wann eine Voraussetzung erfüllt ist
+### Wie geprüft wird
 
-- Ein vorausgesetztes Modul ist okay, wenn es
-  - **bestanden** ist oder
-  - in einem **früheren Semester eingeplant** ist.
-- Bei ECTS zählen **bestandene und eingeplante ECTS** zusammen. Nur so kann man schon im 1. Semester die BA im 6. Semester planen, obwohl die ECTS noch nicht bestanden sind.
-- Fehlt eine **NV**, blockiert es. Fehlt eine **EV**, gibt es nur eine Warnung.
+Für jede Zeile, die zum Modul gehört:
 
-- Darf man die 180 ECTS auch mit mehr Wahlpflichtmodulen erreichen?
+- **„braucht Modul“ ausgefüllt:** Das vorausgesetzte Modul ist okay, wenn es bestanden ist oder in einem früheren Semester eingeplant ist (bzw. im selben Semester, wenn der Type das erlaubt).
+- **„braucht ECTS“ ausgefüllt:**
+  1. Alle Module nehmen, die bestanden oder eingeplant sind.
+  2. Nur die behalten, deren Semester vor dem Zielsemester liegt (bzw. vor oder gleich, wenn der Type das erlaubt).
+  3. Das Modul selbst nicht mitzählen. Sonst würden beim Kolloquium im selben Semester seine eigenen 3 ECTS mitgezählt.
+  4. ECTS zusammenzählen und mit „braucht ECTS“ vergleichen.
+
+Eingeplante ECTS zählen mit. Nur so kann man schon im 1. Semester die BA im 6. Semester planen.
 
 ### Sonderfälle
 
 - **Bachelorarbeit:**
   - nur ECTS prüfen, keine Module als Voraussetzung
-  - Man meldet sich am Ende des Semesters vor der BA an. Die ECTS müssen also in den Semestern **vor** der BA liegen.
-  - Bei 141–150 ECTS eine Nachricht anzeigen, dass die BA nur im Ausnahmefall möglich ist.
+    - unter 141 ECTS: BA kann nicht eingeplant werden
+  - 141–150 ECTS: BA kann eingeplant werden, mit Hinweis, dass sie nur im Ausnahmefall mit Antrag möglich ist. Der Text muss sich also vom normalen EV-Hinweis („empfohlen“) unterscheiden.
+  - Wird eine schon eingeplante BA nachträglich ungültig (z. B. weil ein Modul nicht bestanden wurde), sind unter 141 beide Zeilen nicht erfüllt. Noch zu entscheiden: dann nur die Markierung für NOTWENDIG anzeigen?
 - **Kolloquium:**
-  - Die fehlenden ECTS (inkl. BA) dürfen auch im **selben Semester** liegen. ohne das Kolloquium mindestens 177
-  - BA als NOTWENDIG_ABER_IM_SELBEN_SEMESTER_ERLAUBT
+  - BA und die 177 ECTS dürfen auch im selben Semester liegen.
+  - Die BA kann aber auch in einem früheren Semester liegen, z. B. wenn sie über das Semesterende hinausgeht oder wiederholt wird.
+  - Geprüft wird „ohne das Kolloquium mindestens 177“, nicht „zusammen 180“. Wer mehr WP-Module belegt als nötig, kommt sonst über 180.
 
 ### Neu validieren
 
