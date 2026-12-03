@@ -27,6 +27,8 @@ src/app/
 
 ## 2. Backend-Anbindung
 
+| Thema | Heute | Optionen |
+|---|---|---|
 | API-Adresse | `http://localhost:8080` fest in 3 Services (`modul-api`, `semesterplan-api`, `module-prerequisites-api`); Backend erlaubt per CORS nur `localhost:4200` | ① so lassen · ② Konstante `API_URL` in `services/api.config.ts` · ③ Dev-Proxy (`proxy.conf.json`), dann relative Pfade und kein CORS nötig |
 | Typen | von Hand nach dem Backend-DTO (`models/`) | ① von Hand · ② aus Swagger generieren (springdoc ist im Backend schon eingebunden) |
 | IDs | `number` (Backend: `Long`) | passt, keine Änderung nötig |
