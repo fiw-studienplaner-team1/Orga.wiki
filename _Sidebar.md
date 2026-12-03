@@ -49,6 +49,7 @@
 - [[Wie vermarkten wir den StudyPlanner]]
 - [[UX Testen: Anleitung|Anleitung: PrototypTest mit Thinking Aloud]]
   - [[Protokollbogen]]
+  - [[Auswertung im Team]]
 
 
 
