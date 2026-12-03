@@ -204,3 +204,4 @@ Eingeplante ECTS zählen mit. Nur so kann man schon im 1. Semester die BA im 6. 
 
 ### Fragen
 - Kann man mit mehr Wahlpflichtmodulen die 180 vollbekommen?
+- Was ist mit Prog1 als NV für Semesterprojekt, aber in Ausnahmefällen geht auch Prog2?
