@@ -15,6 +15,7 @@
 - [[Checkliste neuer Endpunkt (Backend)]]
 - [[Code‐Formatierung]]
 - [[Code-Review Workflow]]
+- [[Fehlerbehandlung (Exception Handling)]]
 
 **How-to Git und GitHub**
 - [[Git-Workflow]]
