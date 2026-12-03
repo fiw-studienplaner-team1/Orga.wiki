@@ -168,6 +168,8 @@ Damit geprüft werden kann, braucht jedes Modul einen Status:
 - Bei ECTS zählen **bestandene und eingeplante ECTS** zusammen. Nur so kann man schon im 1. Semester die BA im 6. Semester planen, obwohl die ECTS noch nicht bestanden sind.
 - Fehlt eine **NV**, blockiert es. Fehlt eine **EV**, gibt es nur eine Warnung.
 
+- Darf man die 180 ECTS auch mit mehr Wahlpflichtmodulen erreichen?
+
 ### Sonderfälle
 
 - **Bachelorarbeit:**
@@ -175,7 +177,8 @@ Damit geprüft werden kann, braucht jedes Modul einen Status:
   - Man meldet sich am Ende des Semesters vor der BA an. Die ECTS müssen also in den Semestern **vor** der BA liegen.
   - Bei 141–150 ECTS eine Nachricht anzeigen, dass die BA nur im Ausnahmefall möglich ist.
 - **Kolloquium:**
-  - Die fehlenden ECTS (inkl. BA) dürfen auch im **selben Semester** liegen.
+  - Die fehlenden ECTS (inkl. BA) dürfen auch im **selben Semester** liegen. ohne das Kolloquium mindestens 177
+  - BA als NOTWENDIG_ABER_IM_SELBEN_SEMESTER_ERLAUBT
 
 ### Neu validieren
 
