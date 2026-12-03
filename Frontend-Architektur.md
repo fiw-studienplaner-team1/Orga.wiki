@@ -62,38 +62,14 @@ Pfad: `src/app/`
 | Thema | Heute | Optionen |
 |---|---|---|
 | API-Adresse | `'http://localhost:8080/modules'` fest im Service | ① so lassen · ② eine Konstante `API_URL` in `core/api.config.ts` · ③ Dev-Proxy (`proxy.conf.json`), dann relative Pfade und kein CORS nötig |
-| Typen | von Hand nach dem Backend-DTO | ① von Hand · ② 🔴 aus Swagger generieren (sobald es im Backend ist, siehe [Backend-Architektur](Backend-Architektur#2-endpunkte--swagger)) |
-| IDs | `Modul.id` ist `string` (`'B11'`), passt zum Backend | Semesterplan, Belegung: `number` (Backend `Long`) |
+| Typen | von Hand nach dem Backend-DTO | ① von Hand · ② 🔴 aus Swagger generieren |
+| IDs | sind  `Long` passt zum Backend|
 
 ---
 
 ## 3. Lade- und Fehlerzustände
 
-### Heute
-Jede Seite hat ein eigenes `status`-Signal und behandelt Fehler im `error`-Callback selbst. Die Statuswerte unterscheiden sich schon (`'laden' | 'fehler' | 'ok'` vs. zusätzlich `'nicht-gefunden'`).
-
-### Optionen für das Laden
-
-| | Vorteile | Nachteile |
-|---|---|---|
-| **heute:** `subscribe` + `signal` | ✅ alle kennen es · ✅ Fehler pro Seite steuerbar | ⚪ Boilerplate in jeder Seite |
-| `toSignal(observable)` | ✅ kürzer, kein `subscribe` | ⚪ Lade-/Fehlerzustand muss man trotzdem selbst bauen |
-| `httpResource` / `rxResource` | ✅ `isLoading()`, `error()`, `value()` eingebaut | ⚪ neue API, wenig Material dazu im Skript |
-
-### Fehlerfälle, die das Frontend unterscheiden muss
-
-Hängt von der [Backend-Fehlerbehandlung](Backend-Architektur#3-fehlerbehandlung-und-exceptions) ab: Mit einheitlichem Fehler-JSON kann das Frontend die Meldung des Backends direkt anzeigen.
-
-| Fall | Status | Anzeige heute | Vorschlag |
-|---|---|---|---|
-| Backend läuft nicht | 0 | „konnte nicht geladen werden“ | gleich, plus Hinweis „Server nicht erreichbar“ |
-| Objekt nicht gefunden | 404 | Detailseite: eigener Text, sonst allgemein | eigener Zustand `'nicht-gefunden'` auf jeder Detailseite |
-| Konflikt (Modul schon im Plan …) | 409 | 🔴 | Meldung des Backends als Snackbar (`MatSnackBar`) |
-| Eingabe ungültig | 400 | 🔴 | Feld markieren (`mat-error`), Backend-Meldung als Fallback |
-| Nicht eingeloggt / fremder Plan | 401 / 403 | 🔴 | Interceptor leitet zum Login |
-| Programmierfehler | 500 | allgemein | allgemeiner Text, Details nur in der Konsole |
-
-Zentral im **Interceptor** 🔴: 401/403 und „Server nicht erreichbar“. **In der Seite**: 404, 409, 400, weil nur die Seite weiß, was sie dann anzeigt.
+Siehe Exeptions(https://github.com/fiw-studienplaner-team1/Orga/wiki/Fehlerbehandlung-%28Exception-Handling%29)
 
 ---
 
