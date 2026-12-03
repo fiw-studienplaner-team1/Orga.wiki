@@ -201,3 +201,6 @@ Eingeplante ECTS zählen mit. Nur so kann man schon im 1. Semester die BA im 6. 
 - Nach jeder Änderung am Plan wird neu geprüft, auch wenn ein Modul **nicht bestanden** wurde.
 - Module, deren Voraussetzungen danach nicht mehr erfüllt sind, werden markiert.
 - Das kann ganze Ketten betreffen, z. B. Prog 1 nicht bestanden → SE-Projekt nicht mehr okay → Proj. i. d. Wirtschaft nicht mehr okay.
+
+### Fragen
+- Kann man mit mehr Wahlpflichtmodulen die 180 vollbekommen?
