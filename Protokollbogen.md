@@ -1,4 +1,3 @@
-#Protokollbogen
 
 Testperson: ____________  Datum: ____________  Moderation: ____________
 
