@@ -47,6 +47,7 @@
 - [[Personas]]
 - [[User Journey: Lea plant ihr nächstes Semester]]
 - [[Wie vermarkten wir den StudyPlanner]]
+- [UX Testen: Anleitung](Anleitung:-PrototypTest-mit-Thinking-Aloud)
 
 
 **Systemdesign**
