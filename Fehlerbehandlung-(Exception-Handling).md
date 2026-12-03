@@ -20,7 +20,7 @@ exception/
 throw new ConflictException("Modul '" + module.getName() + "' ist im " + plan.getSemesterLabel() + " bereits eingeplant.");
 ```
 
-Jede Fehlerantwort sieht gleich aus:
+Jede Fehlerantwort sieht gleich aus, in ErrorResponse definiert -> als Body zur Übergabe
 
 ```json
 {
