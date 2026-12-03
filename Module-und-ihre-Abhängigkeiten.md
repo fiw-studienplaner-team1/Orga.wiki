@@ -1,6 +1,37 @@
-## Modulabhängigkeiten
+# Modulvoraussetzungen
 
-Informatik und Wirtschaft, StuPO 2024. Pfeile laufen von links nach rechts: Je weiter rechts ein Modul steht, desto mehr baut es auf anderen auf. Die Spalten sind keine Semester.
+Auf dieser Seite steht im ersten Teil, was unsere StuPO zu den Voraussetzungen von Modulen sagt. Hier kann man nachlesen, welches Modul welche Voraussetzungen hat und welche Regeln für Bachelorarbeit und Kolloquium gelten. Im zweiten Teil steht, was davon für die Umsetzung im Modulplaner wichtig ist.
+
+Quelle: Studien- und Prüfungsordnung Informatik und Wirtschaft, Amtliches Mitteilungsblatt der HTW Berlin Nr. 08/24.
+
+---
+
+## Teil 1: Voraussetzungen laut StuPO
+
+### Arten von Voraussetzungen
+
+- **NV (notwendige Voraussetzung):** muss bestanden sein, bevor man das Modul belegt
+- **EV (empfohlene Voraussetzung):** nur eine Empfehlung
+- Eine Voraussetzung kann sein:
+  - ein **Modul**, das bestanden sein muss
+  - eine **Mindestanzahl an ECTS**
+- Das Studium umfasst insgesamt **180 ECTS**.
+
+### Bachelorarbeit (§ 12)
+
+- Zugelassen wird, wer **mindestens 151 ECTS** bestanden hat.
+- **Ausnahme:** Der Prüfungsausschuss *kann* auch zulassen, wenn noch **bis zu 10 ECTS** fehlen, also ab **141 ECTS**. Darauf gibt es keinen Anspruch.
+- Anmeldeschluss ist das Ende der **Vorlesungszeit des 5. Studienplansemesters**.
+- Die BA hat **12 ECTS** und eine Bearbeitungszeit von **18 Wochen**.
+
+### Abschlusskolloquium (§ 13)
+
+- Zugelassen wird, wer **177 ECTS inklusive bestandener BA** nachweisen kann.
+- 180 − 177 = 3 ECTS: Das ist das Modul „Bachelorseminar und Abschlusskolloquium“ selbst. Außer diesem Modul muss also alles bestanden sein.
+
+### Modulabhängigkeiten
+
+Pfeile laufen von links nach rechts: Je weiter rechts ein Modul steht, desto mehr baut es auf anderen auf. Die Spalten sind keine Semester.
 
 - **pinker Pfeil (NV):** notwendige Voraussetzung, muss bestanden sein
 - **gestrichelter Pfeil (EV):** empfohlene Voraussetzung
@@ -92,7 +123,7 @@ flowchart LR
   linkStyle 4,5 stroke:#e91e8c,stroke-width:2.5px
 ```
 
-### Ohne Verbindung zu anderen Modulen
+### Module ohne Verbindung zu anderen Modulen
 
 | Modul | LP | Voraussetzung |
 |---|---|---|
@@ -104,4 +135,50 @@ flowchart LR
 | B65 Kolloquium | 3 | NV: 177 LP inkl. Bachelorarbeit |
 | B66 Bachelorarbeit | 12 | NV: mind. 151 LP (bis zu 10 LP dürfen offen sein) |
 
-Quelle: Studien- und Prüfungsordnung Informatik und Wirtschaft, Amtliches Mitteilungsblatt der HTW Berlin Nr. 08/24. Wahlpflichtmodule WP1–WP15 haben nur EV und sind nicht eingezeichnet.
+Die Wahlpflichtmodule WP1–WP15 haben nur EV und sind nicht eingezeichnet.
+
+---
+
+## Teil 2: Wichtig für die Umsetzung
+
+### Wie eine Voraussetzung im Backend aussieht
+
+- Eine **Prerequisite** besteht aus:
+  - einer **Liste von Modulen**
+  - einer **Mindestanzahl an ECTS**
+- Damit lassen sich alle Fälle aus Teil 1 abbilden:
+  - normales Modul mit NV: Modulliste gefüllt, keine Mindest-ECTS
+  - Fachpraktikum: keine Module, 60 ECTS
+  - Bachelorarbeit: keine Module, 151 ECTS
+  - Kolloquium: 177 ECTS inkl. BA
+
+### Status von Modulen
+
+Damit geprüft werden kann, braucht jedes Modul einen Status:
+
+- **offen:** noch nicht eingeplant
+- **eingeplant:** in einem Semester geplant, aber noch nicht bestanden
+- **bestanden**
+
+### Wann eine Voraussetzung erfüllt ist
+
+- Ein vorausgesetztes Modul ist okay, wenn es
+  - **bestanden** ist oder
+  - in einem **früheren Semester eingeplant** ist.
+- Bei ECTS zählen **bestandene und eingeplante ECTS** zusammen. Nur so kann man schon im 1. Semester die BA im 6. Semester planen, obwohl die ECTS noch nicht bestanden sind.
+- Fehlt eine **NV**, blockiert es. Fehlt eine **EV**, gibt es nur eine Warnung.
+
+### Sonderfälle
+
+- **Bachelorarbeit:**
+  - nur ECTS prüfen, keine Module als Voraussetzung
+  - Man meldet sich am Ende des Semesters vor der BA an. Die ECTS müssen also in den Semestern **vor** der BA liegen.
+  - Bei 141–150 ECTS eine Nachricht anzeigen, dass die BA nur im Ausnahmefall möglich ist.
+- **Kolloquium:**
+  - Die fehlenden ECTS (inkl. BA) dürfen auch im **selben Semester** liegen.
+
+### Neu validieren
+
+- Nach jeder Änderung am Plan wird neu geprüft, auch wenn ein Modul **nicht bestanden** wurde.
+- Module, deren Voraussetzungen danach nicht mehr erfüllt sind, werden markiert.
+- Das kann ganze Ketten betreffen, z. B. Prog 1 nicht bestanden → SE-Projekt nicht mehr okay → Proj. i. d. Wirtschaft nicht mehr okay.
