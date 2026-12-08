@@ -8,7 +8,7 @@ Semesterprojekt Wintersemester 2026/27.
 </div>
 
 > [!Note]
-> **Aktueller Sprint:** [Sprint 3](Sprint-3) · bis 03.12.2026<br>
+> **Aktueller Sprint:** [Sprint 4](Sprint-4) · bis 07.01.2027<br>
 > **Sprintziel:** Am Ende des Sprints kann man aus den Modulen einen Semesterplan erstellen. Dazu gibt es eine strukturierte Gesamtansicht des Modulplaners(pro Semester), sowie die Modulübersicht und eine Moduldetailansicht.<br>
 > [Hier klicken für das Board des aktuellen Sprints](https://github.com/orgs/fiw-studienplaner-team1/projects/2/views/1?filterQuery=iteration%3A%22Iteration+3%22)<br>
 
