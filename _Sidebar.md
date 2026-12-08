@@ -30,6 +30,7 @@
 - [How-to Issues anlegen](How-to-Issues-anlegen)
   - [Templates zu Epics und Tasks](Templates-Issues)
   - [Templates zu User Story](Templates-zu-User-Story)
+  - [Template zu Bug](Bug-Template)
 - [How-to Projekt-Board](How-to-Projekt-Board)  
 - [How-to Wiki](How-to-Wiki)
 
