@@ -18,3 +18,5 @@ Testperson: ____________  Datum: ____________  Moderation: ____________
 - Wird Drag & Drop versucht, oder nur der Button?
 - Wo klickt die Person auf Stellen, die im Prototyp nicht reagieren? (zeigt, was sie erwartet)
 - Findet sie von der Moduldetailseite zurück zum Plan?
+- Wie findet sie Übersichtsseite? Verständlich?
+- Wie findet sie die Statistiken, was ist zu viel oder zu wenig?
