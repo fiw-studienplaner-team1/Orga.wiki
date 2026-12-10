@@ -58,7 +58,7 @@
 - Frontend
   - [Frontend Architektur](Frontend-Architektur)
   - [Frontend-Schichten](Frontend-Schichten)
-  - [Design_System]
+  - [Design_System](Design_System)
 - Backend
   - [Backend Architektur](Architektur)
   - [Datenbankschema](Datenbankschema)
