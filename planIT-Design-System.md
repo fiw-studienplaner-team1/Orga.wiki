@@ -25,8 +25,6 @@ Alle Klassen beginnen mit `pi-`, damit sie nicht mit anderen Bibliotheken kollid
 
 ### Marke
 
-![Markenfarben](images/colors-brand.png)
-
 | Variable | Wert | Wofür |
 |---|---|---|
 | `--pi-green` | `#76B900` | HTW-Grün: Primär-Buttons, aktiver Menüpunkt, Filter-Dropdowns |
@@ -38,7 +36,6 @@ Alle Klassen beginnen mit `pi-`, damit sie nicht mit anderen Bibliotheken kollid
 
 ### Flächen und Text
 
-![Flächen- und Textfarben](images/colors-surface.png)
 
 | Variable | Wert | Wofür |
 |---|---|---|
@@ -53,7 +50,6 @@ Alle Klassen beginnen mit `pi-`, damit sie nicht mit anderen Bibliotheken kollid
 
 ### Status: immer mit Icon **und** Text
 
-![Status-Chips](images/chips.png)
 
 | Status | Klasse | Hintergrund / Text | Beispiele |
 |---|---|---|---|
@@ -65,7 +61,6 @@ Alle Klassen beginnen mit `pi-`, damit sie nicht mit anderen Bibliotheken kollid
 
 ### Modulfarben (Pastell, Text immer dunkel)
 
-![Modulfarben M01 bis M14](images/colors-modules.png)
 
 | Modul | Variable | Wert | | Modul | Variable | Wert |
 |---|---|---|---|---|---|---|
@@ -79,8 +74,6 @@ Alle Klassen beginnen mit `pi-`, damit sie nicht mit anderen Bibliotheken kollid
 
 ### Diagramme
 
-![Diagramm-Grüntöne](images/colors-chart.png)
-
 Für Diagramme nutzen wir nur diese drei Grüntöne. Alle haben auf Weiß mindestens 3:1 Kontrast.
 
 | Variable | Wert |
@@ -93,8 +86,6 @@ Für Diagramme nutzen wir nur diese drei Grüntöne. Alle haben auf Weiß mindes
 ---
 
 ## 3. Schrift und Abstände
-
-![Schriftgrößen](images/type.png)
 
 | Element | Größe | Gewicht |
 |---|---|---|
@@ -112,8 +103,6 @@ Radien: Buttons und Inputs `10px`, Karten `16px` (mobil `14px`), Banner `20px`, 
 ---
 
 ## 4. Buttons
-
-![Buttons](images/buttons.png)
 
 *Von links: Primär, Sekundär, Löschen, Klein, Hinzufügen, Icon-Button, deaktiviert*
 
@@ -149,8 +138,6 @@ Links sehen aus wie Links (`<a>`, pink, fett). Wenn ein Link wie ein Button auss
 ---
 
 ## 5. Formulare
-
-![Formularfelder](images/forms.png)
 
 *Textfeld, Feld mit Fehler, Dropdown, grünes Filter-Dropdown, Suchfeld*
 
@@ -189,8 +176,6 @@ Regeln:
 ---
 
 ## 6. Karten, Listen, Tabellen
-
-![Karten](images/cards.png)
 
 *Links eine normale Karte mit Liste und Fortschritt, rechts eine hervorgehobene Karte*
 
@@ -261,8 +246,6 @@ Regeln:
 
 ## 7. Meldungen
 
-![Meldungen](images/alerts.png)
-
 *Warnung, Fehler, Info, Erfolg*
 
 | Meldung | Klasse | Wann |
@@ -272,7 +255,6 @@ Regeln:
 | Fehler im Inhalt | `pi-alert pi-alert--error` | Speichern fehlgeschlagen o. ä. |
 | Toast | `<div class="pi-toast" role="status">` | Kurze Bestätigung nach einer Aktion, verschwindet nach ca. 3 s |
 
-![Toast](images/toast.png)
 
 ```html
 <p class="pi-alert pi-alert--warning" role="alert">
@@ -300,8 +282,6 @@ Regeln:
 
 ## 8. Dialog und Sicherheitsabfrage
 
-![Sicherheitsabfrage](images/dialog.png)
-
 Auf Desktop erscheint der Dialog mittig, mobil kommt er automatisch von unten.
 
 ```html
@@ -325,8 +305,6 @@ Regeln:
 ---
 
 ## 9. Grundlayout
-
-![Grundlayout](images/layout.png)
 
 *Sidebar links, grüne Kopfzeile oben, Inhalt mit Banner und Karten*
 
@@ -366,8 +344,6 @@ Jede eingeloggte Seite hat dasselbe Grundgerüst:
 ---
 
 ## 10. Seiten-Banner (Angular-Komponente)
-
-![Seiten-Banner](images/banner.png)
 
 *Drei Beispiele: mit Button, mit Filter, ohne Aktionen*
 
