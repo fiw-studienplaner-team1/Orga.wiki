@@ -92,7 +92,7 @@
   - [[Review]]
 - [Sprint 4](Sprint-4)
   - [[03.12.26 Großes Donnerstagstreffen]]
-
+  - [[10.12.2026 Großes Donnerstag meeting]]
 
 **Vorlagen**
 - [Vorlage – Sprint](Vorlage-–-Sprint)
