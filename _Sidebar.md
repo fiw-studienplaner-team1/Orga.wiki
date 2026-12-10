@@ -58,7 +58,7 @@
 - Frontend
   - [Frontend Architektur](Frontend-Architektur)
   - [Frontend-Schichten](Frontend-Schichten)
-  - [planIT Design System]
+  - [planIT Design System](planIT Design System)
 - Backend
   - [Backend Architektur](Architektur)
   - [Datenbankschema](Datenbankschema)
