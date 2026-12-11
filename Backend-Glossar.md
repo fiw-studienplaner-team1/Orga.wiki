@@ -23,6 +23,7 @@
 - [3. Module & Voraussetzungen (Course Catalog)](#3-module--voraussetzungen-course-catalog)
     - [`StudyModule` (Klasse) / `modules` (Tabelle)](#studymodule-klasse--modules-tabelle)
     - [`Prerequisite` (Klasse) / `prerequisites` (Tabelle)](#prerequisite-klasse--prerequisites-tabelle)
+    - [`EctsPrerequisite` (Klasse) / `module_ects_prerequisites` (Tabelle)](#ectsprerequisite-klasse--module_ects_prerequisites-tabelle)
 - [4. Durchführung & Semesterplanung (Execution & Planning)](#4-durchführung--semesterplanung-execution--planning)
     - [`Semester` (Klasse) / `semesters` (Tabelle)](#semester-klasse--semester-tabelle)
     - [`ModuleOffering` (Klasse) / `module_offerings` (Tabelle)](#moduleoffering-klasse--module_offerings-tabelle)
@@ -148,13 +149,26 @@ Fachsemster/Studienbeginn?
   * `methodCompetence` (`method_competence`): Methodenkompetenz, inklusive Soft Skills wie Teamarbeit und Präsentieren.
 * **Im API:** Die Beschreibung gibt es nur über `GET /modules/{id}/details` (`ModuleDetailResponseDTO`). Der `ModuleDescriptionMapper` zerlegt die Texte dort in `List<String>` (`ModuleDescriptionDTO`). Ist ein Feld leer, kommt eine leere Liste. `GET /modules` und `GET /modules/{id}` liefern die Beschreibung nicht mit.
 
-#### `Prerequisite` (Klasse) / `prerequisites` (Tabelle)
+#### `Prerequisite` (Klasse) / `module_prerequisites` (Tabelle)
 * **Bedeutung:** Drückt Modulabhängigkeiten aus. Ein Modul kann ein anderes Modul als Voraussetzung haben.
 * **Attribute:**
   * `id` (`id`): Eindeutige ID der Regelung.
-  * `prerequisiteMode` (`prequisite_mode`): Unterscheidung zwischen **Notwendiger Voraussetzung (NV)** (`REQUIRED`) und **Empfohlener Voraussetzung (EV)** (`RECOMMENDED`). **ENUM**
-  * `predecessor` (`fk_predecessor_id`): Das Modul, das vorher absolviert werden muss (Vorgänger).
-  * `successor` (`fk_successor_id`): Das Modul, das freigeschaltet wird (Nachfolger).
+  * `prerequisiteMode` (`prerequisite_mode`): Wie streng die Voraussetzung ist. **ENUM** `PrerequisiteMode`:
+    * `NOTWENDIG`: notwendige Voraussetzung (NV), muss in einem früheren Semester liegen
+    * `EMPFOHLEN`: empfohlene Voraussetzung (EV), nur ein Hinweis
+    * `NOTWENDIG_ABER_IM_SELBEN_SEMESTER_ERLAUBT`: wie `NOTWENDIG`, darf aber auch im selben Semester liegen (z. B. Bachelorarbeit für das Kolloquium)
+  * `predecessorModule` (`fk_predecessor_module_number`): Das Modul, das vorher absolviert werden muss (Vorgänger). Verweist auf `modules.module_number`.
+  * `successorModule` (`fk_successor_module_number`): Das Modul, das die Voraussetzung hat (Nachfolger). Verweist auf `modules.module_number`.
+  * *Constraint:* Die Kombination aus `fk_successor_module_number` und `fk_predecessor_module_number` ist einzigartig (`Unique`).
+
+#### `EctsPrerequisite` (Klasse) / `module_ects_prerequisites` (Tabelle)
+* **Bedeutung:** Eine Voraussetzung, die kein Modul ist, sondern eine Mindestanzahl an ECTS (z. B. Bachelorarbeit braucht 141 ECTS). Eigene Tabelle, damit in `module_prerequisites` der Vorgänger nie leer ist.
+* **Attribute:**
+  * `id` (`id`): Eindeutige ID der Regelung.
+  * `studyModule` (`fk_module_number`): Das Modul, das die ECTS voraussetzt. Verweist auf `modules.module_number`.
+  * `minimumEcts` (`minimum_ects`): So viele ECTS müssen vorher erreicht sein.
+  * `prerequisiteMode` (`prerequisite_mode`): Wie bei `Prerequisite` (dasselbe **ENUM** `PrerequisiteMode`).
+  * *Constraint:* Die Kombination aus `fk_module_number` und `prerequisite_mode` ist einzigartig (`Unique`): pro Modul höchstens eine NOTWENDIG- und eine EMPFOHLEN-Grenze.
 
 ---
 
@@ -201,12 +215,17 @@ Fachsemster/Studienbeginn?
   * `semester(.id)` (`fk_semester_id`): Fremdschlüssel auf das betroffene Semester.
 
 #### `Enrollment` (Klasse) / `enrollments` (Tabelle)
-* **Bedeutung:** Die **Belegung**. Ein konkreter Eintrag im Plan eines Users, dass sie an einem bestimmten Modulangebot teilnimmt. Hält den aktuellen Status und die Endnote.
+* **Bedeutung:** Die **Belegung**. Ein konkreter Eintrag im Plan eines Users, dass sie an einem bestimmten Modulangebot teilnimmt.
 * **Attribute:**
   * `id` (`id`): Eindeutiger Primärschlüssel.
-  * `semsterPlan(.id)` (`fk_semester_plan_id`): Fremdschlüssel zum übergeordneten Semesterplan.
+  * `semesterPlan(.id)` (`fk_semester_plan_id`): Fremdschlüssel zum übergeordneten Semesterplan.
   * `moduleOffering(.id)` (`fk_module_offering_id`): Fremdschlüssel zum belegten Modulangebot.
   * Constraint:* Die Kombination aus (fk_semester_plan_id, fk_module_offering_id) ist einzigartig (`Unique`).
+* **Status (keine Spalte):** Wird aus den Prüfungsversuchen der Belegung errechnet (`EnrollmentStatusService`). **ENUM** `EnrollmentStatus`:
+  * `BELEGT`: noch kein Prüfungsversuch
+  * `BESTANDEN`: mindestens ein Versuch bestanden
+  * `NICHT_BESTANDEN`: nur nicht bestandene Versuche
+  * `OFFEN`: nur auf Modul-Ebene, wenn ein Modul gar keine Belegung hat (z. B. in der Voraussetzungsprüfung)
  
 
 **//TODO: mit Statistiken besprechen und in Datenbank anpassen**
