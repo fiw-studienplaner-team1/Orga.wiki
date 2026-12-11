@@ -10,9 +10,10 @@
 * Modulangebot: {[Modulangebot_ID: integer, Pruefungsform: String, FK_Modul_ID: integer, FK_Semester_ID: integer]},
 * Lehrendenzuordnung: {[FK_Modulangebot_ID: integer, FK_Lehrende_ID: integer]},
 * Voraussetzung: {[Voraussetzung_ID: integer, Art: string, Vorgänger_Modul_ID: integer, Nachfolger_Modul_ID: integer]},
+* ECTS_Voraussetzung: {[ECTS_Voraussetzung_ID: integer, Art: string, Mindest_ECTS: integer, FK_Modul_ID: integer]},
 * Semester: {[Semester_ID: integer, Typ: String, Jahr: integer, Beginn: Date, Ende: Date]},
 * Semesterplan: {[Plan_ID:integer, gewuenschte_ECTS: integer, gewuenschte_SWS: integer, FK_Benutzer_ID: integer, FK_Semester_ID: integer]},
-* Belegung: {[Belegung_ID: integer, Note: Numeric, Status: String, FK_Plan_ID: integer, FK_Modulangebot_ID: integer]},
+* Belegung: {[Belegung_ID: integer, Note: Numeric, FK_Plan_ID: integer, FK_Modulangebot_ID: integer]},
 * Pruefungsversuch: {[Versuch_ID: integer, Versuchsnummer: integer, FK_Belegung_ID: integer]}
 
 ```mermaid
@@ -101,6 +102,12 @@ erDiagram
         integer Vorgaenger_Modul_ID FK
         integer Nachfolger_Modul_ID FK
     }
+    ECTS_Voraussetzung {
+        integer ECTS_Voraussetzung_ID PK
+        string Art
+        integer Mindest_ECTS
+        integer FK_Modul_ID FK
+    }
     Semester {
         integer Semester_ID PK
         string Typ
@@ -118,7 +125,6 @@ erDiagram
     Belegung {
         integer Belegung_ID PK
         numeric Note
-        string Status
         integer FK_Plan_ID FK
         integer FK_Modulangebot_ID FK
     }
@@ -144,6 +150,7 @@ erDiagram
 
     Modul ||--o{ Voraussetzung : ist_Vorgaenger
     Modul ||--o{ Voraussetzung : ist_Nachfolger
+    Modul ||--o{ ECTS_Voraussetzung : setzt_voraus
 
     Studentin ||--o{ Semesterplan : erstellt
     Semester ||--o{ Semesterplan : gehoert_zu
@@ -240,6 +247,12 @@ erDiagram
         integer Vorgaenger_Modul_ID FK
         integer Nachfolger_Modul_ID FK
     }
+    ECTS_Voraussetzung {
+        integer ECTS_Voraussetzung_ID PK
+        string Art
+        integer Mindest_ECTS
+        integer FK_Modul_ID FK
+    }
     Semester {
         integer Semester_ID PK
         string Typ
@@ -257,7 +270,6 @@ erDiagram
     Belegung {
         integer Belegung_ID PK
         numeric Note
-        string Status
         integer FK_Plan_ID FK
         integer FK_Modulangebot_ID FK
     }
@@ -284,6 +296,7 @@ erDiagram
 
     Modul ||--o{ Voraussetzung : ist_Vorgaenger
     Modul ||--o{ Voraussetzung : ist_Nachfolger
+    Modul ||--o{ ECTS_Voraussetzung : setzt_voraus
 
     Studentin ||--o{ Semesterplan : erstellt
     Semester ||--o{ Semesterplan : gehoert_zu
@@ -299,5 +312,3 @@ erDiagram
 **Zu beachten:**
 - Mermaid kennt keine Vererbung, daher die 1:0..1-Beziehung.
 - Dass jemand nicht gleichzeitig Studentin und Lehrende ist (Exklusivität), lässt sich im ER-Diagramm nicht ausdrücken, das braucht eine Zusatzregel (z. B. Constraint oder Rollenprüfung).
-
-
