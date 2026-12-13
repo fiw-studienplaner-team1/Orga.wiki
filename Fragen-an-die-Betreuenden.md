@@ -1,5 +1,28 @@
 Hier sammeln wir alle Fragen von Sprint an die Betreuenden und ihre Antworten.
+##Sprint 4
+## 10.12.2026 – Lehrende, Admin-Rolle, Semesterprojekt
 
+Gefragt von: Anna (per E-Mail an Fr. Mihaljevic und Hr. Freiheit)
+Antwort von: Fr. Mihaljevic, 11.12.2026
+
+| # | Frage | Antwort |
+|---|---|---|
+| 1 | Dürfen wir die 3–4 betroffenen Lehrenden erst einmal selbst anlegen, statt eine Registrierung für Lehrende zu bauen? | Ja. Es reicht ein Admin-Zugang, z. B. über fiw@htw-berlin.de. Eine Registrierung für Profs ist **nicht gefordert**. |
+| 2 | Sollen Lehrende mit den Modulangeboten verknüpft werden (wer unterrichtet welches Modul pro Semester)? | Nein, nicht nötig. Die Zuordnung ändert sich ständig, und die Pflege wäre Arbeit, die nicht eingeplant ist. |
+| 3 | Wer ist Admin? Gehört die Modulpflege dazu? | Die Prof-Accounts sind gleichzeitig Admins. |
+| 4 | Ist es hilfreich zu sehen, wie viele Studierende das Semesterprojekt im 5. Semester planen bzw. belegen könnten? | Ja, sehr nützlich. |
+| – | UX-Test am 17.12. nach der Mittagspause (C546) | Fr. Mihaljevic ist nicht an der HTW. Evtl. kann Hr. Freiheit kommen. |
+
+### Was das für uns heißt
+- Keine Registrierung für Lehrende. Wir legen einen Admin-Account an (z. B. fiw@htw-berlin.de).
+- Rolle „Lehrende“ und Rolle „Admin“ fallen zusammen. Prof-Accounts = Admin-Accounts.
+- Keine Zuordnung Lehrende ↔ Modulangebot im Datenmodell.
+- Statistik „Wie viele planen das Semesterprojekt (5. Semester)?“ kommt ins Backlog.
+- UX-Test am 17.12.: bei Hr. Freiheit nachfragen.
+
+### Noch offen
+- Wie sehen Lehrende die Statistiken zu „ihren“ Modulen, wenn es keine Zuordnung gibt? (Nachfrage per E-Mail am 13.12.)
+- Inaktive Konten, Mailadressen nach Exmatrikulation, DSGVO, Soft-Delete: noch nicht gefragt.
 ## Sprint 2
 
 **Gefragt von:** Anna · **Antwort von:** Prof. Dr.-Ing. Jörn Freiheit · **Datum der Antwort:** 26.10.2026
