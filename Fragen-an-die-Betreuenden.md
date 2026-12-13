@@ -1,7 +1,6 @@
 Hier sammeln wir alle Fragen von Sprint an die Betreuenden und ihre Antworten.
 
-
-##Sprint 4 10.12.2026 – Lehrende, Admin-Rolle, Semesterprojekt
+## Sprint 4 10.12.2026 – Lehrende, Admin-Rolle, Semesterprojekt
 
 Gefragt von: Anna (per E-Mail an Fr. Mihaljevic und Hr. Freiheit)
 Antwort von: Fr. Mihaljevic, 11.12.2026
