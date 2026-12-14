@@ -134,6 +134,7 @@ Fachsemster/Studienbeginn?
   * `moduleForm` (`module_form`): Form der Lehrveranstaltung laut Studienplanübersicht der StuPO: `SL`, `PCÜ`, `PÜ`, `PS`, die Kombinationen `SL_PCÜ` und `SL_PÜ` (in der StuPO "SL/PCÜ" bzw. "SL/PÜ"), `PRAKTIKUM` (Fachpraktikum) und `BA` (Bachelorarbeit, Bachelorseminar und Abschlusskolloquium). Kann `null` sein, wenn die StuPO keine Form angibt (z. B. B35). **ENUM**
   * `cycle`(`cycle`): WISE, SOSE, SONST, Semester Rotation, mit Kommentar drin, dass ist des Turnus für Modul und Semester benutzt.  **ENUM**
   * `moduleDescription` (keine eigene Spalte): Modulbeschreibung, siehe `ModuleDescription`. Mit `@Embedded` eingebunden, die vier Felder liegen als eigene Spalten direkt in `modules`.
+  * `gradable` (`gradable`): Ob das Modul benotbar ist.
 
 **//TODO: Später sobald wir es brauchen:**
   * `validFrom` (`valid_from`): Gültigkeitsbeginn des Moduls in der StuPO.
