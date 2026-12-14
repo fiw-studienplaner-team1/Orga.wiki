@@ -1,5 +1,20 @@
 Hier sammeln wir alle Fragen von Sprint an die Betreuenden und ihre Antworten.
 
+## 13.12.2026 – Nachfrage: Statistiken ohne Zuordnung Lehrende ↔ Module
+
+Gefragt von: Anna (per E-Mail an Fr. Mihaljevic und Hr. Freiheit)
+Antwort von: Fr. Mihaljevic, 14.12.2026
+
+| Frage | Antwort |
+|---|---|
+| Wenn es keine Zuordnung zwischen Lehrenden und Modulen gibt: Wie finden Lehrende die Statistiken zu ihren eigenen Modulen? (Optionen: alle sehen alles und filtern selbst / Name der Lehrperson als Text am Modulangebot / andere Lösung) | Ein Filter nach eigenen Modulen ist **nicht nötig**. Die statistischen Auswertungen dürfen für das ganze Lehrenden-Team sichtbar sein, da sich die Lehrenden intern ohnehin austauschen. |
+
+### Was das für uns heißt
+- Alle Prof-/Admin-Accounts sehen die Statistiken zu **allen** Modulen.
+- Kein Filter „Meine Module“ und kein Feld für den Namen der Lehrperson am Modulangebot.
+- Damit ist auch die Frage aus dem Protokoll vom 10.12. geklärt: Lehrende werden nicht mit den Modulangeboten verknüpft.
+
+
 ## Sprint 4 10.12.2026 – Lehrende, Admin-Rolle, Semesterprojekt
 
 Gefragt von: Anna (per E-Mail an Fr. Mihaljevic und Hr. Freiheit)
@@ -13,17 +28,7 @@ Antwort von: Fr. Mihaljevic, 11.12.2026
 | 4 | Ist es hilfreich zu sehen, wie viele Studierende das Semesterprojekt im 5. Semester planen bzw. belegen könnten? | Ja, sehr nützlich. |
 | – | UX-Test am 17.12. nach der Mittagspause (C546) | Fr. Mihaljevic ist nicht an der HTW. Evtl. kann Hr. Freiheit kommen. |
 
-### Was das für uns heißt
-- Keine Registrierung für Lehrende. Wir legen einen Admin-Account an (z. B. fiw@htw-berlin.de).
-- Rolle „Lehrende“ und Rolle „Admin“ fallen zusammen. Prof-Accounts = Admin-Accounts.
-- Keine Zuordnung Lehrende ↔ Modulangebot im Datenmodell.
-- Statistik „Wie viele planen das Semesterprojekt (5. Semester)?“ kommt ins Backlog.
-- UX-Test am 17.12.: bei Hr. Freiheit nachfragen.
 
-### Noch offen
-- Wie sehen Lehrende die Statistiken zu „ihren“ Modulen, wenn es keine Zuordnung gibt? (Nachfrage per E-Mail am 13.12.)
-- Inaktive Konten, Mailadressen nach Exmatrikulation, DSGVO, Soft-Delete: noch nicht gefragt.
-## Sprint 2
 
 **Gefragt von:** Anna · **Antwort von:** Prof. Dr.-Ing. Jörn Freiheit · **Datum der Antwort:** 26.10.2026
 
