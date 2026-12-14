@@ -109,7 +109,7 @@
   - [[Git‐Katalog]]
   - [[GitHub Actions: Checks]]
 - [Janina](Notizen-–-Janina)
-  - [[Anonymisierungskonzept für Statistiken (k-Anonymität)]]
+  - [[Anonymisierungskonzept für Statistiken (k‐Anonymität)]]
 - [Jesse](Notizen-–-Jesse)
 - [Kassandra](Notizen-–-Kassandra)
 - [Lucija](Notizen-–-Lucija)
