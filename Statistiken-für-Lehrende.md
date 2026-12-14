@@ -4,7 +4,7 @@
 
 ## Grundlage
  
-Am 15.10.2026 fand ein "Kundeninterview" mit den Profs statt, in dem die Anforderungen an die Statistiken sowie Bedarfe und Wünsche seitens der Profs formuliert wurden (siehe [Ergebnisse des Kundeninterviews](https://github.com/fiw-studienplaner-team1/Orga/wiki/Kundeninterview)).
+Am 15.10.2026 fand ein "Kundeninterview" mit den Profs statt, in dem die Anforderungen an die Statistiken sowie Bedarfe und Wünsche seitens der Profs formuliert wurden (siehe Ergebnisse des [[Kundeninterview]]s).
  
 
 | Statistik-Wunsch | Rohdaten vorhanden? |
@@ -52,7 +52,7 @@ Offen: ob B65 (Kolloquium, NV 177 LP inkl. Bachelorarbeit) als zweite Bedingung 
  
 ### Anonymisierungskonzept (k-Anonymität)
  
-Noch nicht im Code vorhanden. Grundkonzept (ausführlich im separaten Wiki-Dokument [Anonymisierungskonzept für Statistiken (k‐Anonymität)]):
+Noch nicht im Code vorhanden. Grundkonzept (ausführlich im separaten Wiki-Dokument [[Anonymisierungskonzept für Statistiken (k‐Anonymität)]]):
  
 ```
 AnonymizationConfig
