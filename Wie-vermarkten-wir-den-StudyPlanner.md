@@ -1,1 +1,1 @@
-..
+- Einmal pro Semester kann man den ausgefüllten Studienplaner vorzeigen und bekommt dann ein Goodie, zB FIW-Socken
