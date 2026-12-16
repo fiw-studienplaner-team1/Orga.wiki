@@ -315,4 +315,4 @@ erDiagram
 
 **ER Diagramm** Stand 16.12
 
-<img width="140" height="150" alt="studienplaner_er_diagramm_chen" src="https://github.com/user-attachments/assets/be1049c9-266c-44dd-9e64-e51fee835d3a" />
+<img width="1236" height="1370" alt="image" src="https://github.com/user-attachments/assets/2ab180e1-fc7b-480f-a161-a3cdfd7922e4" />
