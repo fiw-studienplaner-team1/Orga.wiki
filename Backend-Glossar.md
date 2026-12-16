@@ -14,8 +14,8 @@
     - [`User` (Klasse) / `users` (Tabelle)](#user-klasse--users-tabelle)
     - [`Student` (Klasse) / `students` (Tabelle)](#student-klasse--students-tabelle)
     - [`Lecturer` (Klasse) / `lecturers` (Tabelle)](#lecturer-klasse--lecturers-tabelle)
-    - [`Role` (Klasse) / `roles` (Tabelle)](#role-klasse--roles-tabelle)
-    - [`UserAssignment` (Klasse) / `user_roles` (Tabelle)](#userassignment-klasse--user_roles-tabelle)
+    - [`Role` (Enum) / keine eigene Tabelle](#role-enum--keine-eigene-tabelle)
+    - [`user_roles` (Tabelle)](#user_roles-tabelle)
 - [2. Ordnungen & Strukturen (Regulations)](#2-ordnungen--strukturen-regulations)
     - [`StudyProgram` (Klasse) / `study_programs` (Tabelle)](#studyprogram-klasse--study_programs-tabelle)
     - [`StudyRegulation` (Klasse) / `study_regulations` (Tabelle)](#studyregulation-klasse--study_regulations-tabelle)
@@ -70,18 +70,25 @@ Fachsemster/Studienbeginn?
   * `officeHours` (`office_hours`): Sprechzeiten der lehrenden Person.
   * `officeLocation` (`office_location`): Raum/Ort der Sprechstunde (z. B. "WH C543").
 
-#### `Role` (Klasse) / `roles` (Tabelle)
-* **Bedeutung:** Definiert die Berechtigungsstufen im System (z. B. "Student", "Lecturer", "Admin").
-* **Attribute:**
-  * `id` (`role_id`): Eindeutige ID der Rolle.
-  * `name` (`name`): Name der Rolle (z. B. "ROLE_ADMIN").
+#### `Role` (Enum) / keine eigene Tabelle
+* **Bedeutung:** Die Rollen im System. Feste Werte, deshalb ein Enum und keine Entity (wie `Cycle` und `StudyMode`).
+* **Werte:** `STUDENT`, `LECTURER`, `ADMIN`
+* **Warum ein Enum?**
+  * Die Rollen stehen fest und haben keine eigenen Daten.
+  * Eine neue Rolle braucht sowieso neuen Code (Menüpunkte, Startseite, Zugriffsregeln).
+  * Eine Tabelle weniger, und Rollen müssen nicht erst aus der Datenbank geladen werden.
+* **Was trotzdem geht:**
+  * Ein Konto kann mehrere Rollen haben.
+  * Admins können Konten Rollen zuweisen, aber keine neuen Rollen anlegen.
+  * Statistiken lassen sich nach Rolle filtern (z. B. alle Konten mit `STUDENT` oder nur Konten, die ausschließlich diese Rolle haben). Welche Regel gilt, klären wir in der Statistik-Story.
+* **Wann wäre eine Entity besser?** Wenn Admins selbst neue Rollen anlegen sollen oder Rollen eigene Daten bekommen, z. B. einzeln einstellbare Berechtigungen.
 
-#### `UserAssignment` (Klasse) / `user_roles` (Tabelle)
-* **Bedeutung:** Verknüpfungstabelle (Zuweisung), um Benutzern ihre Rollen zuzuordnen (`m:n`).
-* **Attribute:**
-  * `roleId` (`role_id`): Fremdschlüssel auf die Rolle.
-  * `userId` (`user_id`): Fremdschlüssel auf den Benutzer.
-  * `assignedAt` (`assigned_at`): Datum, an dem die Rolle vergeben wurde.
+#### `user_roles` (Tabelle)
+* **Bedeutung:** Ordnet Konten ihre Rollen zu. Ein Konto kann mehrere Rollen haben.
+* **Spalten:**
+  * `fk_user_id`: Fremdschlüssel auf den User.
+  * `role`: Die Rolle als Enum-Wert (`STUDENT`, `LECTURER`, `ADMIN`).
+* *Constraint:* Die Kombination aus `fk_user_id` und `role` ist einzigartig (`Unique`).
 
 ---
 
