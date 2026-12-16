@@ -15,7 +15,7 @@
     - [`Student` (Klasse) / `students` (Tabelle)](#student-klasse--students-tabelle)
     - [`Lecturer` (Klasse) / `lecturers` (Tabelle)](#lecturer-klasse--lecturers-tabelle)
     - [`Role` (Enum) / keine eigene Tabelle](#role-enum--keine-eigene-tabelle)
-    - [`user_roles` (Tabelle)](#user_roles-tabelle)
+    - [`UserRole` (Entity) / `user_roles` (Tabelle)](#userrole-entity--user_roles-tabelle)
 - [2. Ordnungen & Strukturen (Regulations)](#2-ordnungen--strukturen-regulations)
     - [`StudyProgram` (Klasse) / `study_programs` (Tabelle)](#studyprogram-klasse--study_programs-tabelle)
     - [`StudyRegulation` (Klasse) / `study_regulations` (Tabelle)](#studyregulation-klasse--study_regulations-tabelle)
@@ -83,11 +83,12 @@ Fachsemster/Studienbeginn?
   * Statistiken lassen sich nach Rolle filtern (z. B. alle Konten mit `STUDENT` oder nur Konten, die ausschließlich diese Rolle haben). Welche Regel gilt, klären wir in der Statistik-Story.
 * **Wann wäre eine Entity besser?** Wenn Admins selbst neue Rollen anlegen sollen oder Rollen eigene Daten bekommen, z. B. einzeln einstellbare Berechtigungen.
 
-#### `user_roles` (Tabelle)
-* **Bedeutung:** Ordnet Konten ihre Rollen zu. Ein Konto kann mehrere Rollen haben.
-* **Spalten:**
-  * `fk_user_id`: Fremdschlüssel auf den User.
-  * `role`: Die Rolle als Enum-Wert (`STUDENT`, `LECTURER`, `ADMIN`).
+#### `UserRole` (Entity) / `user_roles` (Tabelle)
+* **Bedeutung:** Welches Konto welche Rolle seit wann hat. Ein Konto kann mehrere Rollen haben. Welche Rollen es gibt, legt das Enum `Role` fest.
+* **Attribute:**
+  * `user(.id)` (`fk_user_id`): Fremdschlüssel auf den User.
+  * `role` (`role`): Die Rolle als Enum-Wert (`STUDENT`, `LECTURER`, `ADMIN`).
+  * `assignedAt` (`assigned_at`): Seit wann das Konto die Rolle hat.
 * *Constraint:* Die Kombination aus `fk_user_id` und `role` ist einzigartig (`Unique`).
 
 ---
