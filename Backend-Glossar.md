@@ -13,7 +13,7 @@
 - [1. Benutzerverwaltung & Rollen (User Management)](#1-benutzerverwaltung--rollen-user-management)
     - [`User` (Klasse) / `users` (Tabelle)](#user-klasse--users-tabelle)
     - [`Student` (Klasse) / `students` (Tabelle)](#student-klasse--students-tabelle)
-    - [`Teacher` (Klasse) / `teachers` (Tabelle)](#teacher-klasse--teachers-tabelle)
+    - [`Lecturer` (Klasse) / `lecturers` (Tabelle)](#lecturer-klasse--lecturers-tabelle)
     - [`Role` (Klasse) / `roles` (Tabelle)](#role-klasse--roles-tabelle)
     - [`UserAssignment` (Klasse) / `user_roles` (Tabelle)](#userassignment-klasse--user_roles-tabelle)
 - [2. Ordnungen & Strukturen (Regulations)](#2-ordnungen--strukturen-regulations)
@@ -27,7 +27,7 @@
 - [4. Durchführung & Semesterplanung (Execution & Planning)](#4-durchführung--semesterplanung-execution--planning)
     - [`Semester` (Klasse) / `semesters` (Tabelle)](#semester-klasse--semester-tabelle)
     - [`ModuleOffering` (Klasse) / `module_offerings` (Tabelle)](#moduleoffering-klasse--module_offerings-tabelle)
-    - [`TeacherAssignment` (Klasse) / `offering_teachers` (Tabelle)](#teacherassignment-klasse--offering_teachers-tabelle)
+    - [`LecturerAssignment` (Klasse) / `offering_lecturers` (Tabelle)](#lecturerassignment-klasse--offering_lecturers-tabelle)
     - [`SemesterPlan` (Klasse) / `semester_plans` (Tabelle)](#semesterplan-klasse--semester_plans-tabelle)
     - [`Enrollment` (Klasse) / `enrollments` (Tabelle)](#enrollment-klasse--enrollments-tabelle)
     - [`ExamAttempt` (Klasse) / `exam_attempts` (Tabelle)](#examattempt-klasse--exam_attempts-tabelle)
@@ -61,7 +61,7 @@
 //TODO: 
 Fachsemster/Studienbeginn?
 
-#### `Teacher` (Klasse) / `teachers` (Tabelle)
+#### `Lecturer` (Klasse) / `lecturers` (Tabelle)
 * **Bedeutung:** Erweitert den `User` um spezifische Daten für das Lehrpersonal. Steht in einer `1:0..1` Beziehung zu `User`.
 * **Attribute:**
   * `id` (`user_id`): Primärschlüssel und gleichzeitig Fremdschlüssel auf `User`.
@@ -71,7 +71,7 @@ Fachsemster/Studienbeginn?
   * `officeLocation` (`office_location`): Raum/Ort der Sprechstunde (z. B. "WH C543").
 
 #### `Role` (Klasse) / `roles` (Tabelle)
-* **Bedeutung:** Definiert die Berechtigungsstufen im System (z. B. "Student", "Teacher", "Admin").
+* **Bedeutung:** Definiert die Berechtigungsstufen im System (z. B. "Student", "Lecturer", "Admin").
 * **Attribute:**
   * `id` (`role_id`): Eindeutige ID der Rolle.
   * `name` (`name`): Name der Rolle (z. B. "ROLE_ADMIN").
@@ -194,12 +194,11 @@ Fachsemster/Studienbeginn?
   * `semester(.id)` (`fk_semester_id`): Fremdschlüssel auf das Semester, in dem es stattfindet.
   * *Constraint:* Die Kombination aus `fk_module_id` und `fk_semester_id` ist einzigartig (`Unique`).
 
-**//TODO: noch besprechen!!** ehe Lecturer nehmen 
-#### `TeacherAssignment` (Klasse) / `offering_teachers` (Tabelle)
+#### `LecturerAssignment` (Klasse) / `offering_lecturers` (Tabelle)
 * **Bedeutung:** Die Lehrendenzuordnung. Verknüpft ein konkretes Modulangebot mit den Lehrenden, die es in dem Semester unterrichten.
 * **Attribute:**
   * `moduleOffering(.id)` (`module_offering_id`): Fremdschlüssel auf das Modulangebot.
-  * `teacherId` (`teacher_id`): Fremdschlüssel auf die lehrende Person.
+  * `lecturerId` (`lecturer_id`): Fremdschlüssel auf die lehrende Person.
 
 
 #### `SemesterPlan` (Klasse) / `semester_plans` (Tabelle)
