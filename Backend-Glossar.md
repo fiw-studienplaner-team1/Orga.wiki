@@ -1,6 +1,6 @@
 # Code Naming Conventions, Dictionary & Meanings
 
->Stand 17.11.2026
+>Stand 17.12.2026
 
 🚨 **MÜSSEN WIR FESTLEGEN**: Diese Datei ist die **Single Source of Truth** für alle Benennungen im Quellcode und der Datenbank. Sie stellt sicher, dass das Team in Fachgesprächen, im Java-Code, in der REST-API und in der Datenbank exakt dieselben Begriffe verwendet.
 
@@ -25,7 +25,7 @@
     - [`Prerequisite` (Klasse) / `prerequisites` (Tabelle)](#prerequisite-klasse--prerequisites-tabelle)
     - [`EctsPrerequisite` (Klasse) / `module_ects_prerequisites` (Tabelle)](#ectsprerequisite-klasse--module_ects_prerequisites-tabelle)
 - [4. Durchführung & Semesterplanung (Execution & Planning)](#4-durchführung--semesterplanung-execution--planning)
-    - [`Semester` (Klasse) / `semesters` (Tabelle)](#semester-klasse--semester-tabelle)
+    - [`Semester` (Klasse) / `semesters` (Tabelle)](#semester-klasse--semesters-tabelle)
     - [`ModuleOffering` (Klasse) / `module_offerings` (Tabelle)](#moduleoffering-klasse--module_offerings-tabelle)
     - [`LecturerAssignment` (Klasse) / `offering_lecturers` (Tabelle)](#lecturerassignment-klasse--offering_lecturers-tabelle)
     - [`SemesterPlan` (Klasse) / `semester_plans` (Tabelle)](#semesterplan-klasse--semester_plans-tabelle)
@@ -48,6 +48,7 @@
   * `createdAt` (`created_at`): Zeitstempel der Registrierung.
   * `archivedAt` (`archived_at`): Datum der Archivierung (Soft-Delete, falls der Account inaktiv ist).
   * `lastLogin` (`last_login`): Zeitstempel des letzten erfolgreichen Logins.
+  * `userRoles` (keine eigene Spalte): Die Rollen des Kontos, mindestens eine. Siehe `UserRole`.
 
 #### `Student` (Klasse) / `students` (Tabelle)
 * **Bedeutung:** Erweitert den `User` um spezifische Daten für Studierende. Steht in einer `1:0..1` Beziehung zu `User`.
@@ -56,15 +57,16 @@
   * `studyMode` (`study_mode`): Studienform (z. B. "Vollzeit" / "Teilzeit").
   * `matriculationNumber` (`matriculation_number`): Die eindeutige Matrikelnummer.
   * `matriculationSemester` (`matriculation_semester`): Das immatrikulationssemester.
-  * `regulationVersionId` (`fk_regulation_version_id`): Fremdschlüssel auf die Studienordnung (`StuPO`), nach der studiert wird.
+  * `regulationVersion(.id)` (`fk_regulation_version_id`): Fremdschlüssel auf die Studienordnung (`StuPO`), nach der studiert wird.
 
 //TODO: 
 Fachsemster/Studienbeginn?
 
 #### `Lecturer` (Klasse) / `lecturers` (Tabelle)
 * **Bedeutung:** Erweitert den `User` um spezifische Daten für das Lehrpersonal. Steht in einer `1:0..1` Beziehung zu `User`.
+* **Stand:** Noch nicht umgesetzt, kommt mit dem Profil für Lehrende (#124, #231). Bis dahin gibt es nur die Rolle `LECTURER`.
 * **Attribute:**
-  * `id` (`user_id`): Primärschlüssel und gleichzeitig Fremdschlüssel auf `User`.
+  * `id` (`fk_user_id`): Primärschlüssel und gleichzeitig Fremdschlüssel auf `User`.
   * `lastName` (`last_name`): Der Nachname der lehrenden Person.
   * `title` (`title`): Akademischer Titel (z. B. "Prof. Dr.").
   * `officeHours` (`office_hours`): Sprechzeiten der lehrenden Person.
@@ -79,13 +81,14 @@ Fachsemster/Studienbeginn?
   * Eine Tabelle weniger, und Rollen müssen nicht erst aus der Datenbank geladen werden.
 * **Was trotzdem geht:**
   * Ein Konto kann mehrere Rollen haben.
-  * Admins können Konten Rollen zuweisen, aber keine neuen Rollen anlegen.
+  * Admins können Konten später Rollen zuweisen (#118), aber keine neuen Rollen anlegen.
   * Statistiken lassen sich nach Rolle filtern (z. B. alle Konten mit `STUDENT` oder nur Konten, die ausschließlich diese Rolle haben). Welche Regel gilt, klären wir in der Statistik-Story.
 * **Wann wäre eine Entity besser?** Wenn Admins selbst neue Rollen anlegen sollen oder Rollen eigene Daten bekommen, z. B. einzeln einstellbare Berechtigungen.
 
 #### `UserRole` (Entity) / `user_roles` (Tabelle)
 * **Bedeutung:** Welches Konto welche Rolle seit wann hat. Ein Konto kann mehrere Rollen haben. Welche Rollen es gibt, legt das Enum `Role` fest.
 * **Attribute:**
+  * `id` (`id`): Eindeutiger Primärschlüssel.
   * `user(.id)` (`fk_user_id`): Fremdschlüssel auf den User.
   * `role` (`role`): Die Rolle als Enum-Wert (`STUDENT`, `LECTURER`, `ADMIN`).
   * `assignedAt` (`assigned_at`): Seit wann das Konto die Rolle hat.
@@ -210,7 +213,7 @@ Fachsemster/Studienbeginn?
 
 
 #### `SemesterPlan` (Klasse) / `semester_plans` (Tabelle)
-* **Bedeutung:** Der persönliche Semesterplan einer Studentin. Hier plant sie, wie viele ECTS/SWS sie in einem bestimmten Semester belegen möchte.
+* **Bedeutung:** Der persönliche Semesterplan eines Users. Alle Rollen können planen. Hier plant der User, wie viele ECTS/SWS er in einem bestimmten Semester belegen möchte.
 * **Attribute:**
   * `id` (`id`): Eindeutiger Primärschlüssel.
   * `targetEcts` (`target_ects`): Die gewünschte/geplante ECTS-Anzahl für dieses Semester, kann null sein (im FE kann ein Default Wert sein)
