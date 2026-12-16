@@ -312,3 +312,7 @@ erDiagram
 **Zu beachten:**
 - Mermaid kennt keine Vererbung, daher die 1:0..1-Beziehung.
 - Dass jemand nicht gleichzeitig Studentin und Lehrende ist (Exklusivität), lässt sich im ER-Diagramm nicht ausdrücken, das braucht eine Zusatzregel (z. B. Constraint oder Rollenprüfung).
+
+**ER Diagramm** Stand 16.12
+
+<img width="140" height="150" alt="studienplaner_er_diagramm_chen" src="https://github.com/user-attachments/assets/be1049c9-266c-44dd-9e64-e51fee835d3a" />
