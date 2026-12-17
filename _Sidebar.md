@@ -52,6 +52,9 @@
 - [[UX Testen: Anleitung|Anleitung: PrototypTest mit Thinking Aloud]]
   - [[Protokollbogen]]
   - [[Auswertung im Team]]
+- Statsitiken
+  - [[Anonymisierungskonzept für Statistiken (k‐Anonymität)]]
+  - [[Statistiken für Lehrende]]
 
 
 
@@ -110,8 +113,6 @@
   - [[Git‐Katalog]]
   - [[GitHub Actions: Checks]]
 - [Janina](Notizen-–-Janina)
-  - [[Anonymisierungskonzept für Statistiken (k‐Anonymität)]]
-  - [[Statistiken für Lehrende]]
 - [Jesse](Notizen-–-Jesse)
 - [Kassandra](Notizen-–-Kassandra)
 - [Lucija](Notizen-–-Lucija)
