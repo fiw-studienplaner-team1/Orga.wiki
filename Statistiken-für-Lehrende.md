@@ -62,7 +62,7 @@ AnonymizationConfig
 - validFrom / validTo (Historisierung, analog StudyRegulation)
 ```
  
-Jede Statistik-Abfrage liefert nur bei Gruppengröße >= `minGroupSize` einen Wert zurück; darunter ein standardisiertes "nicht genug Daten"-Ergebnis, nie einen Näherungswert. Zusatzregeln (Differencing-Schutz, komplementäre Sperrung, Rundung auf Zählwerte, Ausnahme bei Gruppengröße 0) siehe Wiki-Dokument.
+Jede Statistik-Abfrage liefert nur bei Gruppengröße >= `minGroupSize` einen Wert zurück; darunter ein standardisiertes "nicht genug Daten"-Ergebnis, nie einen Näherungswert. Zusatzregeln (Differencing-Schutz, komplementäre Sperrung, Ausnahme bei Gruppengröße 0) siehe Wiki-Dokument.
  
 **Offene Fragen, die das Team vor der Umsetzung klären sollte:**
  
