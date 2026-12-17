@@ -1,10 +1,11 @@
 # Statistik-Konzept für Lehrende
  
-> Stand: 14.12.2026 · Grundlage: Kundeninterview 15.10.2026 + Projektbeschreibung
+> Stand: 17.12.2026 · Autorin: Janina · Grundlage: Kundeninterview 15.10.2026 + Projektbeschreibung
 
 ## Grundlage
  
 Am 15.10.2026 fand ein "Kundeninterview" mit den Profs statt, in dem die Anforderungen an die Statistiken sowie Bedarfe und Wünsche seitens der Profs formuliert wurden (siehe Ergebnisse des [[Kundeninterview]]s).
+Am 17.12.2026 hat ein weiterer Austausch mit Prof. Freiheit stattgefunden, in dem zum einen das Anonymisierungskonzept, als auch die mögliche Darstellung der Statistiken besprochen wurden.
  
 
 | Statistik-Wunsch | Rohdaten vorhanden? |
@@ -57,7 +58,7 @@ Noch nicht im Code vorhanden. Grundkonzept (ausführlich im separaten Wiki-Dokum
 ```
 AnonymizationConfig
 - id
-- minGroupSize (Integer, Default-Vorschlag: 5)
+- minGroupSize (Integer, Default-Vorschlag: 3)
 - validFrom / validTo (Historisierung, analog StudyRegulation)
 ```
  
