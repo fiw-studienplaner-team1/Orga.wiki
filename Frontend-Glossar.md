@@ -82,7 +82,7 @@ Dieses Glossar zeigt, wie Fachbegriffe im Angular-Code heißen und welchem Backe
 **Ziel:** Gleiche Sache = gleicher Name, vom Datenbankfeld bis zum Template.
 Angular-Grundbegriffe (Signal, Service, Route …) stehen in [Frontend-Fachbegriffe](Frontend-Fachbegriffe).
 
->>Stand 3.12.2026 NOCH nicht DONE, es fehlen noch Teile, da noch nicht entwickelt
+>>Stand 17.12.2026 NOCH nicht DONE, es fehlen noch Teile, da noch nicht entwickelt
 
 **Legende:** ✅ wie im Backend · *nur FE* = kein Backend-Gegenstück
 
@@ -175,6 +175,15 @@ Eine Kante = „Modul A ist Voraussetzung für Modul B“.
 | `successorModuleId` / `successorModuleNumber` | `number` / `string` | ✅ Nachfolger |
 | `prerequisiteMode` | `PrerequisiteMode` | ✅ notwendig oder empfohlen |
 
+### `User` (`user.ts`), Backend: `UserResponseDTO`
+
+Das angemeldete Konto, aus `GET /users/me`.
+
+| Feld | Typ | Bedeutung |
+|---|---|---|
+| `username` | `string` | ✅ Anzeigename |
+| `roles` | `Role[]` | ✅ Rollen des Kontos, mindestens eine |
+
 ### Nur im Frontend
 
 | Name | Wo | Bedeutung |
@@ -199,6 +208,7 @@ In der Komponente wird sie als `readonly` Feld in `camelCase` eingebunden (`CYCL
 | `ModuleForm` | `SL` → Seminaristischer Lehrvortrag · `PCÜ` → PC-Übung · `PÜ` → Praktische Übung · `PS` → Projekt(-Seminar) · `SL_PCÜ` → Seminaristischer Lehrvortrag und PC-Übung · `SL_PÜ` → Seminaristischer Lehrvortrag und Praktische Übung · `PRAKTIKUM` → Praktikum · `BA` → Bachelorarbeit | `MODULE_FORM_LABEL` |
 | `PrerequisiteMode` | `NOTWENDIG` · `EMPFOHLEN` | – |
 | `SemesterPlanType` *(nur FE)* | `REGULAER` → Regulär · `URLAUB` → Urlaubssemester · `AUSLAND` → Auslandssemester | `SEMESTER_PLAN_TYPE_LABEL` |
+| `Role` | `STUDENT` → Studentin · `LECTURER` → Lehrende · `ADMIN` → Admin | `ROLE_LABEL` |
 
 ---
 
@@ -208,12 +218,22 @@ In der Komponente wird sie als `readonly` Feld in `camelCase` eingebunden (`CYCL
 
 | Klasse | Ordner | Selector | Route | Bedeutung |
 |---|---|---|---|---|
-| `App` | `app.ts` | `app-root` | – | Wurzel: Navbar + `<router-outlet>` |
-| `ModuleList` | `module-list/` | `app-module-list` | `/module` (Start) | Modulkatalog: Liste aller Module |
+| `App` | `app.ts` | `app-root` | – | Wurzel: nur `<router-outlet>` |
+| `AppLayout` | `app-layout/` | `app-layout` | – | Rahmen aller Seiten nach der Anmeldung: Navbar, Header, Inhalt. Zeigt eine Meldung, wenn die Rollen nicht geladen werden können |
+| `ModuleList` | `module-list/` | `app-module-list` | `/module` | Modulkatalog: Liste aller Module |
 | `ModuleDetail` | `module-detail/` | `app-module-detail` | `/module/:id` und `/module/:id/:slug` | ein Modul mit Beschreibung, Workload und Voraussetzungen |
 | `ModulePlanner` | `module-planner/` | `app-module-planner` | `/module-planner` | Modulplan: Semesterkacheln, Einplanen per Drag & Drop, Verschieben, Entfernen |
+| `Dashboard` | `dashboard/` | `app-dashboard` | `/home` | „Übersicht“, Startseite für Studentinnen |
+| `Statistics` | `statistics/` | `app-statistics` | `/statistics` | „Statistiken“, Startseite für Lehrende, Inhalt folgt |
+| `ManageModules` | `manage-modules/` | `app-manage-modules` | `/manage-modules` | „Module verwalten“, Startseite für Admins, Inhalt folgt |
+| `Profile` | `profile/` | `app-profile` | `/profile` | „Mein Profil“, eine Seite für alle Rollen |
+| `UserInfo` | `profile/user-info/` | `app-user-info` | – · `input` `user` | Name und Rollen, sehen alle |
+| `StudentProfile` | `profile/student-profile/` | `app-student-profile` | – | Abschnitt für Studentinnen, Inhalt folgt |
+| `LecturerProfile` | `profile/lecturer-profile/` | `app-lecturer-profile` | – | Abschnitt für Lehrende, Inhalt folgt |
+| `NoAccess` | `no-access/` | `app-no-access` | `/no-access` | „Kein Zugriff“, wenn die passende Rolle fehlt |
 | `NotFound` | `not-found/` | `app-not-found` | `**` | Seite für unbekannte URLs |
-| `Navbar` | `navbar/` | `app-navbar` | – | „Alle Module“ / „Modulplaner“ |
+| `Navbar` | `shared/navbar/` | `app-navbar` | – | Navigation mit den Abschnitten „Studium“, „Lehre“, „Verwaltung“ je nach Rolle. Menüpunkte stehen in `menu-sections.ts` |
+| `Header` | `shared/header/` | `app-header` | – | Kopfzeile mit Link zu „Mein Profil“ und „Abmelden“ |
 | `ModulePrerequisites` | `module-detail/module-prerequisites/` | `app-module-prerequisites` | – · `input` `moduleId` | Graph mit Vorgängern und Nachfolgern |
 | `EnrollButton` | `shared/enroll-button/` | `app-enroll-button` | – · `input` `module`, `semesterPlans`, `showPlannerLink` · `output` `enrolled` | Modul in ein Semester einplanen |
 | `BackButton` | `shared/back-button/` | `app-back-button` | – · `input` `fallbackUrl` | zurück zur vorigen Seite |
@@ -240,6 +260,19 @@ Alle Services mit `@Service()`. Die Backend-Adresse kommt aus `API_URL` (`servic
 | `ModulePrerequisitesApi` | `getAllPrerequisites()` | `GET /prerequisites` | alle Voraussetzungs-Kanten |
 | `SemesterPlanTypeStorage` | `getSemesterPlanType(planId)` / `setSemesterPlanType(planId, type)` | – (localStorage) | Art des Semesters, vorläufig nur im Browser |
 | `ConfirmService` | `confirm(data)` | – | öffnet `ConfirmDialog`, liefert `true`/`false` |
+| `UserApi` (`user-api.ts`) | `getCurrentUser()` | `GET /users/me` | Name und Rollen des angemeldeten Kontos |
+| `CurrentUser` (`auth/current-user.ts`) | `load()` / `loadIfNeeded()` | – (über `UserApi`) | Konto laden / nur laden, wenn noch nicht geschehen |
+| | `whenLoaded()` | – | meldet sich, sobald das Laden fertig ist, für Guards |
+| | `clear()` | – | Konto beim Abmelden vergessen |
+
+**Guards** (`services/auth/`) entscheiden, ob eine Seite geöffnet wird:
+
+| Guard | Bedeutung |
+|---|---|
+| `authGuard` | nur mit Anmeldung, sonst zu `/login` |
+| `guestGuard` | `/login` nur ohne Anmeldung, sonst zur Startseite |
+| `startPageGuard` | leitet von `/` zur Startseite der Rolle: Studentin → Übersicht, Lehrende → Statistiken, Admin → Module verwalten |
+| `roleGuard(...)` | nur mit einer der angegebenen Rollen, sonst zu `/no-access` |
 
 ---
 
@@ -257,12 +290,13 @@ Alle Services mit `@Service()`. Die Backend-Adresse kommt aus `API_URL` (`servic
 | `filteredModules` | `Module[]` | Katalog gefiltert nach Suchbegriff | Planer |
 | `typeLabel`, `cycleLabel`, `cycleShortLabel`, `formLabel` | Label-Konstante | Anzeige-Texte fürs Template | Übersicht, Detail, Planer |
 | `currentSemesterLabel` | `string` | Label des aktuellen Semesters, zum Hervorheben | Planer |
+| `user` | `User \| null` | das angemeldete Konto, `null` = nicht angemeldet oder noch nicht geladen | `CurrentUser`, Profil |
 
 ---
 
 ## 6. Noch nicht im Frontend
 
-Aus dem Backend-Glossar gibt es im Frontend noch kein Gegenstück für: `User`, `Student`, `Teacher`, `Role`, `UserAssignment`, `StudyProgram`, `StudyRegulation`, `FrameworkRegulation`, `Semester` (nur `semesterId` + `semesterLabel`), `TeacherAssignment`, `ExamAttempt` sowie `SemesterPlan.targetEcts` / `targetWeeklyHours`.
+Aus dem Backend-Glossar gibt es im Frontend noch kein Gegenstück für: `Student`, `Lecturer`, `UserRole` (das Frontend bekommt nur die Rollen, nicht die Zuordnung), `StudyProgram`, `StudyRegulation`, `FrameworkRegulation`, `Semester` (nur `semesterId` + `semesterLabel`), `LecturerAssignment`, `ExamAttempt` sowie `SemesterPlan.targetEcts` / `targetWeeklyHours`.
 `ModuleOffering` kommt bewusst nie ins Frontend.
 Neue Interfaces bekommen den Namen der Backend-Klasse und die Felder des JSON.
 
