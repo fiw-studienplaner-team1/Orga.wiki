@@ -10,8 +10,8 @@ Diese Regeln gelten für **jeden** Statistik-Endpunkt der Anwendung, unabhängig
  
 Jede Auswertung bezieht sich auf eine Gruppe von Studierenden. Eine Auswertung wird nur ausgeliefert, wenn die Gruppengröße **mindestens `k` Personen** umfasst.
  
-- **Default:** `k = 5`
-- Konfigurierbar über die Entität `AnonymizationConfig` (siehe Statistik-Konzept-Dokument), nicht als feste Konstante im Code – damit der Wert ohne Deployment angepasst werden kann, falls sich in den Sprints zeigt, dass z. B. `k = 3` nötig ist, um überhaupt Statistiken zu erhalten.
+- **Default:** `k = 3`
+- Konfigurierbar über die Entität `AnonymizationConfig` (siehe Statistik-Konzept-Dokument), nicht als feste Konstante im Code – damit der Wert ohne Deployment angepasst werden kann, falls sich in den Sprints zeigt, dass z. B. doch `k = 5` nötig ist.
 - **Ausnahme:** Eine Gruppengröße von **0** darf immer angezeigt werden. Eine Null trifft keine Aussage über eine einzelne Person, da niemand in der Gruppe ist, auf den sie sich beziehen könnte.
  
 Liegt eine Gruppe unter `k` (aber über 0), wird **kein Näherungswert** ausgegeben, sondern ein standardisiertes Ergebnis, z. B.:
@@ -43,15 +43,7 @@ Beispiel: 10 Teilnehmende insgesamt, "bestanden: 8" wird angezeigt, "nicht besta
  
 **Regel:** Ist innerhalb einer Aufschlüsselung mindestens eine Kategorie unterdrückt, wird **mindestens eine weitere Kategorie derselben Aufschlüsselung ebenfalls unterdrückt** – auch wenn diese für sich genommen über `k` läge. Die Gesamtsumme darf in diesem Fall ebenfalls nicht separat ausgegeben werden, wenn sich daraus die unterdrückten Werte zurückrechnen ließen.
  
-## 5. Rundung als zweite Schutzschicht
- 
-Zusätzlich zur `k`-Schwelle werden **Zählwerte (Anzahl Studierende)** auf das nächste Vielfache von 5 gerundet, bevor sie ausgeliefert werden (z. B. 7 → 5, 12 → 10, 23 → 25).
- 
-- Gilt **nur für Zählwerte** (Anzahl Studierende, Teilnehmerzahlen).
-- Gilt **nicht** für Noten-Durchschnitt, Median, Quartile oder ECTS-Mittelwerte – diese bleiben exakt, da Rundung auf 5er-Schritte bei diesen Werten die fachliche Aussagekraft zu stark verfälschen würde.
-- Die Rundung schützt zusätzlich bei Werten knapp über der `k`-Schwelle vor Re-Identifikation durch Vergleich mit extern bekannten Informationen (z. B. wenn jemand von außen weiß, dass eine bestimmte Person in einer Gruppe ist).
- 
-## 6. Review-Checkliste für neue Statistik-Endpunkte
+## 5. Review-Checkliste für neue Statistik-Endpunkte
  
 Wir könnten folgende Punkte in unser Template aufnehmen, wenn Statistiken geprüft werden:
  
@@ -62,7 +54,7 @@ Wir könnten folgende Punkte in unser Template aufnehmen, wenn Statistiken gepr�
 - [ ] Ist komplementäre Sperrung innerhalb jeder Aufschlüsselung umgesetzt?
 - [ ] Werden Zählwerte korrekt auf 5er-Schritte gerundet, Notenwerte/Mediane/ECTS-Mittelwerte aber exakt belassen?
  
-## 7. Offene DSGVO-Punkte (noch nicht Teil des Konzepts)
+## 6. Offene DSGVO-Punkte (noch nicht Teil des Konzepts)
  
 Folgende Punkte sind noch offen und müssen wir separat klären und dokumentieren:
  
