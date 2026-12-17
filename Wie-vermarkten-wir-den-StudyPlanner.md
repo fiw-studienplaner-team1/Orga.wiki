@@ -1,1 +1,2 @@
 - Einmal pro Semester kann man den ausgefüllten Studienplaner vorzeigen und bekommt dann ein Goodie, zB FIW-Socken
+- Newsletter am Ende des Semesters -> Noten eintragen und am Anfnag des Semesters -> den Planer benutzen
