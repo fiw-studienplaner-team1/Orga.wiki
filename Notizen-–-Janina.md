@@ -20,8 +20,34 @@
 | `whoami` | Zeigt, als welcher User man gerade eingeloggt ist |
  
 ---
+
+## 2. Paketverwaltung (apt)
  
-## 2. System-Infos (Orientierung)
+| Befehl | Zweck |
+|---|---|
+| `apt update` | Paketlisten aktualisieren |
+| `apt install -y <paket>` | Paket installieren |
+| `apt list --installed` | Installierte Pakete auflisten |
+| `apt list --upgradable` | Verfügbare Updates anzeigen |
+| `which <befehl>` | Zeigt, wo ein installiertes Programm liegt |
+ 
+---
+
+## 3. Benutzerverwaltung
+ 
+| Befehl | Zweck |
+|---|---|
+| `id <user>` | Infos zu einem User (UID, Gruppen) |
+| `groups <user>` | Gruppenzugehörigkeit eines Users |
+| `cat /etc/passwd` | Liste aller Systembenutzer |
+| `useradd --system --no-create-home --shell /usr/sbin/nologin appuser` | Dienst-User ohne Login anlegen |
+| `usermod -aG sudo local` | User zur `sudo`-Gruppe hinzufügen |
+| `passwd <user>` | Passwort eines Users ändern |
+| `visudo` | sudoers-Datei sicher bearbeiten |
+
+---
+ 
+## 4. System-Infos (Orientierung)
  
 | Befehl | Zweck |
 |---|---|
@@ -38,7 +64,7 @@
  
 ---
  
-## 3. Dienste & Prozesse
+## 5. Dienste & Prozesse
  
 | Befehl | Zweck |
 |---|---|
@@ -52,7 +78,7 @@
  
 ---
  
-## 4. Logs
+## 6. Logs
  
 | Befehl | Zweck |
 |---|---|
@@ -66,7 +92,7 @@
  
 ---
  
-## 5. Netzwerk
+## 7. Netzwerk
  
 | Befehl | Zweck |
 |---|---|
@@ -78,23 +104,10 @@
 | `iptables -L -n -v` | Aktive Firewall-Regeln (falls iptables genutzt wird) |
 | `nft list ruleset` | Aktive Firewall-Regeln (falls nftables genutzt wird) |
  
----
- 
-## 6. Benutzerverwaltung
- 
-| Befehl | Zweck |
-|---|---|
-| `id <user>` | Infos zu einem User (UID, Gruppen) |
-| `groups <user>` | Gruppenzugehörigkeit eines Users |
-| `cat /etc/passwd` | Liste aller Systembenutzer |
-| `useradd --system --no-create-home --shell /usr/sbin/nologin appuser` | Dienst-User ohne Login anlegen |
-| `usermod -aG sudo local` | User zur `sudo`-Gruppe hinzufügen |
-| `passwd <user>` | Passwort eines Users ändern |
-| `visudo` | sudoers-Datei sicher bearbeiten |
  
 ---
  
-## 7. Dateisystem & Navigation
+## 8. Dateisystem & Navigation
  
 | Befehl | Zweck |
 |---|---|
@@ -108,18 +121,6 @@
 | `grep -r "<text>" <pfad>` | Textsuche in Dateien |
 | `nano <datei>` / `vim <datei>` | Datei im Terminal bearbeiten |
 | `less <datei>` | Datei seitenweise ansehen (`q` zum Beenden) |
- 
----
- 
-## 8. Paketverwaltung (apt)
- 
-| Befehl | Zweck |
-|---|---|
-| `apt update` | Paketlisten aktualisieren |
-| `apt install -y <paket>` | Paket installieren |
-| `apt list --installed` | Installierte Pakete auflisten |
-| `apt list --upgradable` | Verfügbare Updates anzeigen |
-| `which <befehl>` | Zeigt, wo ein installiertes Programm liegt |
  
 ---
  
