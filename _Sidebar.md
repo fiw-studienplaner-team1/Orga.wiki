@@ -52,7 +52,7 @@
 - [[UX Testen: Anleitung|Anleitung: PrototypTest mit Thinking Aloud]]
   - [[Protokollbogen]]
   - [[Auswertung im Team]]
-- Statsitiken
+- [[Statsitiken]]
   - [[Anonymisierungskonzept für Statistiken (k‐Anonymität)]]
   - [[Statistiken für Lehrende]]
 
