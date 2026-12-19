@@ -115,7 +115,7 @@
   - [[GitHub Actions: Checks]]
 - [Janina](Notizen-–-Janina)
   - [[Nützliche Server‐Befehle]]
-  - [[CI/CD-Pipeline einrichten]]
+  - [[CI CD-Pipeline einrichten]]
 - [Jesse](Notizen-–-Jesse)
 - [Kassandra](Notizen-–-Kassandra)
 - [Lucija](Notizen-–-Lucija)
