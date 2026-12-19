@@ -92,7 +92,7 @@ systemctl enable studyplanner-backend
 <pre><code>ghrunner ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart studyplanner-backend
 </code></pre>
 <p><strong>Frontend: <code>API_URL</code> für den Produktions-Build umstellen</strong></p>
-<p>Die Backend-Adresse steht laut Frontend-Glossar aktuell fest als <code>http://localhost:8080</code> in <code>src/app/services/api.config.ts</code>. Das funktioniert nur lokal (Frontend und Backend auf demselben Rechner); im Browser der Besucherinnen würde <code>localhost:8080</code> auf den jeweils eigenen Rechner zeigen, nicht auf den Server. Lösung: Nutzung von Angular-Umgebungsdateien, damit sich lokale Entwicklung und Produktions-Build automatisch unterscheiden:</p>
+<p>Die Backend-Adresse steht laut Frontend-Glossar aktuell fest als <code>http://localhost:8080</code> in <code>src/app/services/api.config.ts</code>. Das funktioniert nur lokal (Frontend und Backend auf demselben Rechner); im Browser der Besucherinnen würde <code>localhost:8080</code> auf den jeweils eigenen Rechner zeigen, nicht auf den Server. Lösung: Nutzung von Angular-Umgebungsdateien, damit sich lokale Entwicklung und Produktions-Build automatisch unterscheiden. DIe untenstehenden zwei Code-Blöcke in zwei getrennte Dateien anlegen, die bei einem Standard-Angular-Projekt im Ordner src/environments/ liegen:</p>
 <pre><code class="language-ts">// environment.ts (lokale Entwicklung)
 export const environment = {
   apiUrl: 'http://localhost:8080'
