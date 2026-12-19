@@ -52,7 +52,7 @@ Wir könnten folgende Punkte in unser Template aufnehmen, wenn Statistiken gepr�
 - [ ] Sind die unterstützten Filterdimensionen fest definiert und nicht frei kombinierbar?
 - [ ] Wurde geprüft, ob sich durch Kombination mit bestehenden Endpunkten Einzelpersonen isolieren lassen (Differencing)?
 - [ ] Ist komplementäre Sperrung innerhalb jeder Aufschlüsselung umgesetzt?
-- [ ] Werden Zählwerte korrekt auf 5er-Schritte gerundet, Notenwerte/Mediane/ECTS-Mittelwerte aber exakt belassen?
+- [ ] Werden alle Werte (Zählwerte, Quoten, Noten, Mediane, ECTS-Mittelwerte) exakt und ohne Rundung ausgegeben?
  
 ## 6. Offene DSGVO-Punkte (noch nicht Teil des Konzepts)
  
