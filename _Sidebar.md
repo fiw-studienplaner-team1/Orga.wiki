@@ -114,6 +114,7 @@
   - [[Git‐Katalog]]
   - [[GitHub Actions: Checks]]
 - [Janina](Notizen-–-Janina)
+  - [[Nützliche Server-Befehle]]
 - [Jesse](Notizen-–-Jesse)
 - [Kassandra](Notizen-–-Kassandra)
 - [Lucija](Notizen-–-Lucija)
