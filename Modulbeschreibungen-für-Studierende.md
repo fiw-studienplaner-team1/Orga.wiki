@@ -24,7 +24,7 @@
 <ul>
 <li>Ein Problem in einzelne Schritte zerlegen und daraus einen Algorithmus machen</li>
 <li>Systematisch nach Fehlern suchen (Debugging)</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h3>B12 Rechnerarchitektur/Betriebssysteme</h3>
@@ -69,7 +69,7 @@
 <ul>
 <li>Erkennen, zu welcher Art von Problem eine Aufgabe gehört, und sie mit der passenden Methode lösen</li>
 <li>Algorithmen danach vergleichen, wie schnell sie sind</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h3>B14 BWL 1: Grundlagen der BWL</h3>
@@ -93,7 +93,7 @@
 <li>Im Team arbeiten</li>
 <li>Wissenschaftlich recherchieren</li>
 <li>Dir Wissen selbst erarbeiten und anderen erklären</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h3>B15 Mathematik 1</h3>
@@ -116,7 +116,7 @@
 <p><strong>So arbeitest du</strong></p>
 <ul>
 <li>Sauber beweisen und logisch argumentieren</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h3>B16 1. Fremdsprache 1</h3>
@@ -137,7 +137,7 @@
 <p><strong>So arbeitest du</strong></p>
 <ul>
 <li>Deinen Standpunkt zu einem Fachthema begründen und vertreten</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h2>2. Semester</h2>
@@ -162,7 +162,7 @@
 <p><strong>So arbeitest du</strong></p>
 <ul>
 <li>Programme systematisch testen</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h3>B22 Mathematik 2</h3>
@@ -184,7 +184,7 @@
 <li>Komplexe Probleme mit einem mathematischen Modell lösen</li>
 <li>Daten statistisch auswerten und richtig deuten</li>
 <li>Mathematisch argumentieren und beweisen</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h3>B23 Software-Engineering 1</h3>
@@ -209,7 +209,7 @@
 <li>Agil mit Scrum entwickeln</li>
 <li>Vorgehensmodelle vergleichen und das passende auswählen</li>
 <li>Bewährte Lösungen für typische Probleme erkennen und nutzen (Entwurfsmuster)</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h3>B24 Webtechnologien</h3>
@@ -236,7 +236,7 @@
 <p><strong>So arbeitest du</strong></p>
 <ul>
 <li>Bestehende Webanwendungen systematisch untersuchen und testen</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h3>B25 BWL 2: Rechnungswesen</h3>
@@ -260,7 +260,7 @@
 <ul>
 <li>Jahresabschlüsse lesen und verstehen</li>
 <li>Die passende Methode wählen, um Kosten zu berechnen</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h3>B26 1. Fremdsprache 2</h3>
@@ -281,7 +281,7 @@
 <p><strong>So arbeitest du</strong></p>
 <ul>
 <li>Deinen Standpunkt vertreten und Vor- und Nachteile verschiedener Ansätze benennen</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h2>3. Semester</h2>
@@ -307,7 +307,7 @@
 <li>Ergebnisse präsentieren und erklären</li>
 <li>Kritisch prüfen, wie gut Daten und Modelle sind</li>
 <li>Einschätzen, welche ethischen Folgen eine Datenanalyse haben kann</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h3>B32 Software-Engineering 2</h3>
@@ -336,7 +336,7 @@
 <ul>
 <li>Bestehenden Code analysieren und verbessern</li>
 <li>Nach DevOps-Prinzipien arbeiten (Entwicklung und Betrieb gehen Hand in Hand)</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h3>B33 Datenbanksysteme</h3>
@@ -362,7 +362,7 @@
 <ul>
 <li>Tabellen so aufbauen, dass nichts doppelt gespeichert wird (Normalformen)</li>
 <li>Abfragen logisch aufbauen</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h3>B34 Softwareentwicklungsprojekt</h3>
@@ -389,7 +389,7 @@
 <li>Teamregeln aufstellen und mit Feedback und Retros verbessern</li>
 <li>Fragen im Team diskutieren und Lösungen gemeinsam abwägen</li>
 <li>Aufgaben und Zuständigkeiten transparent auf einem Board pflegen</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h3>B34.2 Arbeitswelt IT</h3>
@@ -410,7 +410,7 @@
 <p><strong>So arbeitest du</strong></p>
 <ul>
 <li>Dein eigenes berufliches Netzwerk aufbauen und pflegen</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h3>B35 Projektmanagement</h3>
@@ -442,7 +442,7 @@
 <li>Agile Methoden wie Scrum anwenden</li>
 <li>Teamregeln aufstellen und weiterentwickeln</li>
 <li>Dein eigenes Handeln reflektieren und mit Feedback verbessern</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h2>4. Semester</h2>
@@ -467,7 +467,7 @@
 <li>Die passenden Methoden und Werkzeuge kritisch auswählen</li>
 <li>Selbst recherchieren, Wissen aufbereiten und präsentieren</li>
 <li>Neue Trends kritisch einordnen</li>
-<li>[ ] Abgenommen von:</li>
+
 </ul>
 <hr>
 <h3>B42 Wissenschaftliches Schreiben</h3>
@@ -495,7 +495,6 @@
 <li>Deine Arbeit und deinen Schreibprozess organisieren</li>
 <li>Eigene Texte mit Feedback überarbeiten</li>
 <li>Wissenschaftliche Präsentationen vorbereiten und halten</li>
-<li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
 <h3>B43 Fachpraktikum</h3>
@@ -514,7 +513,6 @@
 <p><strong>So arbeitest du</strong></p>
 <ul>
 <li>Mit Kundinnen und Kunden an konkreten Themen zusammenarbeiten</li>
-<li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
 <h2>5. Semester</h2>
@@ -538,7 +536,6 @@
 <ul>
 <li>Den passenden Test für eine Oberfläche auswählen</li>
 <li>Nach Human-Centered Design vorgehen</li>
-<li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
 <h3>B52 Verteilte Systeme</h3>
@@ -564,7 +561,6 @@
 <ul>
 <li>Die passende Art der Kommunikation für eine Anforderung auswählen</li>
 <li>Technische und organisatorische Probleme erkennen und lösen</li>
-<li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
 <h3>B53 Datenschutz und Datensicherheit</h3>
@@ -590,7 +586,6 @@
 <ul>
 <li>Sicherheitsrisiken einschätzen</li>
 <li>Erkennen, was in Organisationen der IT-Sicherheit im Weg steht</li>
-<li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
 <h3>B54 Wahlpflichtmodul (Wirtschafts-)Informatik 2</h3>
@@ -614,7 +609,6 @@
 <ul>
 <li>Kritisch bewerten und diskutieren</li>
 <li>Deine eigene Rolle und Verantwortung als Informatiker*in reflektieren</li>
-<li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
 <h3>B56 Projekte in der Wirtschaft</h3>
@@ -639,7 +633,6 @@
 <ul>
 <li>Professionell mit externen Partnern kommunizieren</li>
 <li>Agil im Team entwickeln</li>
-<li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
 <h2>6. Semester</h2>
@@ -663,7 +656,6 @@
 <ul>
 <li>Die passende Modellierungstechnik auswählen</li>
 <li>Prozessmodelle bewerten</li>
-<li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
 <h3>B62 BWL 3: Berufspraxis IT-Wirtschaft</h3>
@@ -684,7 +676,6 @@
 <li>Deine Ziele selbstbewusst vertreten</li>
 <li>Netzwerken</li>
 <li>Dein Kommunikations- und Verhandlungsverhalten reflektieren</li>
-<li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
 <h3>B63 und B64 AWE-Modul 1 und 2</h3>
@@ -702,7 +693,6 @@
 <ul>
 <li>Soziale und kommunikative Fähigkeiten stärken</li>
 <li>Andere Kulturen besser verstehen</li>
-<li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
 <h3>B65 Bachelorseminar und Abschlusskolloquium</h3>
@@ -721,7 +711,6 @@
 <ul>
 <li>Deine Ergebnisse überzeugend begründen</li>
 <li>Vorgehen und Ergebnisse bewerten und kritisch diskutieren</li>
-<li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
 <h3>B66 Bachelorarbeit</h3>
@@ -738,21 +727,8 @@
 <p><strong>So arbeitest du</strong></p>
 <ul>
 <li>Alles, was du im Studium gelernt hast, mit wissenschaftlichem Anspruch anwenden</li>
-<li>[ ] Abgenommen von:</li>
 </ul>
-<hr>
-<h2>Entscheidungen und offene Fragen</h2>
-<p><strong>Schon entschieden:</strong></p>
-<ul>
-<li><strong>Prüfungsform wird nicht gespeichert.</strong> Sie ändert sich zu oft (die Lehrkraft darf sie jedes Semester neu festlegen), und niemand würde sie pflegen. In der Datenbank steht nur, ob ein Modul benotet ist (<code>gradable</code>). Deshalb gibt es auf dieser Seite keinen Abschnitt „Prüfung“.</li>
-<li><strong>B51 Human Computer Interaction hat 4 ECTS</strong> (wie in der Arbeitsversion der Modulbeschreibungen). In der <code>data.sql</code> steht noch 5, das muss angepasst werden.</li>
-<li><strong>B34 bleibt bei 5 + 5 ECTS</strong> (B34 Projekt und B34.2 Arbeitswelt IT), wie im Team besprochen. Die Modulbeschreibung führt B34 mit 10 ECTS.</li>
-<li><strong>B43, B41 und B54 sind jedes Semester möglich</strong> (<code>SONST</code>). Die Modulbeschreibung sagt „Fachpraktikum nur im Sommersemester“ und „B41 im SoSe, B54 im WiSe“, aber Prof. Freiheit hat in seiner Mail vom 16.12.2026 geschrieben, dass alle drei jedes Semester gehen. Die Mail ist neuer.</li>
-</ul>
-<p><strong>Bitte noch prüfen:</strong></p>
-<ol>
-<li><strong>Beispiel-Werkzeuge:</strong> Bei einigen Modulen habe ich Beispiele ergänzt, die nicht in der Modulbeschreibung stehen (IntelliJ/Eclipse bei B11, PostgreSQL bei B33, Figma bei B51, Citavi/Zotero bei B42, GitHub Projects bei B34, Java bei B21). Wer das Modul belegt hat, bitte kurz prüfen, ob das stimmt, sonst streichen.</li>
-<li><strong>Neue Inhalte:</strong> B34.2 Arbeitswelt IT hatte bisher keine Beschreibung, bei B35 fehlte Konfliktmanagement und Mediation, und B66 hatte keinen Text bei „Was du lernst“. Diese Texte sind neu und brauchen besonders einen Blick.</li>
-</ol></body></html><!--EndFragment-->
+
+
 </body>
 </html>
