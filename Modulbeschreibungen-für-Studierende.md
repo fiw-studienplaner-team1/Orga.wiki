@@ -1,35 +1,3 @@
-<p><strong>Status: Entwurf zur Abnahme durch das Team</strong>
-Grundlage: StuPO 2024, Arbeitsversion der Modulbeschreibungen von Prof. Freiheit (<code>20241108_Modulbeschreibungen_jf.docx</code>), seine Antworten per Mail vom 16.12.2026 und die aktuelle <code>data.sql</code> aus PR #238.</p>
-</blockquote>
-<h2>Worum es geht</h2>
-<p>Die Texte auf dieser Seite landen in der App in den Moduldetails. Sie sollen für Studierende <strong>verständlich</strong> sein, auch im ersten Semester. Die offiziellen Modulbeschreibungen sind dafür oft zu fachsprachlich.</p>
-<p><strong>Schreibregeln, an die sich alle Texte halten:</strong></p>
-<ul>
-<li>Kurze Stichpunkte, ein Gedanke pro Zeile</li>
-<li>Fachbegriffe bleiben, wenn man sie im Studium sowieso braucht, bekommen aber eine kurze Erklärung in Klammern</li>
-<li>Konkret statt abstrakt: „Eine eigene Webanwendung bauen“ statt „Kompetenz zur Entwicklung von Webanwendungen“</li>
-<li>Keine Anrede („du“/„Sie“) in den Stichpunkten, damit die Texte überall in der App passen</li>
-</ul>
-<h2>So funktioniert die Abnahme</h2>
-<ol>
-<li>Lies die Module durch, die dich betreffen (oder alle 🙂).</li>
-<li>Passt ein Modul: Seite bearbeiten, bei <strong>Abgenommen</strong> <code>[ ]</code> zu <code>[x]</code> ändern und deinen Namen dahinterschreiben.</li>
-<li>Passt etwas nicht: Schreib es direkt unter das Modul als <strong>Anmerkung</strong>, oder ändere den Text und schreib dazu, was du geändert hast.</li>
-<li>Sind alle Module abgenommen, übernimmt eine Person die Texte in die <code>data.sql</code> (die <code>UPDATE modules SET … WHERE module_number = …</code>-Blöcke).</li>
-</ol>
-<p><strong>So passen die Abschnitte zur Datenbank:</strong></p>
-
-Abschnitt auf dieser Seite | Spalte in modules
--- | --
-Was du lernst | learning_content
-Werkzeuge | tools
-Das kannst du danach | practical_skills
-So arbeitest du | methodological_competence
-Prüfung | noch keine Spalte, siehe Offene Fragen
-
-
-<p>„–“ bedeutet: Das Feld bleibt leer (<code>NULL</code>).</p>
-<p><strong>Hinweis zur Prüfung:</strong> Die Prüfungsform ist die aus der Modulbeschreibung. Laut StuPO darf die Lehrkraft sie zu Semesterbeginn ändern, wenn sie das bis zum Ende der Belegfrist schriftlich bekannt gibt.</p>
 <hr>
 <h2>Inhalt</h2>
 <ul>
@@ -39,7 +7,7 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <li><strong>4. Semester:</strong> <a href="https://claude.ai/chat/eec32978-8f04-4b25-a530-96339629f7ae#b41-und-b54-wahlpflichtmodul-wirtschafts-informatik-1-und-2">B41</a> · <a href="https://claude.ai/chat/eec32978-8f04-4b25-a530-96339629f7ae#b42-wissenschaftliches-schreiben">B42</a> · <a href="https://claude.ai/chat/eec32978-8f04-4b25-a530-96339629f7ae#b43-fachpraktikum">B43</a></li>
 <li><strong>5. Semester:</strong> <a href="https://claude.ai/chat/eec32978-8f04-4b25-a530-96339629f7ae#b51-human-computer-interaction">B51</a> · <a href="https://claude.ai/chat/eec32978-8f04-4b25-a530-96339629f7ae#b52-verteilte-systeme">B52</a> · <a href="https://claude.ai/chat/eec32978-8f04-4b25-a530-96339629f7ae#b53-datenschutz-und-datensicherheit">B53</a> · <a href="https://claude.ai/chat/eec32978-8f04-4b25-a530-96339629f7ae#b41-und-b54-wahlpflichtmodul-wirtschafts-informatik-1-und-2">B54</a> · <a href="https://claude.ai/chat/eec32978-8f04-4b25-a530-96339629f7ae#b55-informatik-und-gesellschaft">B55</a> · <a href="https://claude.ai/chat/eec32978-8f04-4b25-a530-96339629f7ae#b56-projekte-in-der-wirtschaft">B56</a></li>
 <li><strong>6. Semester:</strong> <a href="https://claude.ai/chat/eec32978-8f04-4b25-a530-96339629f7ae#b61-modellierung-von-informationssystemen">B61</a> · <a href="https://claude.ai/chat/eec32978-8f04-4b25-a530-96339629f7ae#b62-bwl-3-berufspraxis-it-wirtschaft">B62</a> · <a href="https://claude.ai/chat/eec32978-8f04-4b25-a530-96339629f7ae#b63-und-b64-awe-modul-1-und-2">B63/B64</a> · <a href="https://claude.ai/chat/eec32978-8f04-4b25-a530-96339629f7ae#b65-bachelorseminar-und-abschlusskolloquium">B65</a> · <a href="https://claude.ai/chat/eec32978-8f04-4b25-a530-96339629f7ae#b66-bachelorarbeit">B66</a></li>
-<li><a href="https://claude.ai/chat/eec32978-8f04-4b25-a530-96339629f7ae#offene-fragen">Offene Fragen</a></li>
+<li><a href="https://claude.ai/chat/eec32978-8f04-4b25-a530-96339629f7ae#entscheidungen-und-offene-fragen">Entscheidungen und offene Fragen</a></li>
 </ul>
 <hr>
 <h2>1. Semester</h2>
@@ -66,9 +34,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <ul>
 <li>Ein Problem in einzelne Schritte zerlegen und daraus einen Algorithmus machen</li>
 <li>Systematisch nach Fehlern suchen (Debugging)</li>
-</ul>
-<p><strong>Prüfung:</strong> Klausur am Rechner (Programmieren, 90–120 Minuten). Vorher musst du 8–10 Übungsaufgaben abgeben, sie werden nicht benotet.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -92,9 +57,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <ul>
 <li>Ein Problem Schritt für Schritt eingrenzen, bis die Ursache klar ist</li>
 <li>Verschiedene Lösungen vergleichen und Vor- und Nachteile abwägen</li>
-</ul>
-<p><strong>Prüfung:</strong> Klausur am PC (ca. 90 Minuten). Vorher musst du die Übungsaufgaben abgeben, sie werden nicht benotet.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -117,9 +79,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <ul>
 <li>Erkennen, zu welcher Art von Problem eine Aufgabe gehört, und sie mit der passenden Methode lösen</li>
 <li>Algorithmen danach vergleichen, wie schnell sie sind</li>
-</ul>
-<p><strong>Prüfung:</strong> Klausur (90 Minuten). Vorher musst du 80 % der wöchentlichen Hausaufgaben abgeben und am Algorithm-Slam teilnehmen, beides ohne Note.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -144,9 +103,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <li>Im Team arbeiten</li>
 <li>Wissenschaftlich recherchieren</li>
 <li>Dir Wissen selbst erarbeiten und anderen erklären</li>
-</ul>
-<p><strong>Prüfung:</strong> Klausur (90 Minuten).</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -170,9 +126,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <p><strong>So arbeitest du</strong></p>
 <ul>
 <li>Sauber beweisen und logisch argumentieren</li>
-</ul>
-<p><strong>Prüfung:</strong> Klausur (90 Minuten).</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -194,9 +147,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <p><strong>So arbeitest du</strong></p>
 <ul>
 <li>Deinen Standpunkt zu einem Fachthema begründen und vertreten</li>
-</ul>
-<p><strong>Prüfung:</strong> Steht nicht in der Modulbeschreibung des Fachbereichs (vermutlich, weil die Sprachmodule zentral organisiert werden).</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -222,9 +172,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <p><strong>So arbeitest du</strong></p>
 <ul>
 <li>Programme systematisch testen</li>
-</ul>
-<p><strong>Prüfung:</strong> Klausur am Rechner (Programmieren, 90–120 Minuten). Vorher musst du 8–10 Übungsaufgaben abgeben, sie werden nicht benotet.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -247,9 +194,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <li>Komplexe Probleme mit einem mathematischen Modell lösen</li>
 <li>Daten statistisch auswerten und richtig deuten</li>
 <li>Mathematisch argumentieren und beweisen</li>
-</ul>
-<p><strong>Prüfung:</strong> Klausur (90 Minuten). Vorher musst du zwei Hausaufgaben vorrechnen, ohne Note.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -275,9 +219,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <li>Agil mit Scrum entwickeln</li>
 <li>Vorgehensmodelle vergleichen und das passende auswählen</li>
 <li>Bewährte Lösungen für typische Probleme erkennen und nutzen (Entwurfsmuster)</li>
-</ul>
-<p><strong>Prüfung:</strong> Klausur (90 Minuten). Vorher musst du 80 % der wöchentlichen Hausaufgaben abgeben, ohne Note.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -305,9 +246,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <p><strong>So arbeitest du</strong></p>
 <ul>
 <li>Bestehende Webanwendungen systematisch untersuchen und testen</li>
-</ul>
-<p><strong>Prüfung:</strong> Du programmierst im Semester eine eigene Webanwendung (Frontend, Backend, Datenbank), stellst sie vor und sprichst über deinen Code (ca. 25 Minuten). Die Webanwendung ist 100 % der Note. Die Anforderungen gibt es zu Semesterbeginn.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -332,9 +270,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <ul>
 <li>Jahresabschlüsse lesen und verstehen</li>
 <li>Die passende Methode wählen, um Kosten zu berechnen</li>
-</ul>
-<p><strong>Prüfung:</strong> E-Klausur (90 Minuten).</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -356,9 +291,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <p><strong>So arbeitest du</strong></p>
 <ul>
 <li>Deinen Standpunkt vertreten und Vor- und Nachteile verschiedener Ansätze benennen</li>
-</ul>
-<p><strong>Prüfung:</strong> Steht nicht in der Modulbeschreibung des Fachbereichs (vermutlich, weil die Sprachmodule zentral organisiert werden).</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -385,9 +317,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <li>Ergebnisse präsentieren und erklären</li>
 <li>Kritisch prüfen, wie gut Daten und Modelle sind</li>
 <li>Einschätzen, welche ethischen Folgen eine Datenanalyse haben kann</li>
-</ul>
-<p><strong>Prüfung:</strong> Klausur (90 Minuten).</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -417,9 +346,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <ul>
 <li>Bestehenden Code analysieren und verbessern</li>
 <li>Nach DevOps-Prinzipien arbeiten (Entwicklung und Betrieb gehen Hand in Hand)</li>
-</ul>
-<p><strong>Prüfung:</strong> E-Klausur (90 Minuten).</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -446,9 +372,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <ul>
 <li>Tabellen so aufbauen, dass nichts doppelt gespeichert wird (Normalformen)</li>
 <li>Abfragen logisch aufbauen</li>
-</ul>
-<p><strong>Prüfung:</strong> Klausur (90 Minuten). Vorher musst du 80 % der wöchentlichen Hausaufgaben abgeben, ohne Note.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -476,9 +399,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <li>Teamregeln aufstellen und mit Feedback und Retros verbessern</li>
 <li>Fragen im Team diskutieren und Lösungen gemeinsam abwägen</li>
 <li>Aufgaben und Zuständigkeiten transparent auf einem Board pflegen</li>
-</ul>
-<p><strong>Prüfung:</strong> Dokumentation eures agilen Vorgehens sowie Abgabe und Präsentation der Projektergebnisse. Das Projekt wird benotet. Voraussetzung: Du hast <strong>Arbeitswelt IT</strong> (B34.2) bestanden.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -500,9 +420,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <p><strong>So arbeitest du</strong></p>
 <ul>
 <li>Dein eigenes berufliches Netzwerk aufbauen und pflegen</li>
-</ul>
-<p><strong>Prüfung:</strong> Unbenotet, muss aber bestanden werden. Erst dann gibt es die Note für B34.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -535,9 +452,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <li>Agile Methoden wie Scrum anwenden</li>
 <li>Teamregeln aufstellen und weiterentwickeln</li>
 <li>Dein eigenes Handeln reflektieren und mit Feedback verbessern</li>
-</ul>
-<p><strong>Prüfung:</strong> Schriftliche Klausur zu agilem Projektmanagement (benotet). Voraussetzung: Du hast den Teil Konfliktmanagement und Mediation abgeschlossen (unbenotet).</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -549,6 +463,7 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <li>Ein Thema deiner Wahl vertiefen</li>
 <li>Zur Wahl stehen: Machine Learning, Deep Learning, Datenbanken und Datenstrukturen, Datenschutz und Datensicherheit, IT-Security, Programmierung mit Python, DevOps, Cloud Computing, Microservice-Architekturen, Ethik in der Informatik, Business Intelligence, Design Patterns, Progressive Web Apps, Besondere Kapitel der (Wirtschafts-)Informatik</li>
 <li>Pro Semester werden je zwei dieser Themen angeboten</li>
+<li>Beide Module werden benotet</li>
 </ul>
 <p><strong>Werkzeuge</strong>
 –</p>
@@ -562,9 +477,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <li>Die passenden Methoden und Werkzeuge kritisch auswählen</li>
 <li>Selbst recherchieren, Wissen aufbereiten und präsentieren</li>
 <li>Neue Trends kritisch einordnen</li>
-</ul>
-<p><strong>Prüfung:</strong> Klausur (90 Minuten). Beide Module werden benotet.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -593,9 +505,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <li>Deine Arbeit und deinen Schreibprozess organisieren</li>
 <li>Eigene Texte mit Feedback überarbeiten</li>
 <li>Wissenschaftliche Präsentationen vorbereiten und halten</li>
-</ul>
-<p><strong>Prüfung:</strong> Du erarbeitest im Semester in mehreren Schritten ein Exposé: Thema und Forschungsfrage, Forschungsstand, Gliederung und Präsentation. Jeder Schritt zählt anteilig zur Note.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -615,9 +524,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <p><strong>So arbeitest du</strong></p>
 <ul>
 <li>Mit Kundinnen und Kunden an konkreten Themen zusammenarbeiten</li>
-</ul>
-<p><strong>Prüfung:</strong> Das Praktikum selbst (unbenotet). Voraussetzung: mindestens 60 ECTS.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -642,9 +548,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <ul>
 <li>Den passenden Test für eine Oberfläche auswählen</li>
 <li>Nach Human-Centered Design vorgehen</li>
-</ul>
-<p><strong>Prüfung:</strong> Klausur und Vorstellung eines Prototyps (Teamarbeit). Vorher musst du die Hausarbeiten abgeben, ohne Note.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -671,9 +574,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <ul>
 <li>Die passende Art der Kommunikation für eine Anforderung auswählen</li>
 <li>Technische und organisatorische Probleme erkennen und lösen</li>
-</ul>
-<p><strong>Prüfung:</strong> Klausur (90 Minuten). Im Semester gibt es Übungen, sie werden nicht benotet.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -700,9 +600,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <ul>
 <li>Sicherheitsrisiken einschätzen</li>
 <li>Erkennen, was in Organisationen der IT-Sicherheit im Weg steht</li>
-</ul>
-<p><strong>Prüfung:</strong> Klausur (90 Minuten). Vorher musst du vier Übungsaufgaben bearbeiten.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -727,9 +624,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <ul>
 <li>Kritisch bewerten und diskutieren</li>
 <li>Deine eigene Rolle und Verantwortung als Informatiker*in reflektieren</li>
-</ul>
-<p><strong>Prüfung:</strong> Benotete Hausarbeit. Außerdem: Termine vor- und nachbereiten und aktiv mitdiskutieren.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -755,9 +649,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <ul>
 <li>Professionell mit externen Partnern kommunizieren</li>
 <li>Agil im Team entwickeln</li>
-</ul>
-<p><strong>Prüfung:</strong> Dokumentation eures agilen Vorgehens sowie Abgabe und Präsentation der Projektergebnisse. Voraussetzung: Du hast das Softwareentwicklungsprojekt (B34) bestanden.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -782,9 +673,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <ul>
 <li>Die passende Modellierungstechnik auswählen</li>
 <li>Prozessmodelle bewerten</li>
-</ul>
-<p><strong>Prüfung:</strong> Klausur (90 Minuten) und ein BPMN-Prozessmodell (Teamarbeit). Vorher musst du 80 % der wöchentlichen Hausaufgaben abgeben, ohne Note.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -806,9 +694,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <li>Deine Ziele selbstbewusst vertreten</li>
 <li>Netzwerken</li>
 <li>Dein Kommunikations- und Verhandlungsverhalten reflektieren</li>
-</ul>
-<p><strong>Prüfung:</strong> Hausarbeit und Präsentation.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -827,9 +712,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <ul>
 <li>Soziale und kommunikative Fähigkeiten stärken</li>
 <li>Andere Kulturen besser verstehen</li>
-</ul>
-<p><strong>Prüfung:</strong> Steht nicht in der Modulbeschreibung des Fachbereichs (vermutlich, weil die AWE-Module zentral angeboten werden).</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -849,9 +731,6 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <ul>
 <li>Deine Ergebnisse überzeugend begründen</li>
 <li>Vorgehen und Ergebnisse bewerten und kritisch diskutieren</li>
-</ul>
-<p><strong>Prüfung:</strong> Mündliche Prüfung: Vortrag (ca. 20 Minuten) und Fragen (ca. 40 Minuten). Voraussetzung: mindestens 177 ECTS. Das Kolloquium darf im selben Semester wie die Bachelorarbeit liegen.</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
@@ -869,19 +748,19 @@ Prüfung | noch keine Spalte, siehe Offene Fragen
 <p><strong>So arbeitest du</strong></p>
 <ul>
 <li>Alles, was du im Studium gelernt hast, mit wissenschaftlichem Anspruch anwenden</li>
-</ul>
-<p><strong>Prüfung:</strong> Schriftliche Arbeit, betreut von zwei Betreuer*innen. Voraussetzung: mindestens 141 ECTS (empfohlen: 151 ECTS).</p>
-<ul>
 <li>[ ] Abgenommen von:</li>
 </ul>
 <hr>
-<h2>Offene Fragen</h2>
-<p>Bitte im Team klären, bevor die Texte in die <code>data.sql</code> gehen:</p>
+<h2>Entscheidungen und offene Fragen</h2>
+<p><strong>Schon entschieden:</strong></p>
+<ul>
+<li><strong>Prüfungsform wird nicht gespeichert.</strong> Sie ändert sich zu oft (die Lehrkraft darf sie jedes Semester neu festlegen), und niemand würde sie pflegen. In der Datenbank steht nur, ob ein Modul benotet ist (<code>gradable</code>). Deshalb gibt es auf dieser Seite keinen Abschnitt „Prüfung“.</li>
+<li><strong>B51 Human Computer Interaction hat 4 ECTS</strong> (wie in der Arbeitsversion der Modulbeschreibungen). In der <code>data.sql</code> steht noch 5, das muss angepasst werden.</li>
+<li><strong>B34 bleibt bei 5 + 5 ECTS</strong> (B34 Projekt und B34.2 Arbeitswelt IT), wie im Team besprochen. Die Modulbeschreibung führt B34 mit 10 ECTS.</li>
+<li><strong>B43, B41 und B54 sind jedes Semester möglich</strong> (<code>SONST</code>). Die Modulbeschreibung sagt „Fachpraktikum nur im Sommersemester“ und „B41 im SoSe, B54 im WiSe“, aber Prof. Freiheit hat in seiner Mail vom 16.12.2026 geschrieben, dass alle drei jedes Semester gehen. Die Mail ist neuer.</li>
+</ul>
+<p><strong>Bitte noch prüfen:</strong></p>
 <ol>
-<li><strong>Prüfungsform in der Datenbank:</strong> Es gibt nur <code>exam_type</code> am <strong>Modulangebot</strong>. Die Angebote, die <code>ensureOfferings</code> automatisch anlegt, hätten immer <code>NULL</code>. Sollen wir die Prüfungsform zusätzlich als Standardwert am <strong>Modul</strong> speichern? (Wäre eine eigene Task.)</li>
-<li><strong>Turnus von B43, B41 und B54:</strong> Die Modulbeschreibung sagt „Fachpraktikum nur im Sommersemester“ und „B41 im SoSe, B54 im WiSe“. Prof. Freiheit schreibt in seiner Mail (16.12.2026), dass alle drei <strong>jedes Semester</strong> möglich sind. Die Mail ist neuer, deshalb bleiben sie bei <code>SONST</code>.</li>
-<li><strong>ECTS von B51:</strong> In der Arbeitsversion stehen <strong>4 ECTS</strong>, in unserer <code>data.sql</code> <strong>5 ECTS</strong>. Bitte in der StuPO nachschauen.</li>
-<li><strong>B34 mit 10 ECTS:</strong> Die Modulbeschreibung führt B34 mit 10 ECTS (Projekt + Arbeitswelt IT). Wir bleiben wie im Team besprochen bei <strong>5 + 5</strong> (B34 und B34.2).</li>
 <li><strong>Beispiel-Werkzeuge:</strong> Bei einigen Modulen habe ich Beispiele ergänzt, die nicht in der Modulbeschreibung stehen (IntelliJ/Eclipse bei B11, PostgreSQL bei B33, Figma bei B51, Citavi/Zotero bei B42, GitHub Projects bei B34, Java bei B21). Wer das Modul belegt hat, bitte kurz prüfen, ob das stimmt, sonst streichen.</li>
 <li><strong>Neue Inhalte:</strong> B34.2 Arbeitswelt IT hatte bisher keine Beschreibung, bei B35 fehlte Konfliktmanagement und Mediation, und B66 hatte keinen Text bei „Was du lernst“. Diese Texte sind neu und brauchen besonders einen Blick.</li>
 </ol></body></html><!--EndFragment-->
