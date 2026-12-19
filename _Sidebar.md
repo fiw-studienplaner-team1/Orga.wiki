@@ -55,6 +55,7 @@
 - [[Statsitiken]]
   - [[Anonymisierungskonzept für Statistiken (k‐Anonymität)]]
   - [[Statistiken für Lehrende]]
+- [[Modulbeschreibungen für Studierende]]
 
 
 
