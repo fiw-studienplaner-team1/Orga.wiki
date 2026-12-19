@@ -116,6 +116,7 @@
 - [Janina](Notizen-–-Janina)
   - [[Nützliche Server‐Befehle]]
   - [[CI CD‐Pipeline einrichten]]
+  - [[CI CD Konzept]]
 - [Jesse](Notizen-–-Jesse)
 - [Kassandra](Notizen-–-Kassandra)
 - [Lucija](Notizen-–-Lucija)
