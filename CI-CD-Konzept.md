@@ -1,5 +1,4 @@
 <html><body>
-<!--StartFragment--><html><head></head><body><h1>CI/CD-Konzept – Studienplaner (Backend + Frontend)</h1>
 <h2>1. Architektur-Entscheidung</h2>
 <p><strong>Zwei Pipelines pro Repository</strong> (Backend- und Frontend-Repo erhalten je eigene Dateien):</p>
 
