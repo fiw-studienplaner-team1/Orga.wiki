@@ -69,7 +69,7 @@ Jede Statistik-Abfrage liefert nur bei Gruppengröße >= `minGroupSize` einen We
 1. **Ein globaler Wert oder mehrere?** Reicht ein einziger, für alle Statistiken geltender `minGroupSize`-Wert, oder sollen sensiblere Auswertungen (z. B. Noten) strenger behandelt werden als unkritischere (z. B. reine Teilnehmerzahlen)? Für den MVP spricht vieles für **einen** globalen Wert — mehrere Schwellen bedeuten mehr Komplexität in jedem einzelnen Endpunkt.
 2. **Wer darf den Wert ändern?** Vorschlag: nur Admins (siehe Rollenkonzept oben), nicht alle Lehrenden. Das bedingt einen eigenen, admin-geschützten Endpunkt (`PUT /admin/anonymization-config`), der noch nirgends in der Endpunkt-Liste (Abschnitt 3) steht und ergänzt werden sollte.
 3. **Braucht es wirklich Historisierung (`validFrom`/`validTo`)?** Das war ursprünglich analog zu `StudyRegulation` gedacht. Für den Projektrahmen reicht vermutlich eine einzige, überschreibbare Zeile ohne Versionsverlauf — Historisierung lohnt sich nur, wenn ihr nachträglich nachvollziehen müsst, welcher Schwellenwert zu welchem Zeitpunkt galt. Einfacher-zu-bauende Alternative: `AnonymizationConfig` ohne `validFrom`/`validTo`, einfach ein Singleton-Datensatz, der per PUT überschrieben wird.
-4. **Wo wird die Prüfung technisch verankert?** Damit die Logik (Schwellenwert-Prüfung, Rundung, komplementäre Sperrung, Differencing-Schutz) nicht achtmal einzeln in jedem Statistik-Endpunkt nachgebaut wird, empfiehlt sich **ein gemeinsamer Service** (z. B. `AnonymizationService`), den alle acht Endpunkte aus Abschnitt 3 nutzen. Das sollte entstehen, *bevor* der erste Endpunkt gebaut wird, nicht danach nachgezogen werden.
+4. **Wo wird die Prüfung technisch verankert?** Damit die Logik (Schwellenwert-Prüfung, komplementäre Sperrung, Differencing-Schutz) nicht achtmal einzeln in jedem Statistik-Endpunkt nachgebaut wird, empfiehlt sich **ein gemeinsamer Service** (z. B. `AnonymizationService`), den alle acht Endpunkte aus Abschnitt 3 nutzen. Das sollte entstehen, *bevor* der erste Endpunkt gebaut wird, nicht danach nachgezogen werden.
 5. **Antwortformat bei Unterdrückung**: Damit das Frontend nicht pro Endpunkt unterschiedlich reagieren muss, braucht es ein einheitliches Antwortformat (z. B. ein Wrapper-Typ, der entweder den Wert oder eine standardisierte "SUPPRESSED"-Markierung trägt). Dieses Format sollte früh mit dem Frontend-Team abgestimmt werden, da es die UI-Logik direkt betrifft (siehe auch die Statistik-Mockups im Design-Canvas).
  
 ## 3. Vorgeschlagene Statistik-Endpunkte (noch nicht implementiert)
@@ -100,7 +100,7 @@ Die vier Bausteine sind unterschiedlich weit und blockieren sich teils gegenseit
 2. **`AnonymizationService` + `AnonymizationConfig` bauen** *(Blocker für alle 8 Endpunkte, kann parallel zu Schritt 1 starten)*
    - Die 5 offenen Fragen oben im Team klären (insbesondere: ein globaler Wert, Historisierung ja/nein, Antwortformat bei Unterdrückung).
    - Entität + admin-geschützter Konfigurations-Endpunkt.
-   - Gemeinsamer Service mit Schwellenwert-Prüfung, Rundung (nur Zählwerte), komplementärer Sperrung und Differencing-Schutz (siehe Wiki-Dokument), den alle Statistik-Endpunkte aufrufen.
+   - Gemeinsamer Service mit Schwellenwert-Prüfung, komplementärer Sperrung und Differencing-Schutz (siehe Wiki-Dokument), den alle Statistik-Endpunkte aufrufen.
  
 3. **Die 6 Endpunkte bauen, die ohne `StudyRegulation` auskommen** *(kann starten, sobald 1 + 2 stehen)*
    - pass-fail, grades, ects, project-semester5, part-time-count, average-grade.
