@@ -1,11 +1,12 @@
 <html><body>
+<!--StartFragment--><html><head></head><body><h1>CI/CD-Konzept – Studienplaner</h1>
 <h2>1. Architektur-Entscheidung</h2>
 <p><strong>Zwei Pipelines pro Repository</strong> (Backend- und Frontend-Repo erhalten je eigene Dateien):</p>
 
 Pipeline | Datei | Trigger | Läuft auf
 -- | -- | -- | --
-PR-Pipeline | .github/workflows/ci.yml | pull_request gegen main | GitHub-gehosteter Runner (ubuntu-latest)
-Deploy-Pipeline | .github/workflows/deploy.yml | push auf main (= nach Merge) | Self-hosted Runner auf dem Server (planIT FIW)
+PR-Pipeline | .github/workflows/backend-ci.yml bzw. frontend-ci.yml | pull_request gegen main | GitHub-gehosteter Runner (ubuntu-latest)
+Deploy-Pipeline | .github/workflows/backend-deploy.yml bzw. frontend-deploy.yml | push auf main (= nach Merge) | Self-hosted Runner auf dem Server (planIT FIW)
 
 
 <p><strong>Begründung der Aufteilung, insbesondere des Self-hosted Runners nur für den Deploy-Schritt:</strong></p>
@@ -92,18 +93,23 @@ systemctl enable studyplanner-backend
 <pre><code>ghrunner ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart studyplanner-backend
 </code></pre>
 <p><strong>Frontend: <code>API_URL</code> für den Produktions-Build umstellen</strong></p>
-<p>Die Backend-Adresse steht laut Frontend-Glossar aktuell fest als <code>http://localhost:8080</code> in <code>src/app/services/api.config.ts</code>. Das funktioniert nur lokal (Frontend und Backend auf demselben Rechner); im Browser der Besucherinnen würde <code>localhost:8080</code> auf den jeweils eigenen Rechner zeigen, nicht auf den Server. Lösung: Nutzung von Angular-Umgebungsdateien, damit sich lokale Entwicklung und Produktions-Build automatisch unterscheiden. DIe untenstehenden zwei Code-Blöcke in zwei getrennte Dateien anlegen, die bei einem Standard-Angular-Projekt im Ordner src/environments/ liegen:</p>
-<pre><code class="language-ts">// environment.ts (lokale Entwicklung)
-export const environment = {
-  apiUrl: 'http://localhost:8080'
-};
+<p>Die Backend-Adresse steht aktuell fest als <code>http://localhost:8080</code> in <code>src/app/services/api.config.ts</code> und wird von dort in praktisch allen Services importiert (<code>module-api.ts</code>, <code>auth-service.ts</code>, <code>exam-attempt-api.ts</code> u. a.). Das funktioniert nur lokal (Frontend und Backend auf demselben Rechner); im Browser der Besucherinnen würde <code>localhost:8080</code> auf den jeweils eigenen Rechner zeigen, nicht auf den Server.</p>
+<p>Im Projekt existieren keine klassischen Angular-Umgebungsdateien (<code>environment.ts</code>/<code>environment.prod.ts</code>) – stattdessen wird derselbe Austausch-Mechanismus (<code>fileReplacements</code>) direkt auf die bestehende <code>api.config.ts</code> angewendet, um möglichst wenig am vorhandenen Code zu ändern:</p>
+<pre><code class="language-ts">// src/app/services/api.config.ts (lokale Entwicklung, bleibt unverändert)
+export const API_URL = 'http://localhost:8080';
 
-// environment.prod.ts (Produktions-Build)
-export const environment = {
-  apiUrl: '/api'
-};
+// src/app/services/api.config.prod.ts (neu, nur für den Produktions-Build)
+export const API_URL = '/api';
 </code></pre>
-<p><code>api.config.ts</code> liest dann <code>environment.apiUrl</code> statt eines festen Werts. Der relative Pfad <code>/api</code> sorgt dafür, dass die Anfrage im Produktions-Build automatisch an denselben Host geht, von dem die Seite geladen wurde (<code>planit-fiw.f4.htw-berlin.de</code>), wo Apache sie anschließend wie unten beschrieben an das Backend weiterleitet.</p>
+<p>In <code>angular.json</code> wird unter <code>projects.frontend.architect.build.configurations.production</code> ein <code>fileReplacements</code>-Eintrag ergänzt:</p>
+<pre><code class="language-json">"fileReplacements": [
+  {
+    "replace": "src/app/services/api.config.ts",
+    "with": "src/app/services/api.config.prod.ts"
+  }
+]
+</code></pre>
+<p>Beim Production-Build (<code>ng build --configuration production</code>) wird <code>api.config.ts</code> dadurch automatisch durch <code>api.config.prod.ts</code> ersetzt. Der relative Pfad <code>/api</code> sorgt dafür, dass die Anfrage automatisch an denselben Host geht, von dem die Seite geladen wurde (<code>planit-fiw.f4.htw-berlin.de</code>), wo Apache sie anschließend wie unten beschrieben an das Backend weiterleitet. Lokale Entwicklung (<code>ng serve</code>) bleibt davon unberührt und verwendet weiterhin <code>http://localhost:8080</code>.</p>
 <p><strong>Apache als Reverse-Proxy für <code>/api</code></strong> (sofern noch nicht eingerichtet – leitet Frontend-Anfragen an das lokal laufende Backend weiter):</p>
 <pre><code>a2enmod proxy proxy_http
 </code></pre>
@@ -116,8 +122,9 @@ ProxyPassReverse "/api" "http://127.0.0.1:8080/api"
 <hr>
 <h2>4. Offene Punkte</h2>
 <ul>
-<li><strong>Frontend-Repo:</strong> Es lag bislang nur <code>backend.zip</code> vor, kein Frontend-Repo. Die Frontend-Workflows sind daher ein <strong>Best-Effort-Entwurf</strong> auf Basis der Frontend-Architektur-Dokumentation (Angular, <code>ng test</code>/<code>ng build</code>) – der genaue Repo-Name, die Node-Version und der tatsächliche <code>dist/</code>-Ausgabeordner (sichtbar nach einem lokalen <code>ng build</code> im <code>dist/</code>-Ordner) sind noch nachzuliefern, damit die Workflow-Dateien entsprechend angepasst werden können.</li>
-<li>Backend lauscht nur auf <code>127.0.0.1</code>, Apache als Reverse-Proxy, Frontend-<code>API_URL</code> wird für Produktion auf <code>/api</code> umgestellt).</li>
+<li><del>Frontend-Workflows: Node-Version, Test-Runner, <code>dist/</code>-Ausgabeordner</del> → geklärt: Node.js 24, Testausführung über Vitest (<code>@angular/build:unit-test</code>, Befehl <code>ng test --watch=false</code>, kein Browser-Flag nötig), Build-Output liegt unter <code>dist/frontend/browser/</code> (nicht direkt unter <code>dist/frontend/</code>).</li>
+<li><del>Bestätigung zu "Backend im Server: localhost"</del> → bestätigt und wie oben umgesetzt (Backend lauscht nur auf <code>127.0.0.1</code>, Apache als Reverse-Proxy, Frontend-<code>API_URL</code> wird für Produktion auf <code>/api</code> umgestellt).</li>
+<li><strong>Noch umzusetzen:</strong> <code>api.config.prod.ts</code> und das <code>fileReplacements</code>-Mapping in <code>angular.json</code> existieren im Code noch nicht (siehe Abschnitt 3) – ohne diese Änderung funktioniert der erste echte Produktiv-Deploy des Frontends nicht, da weiterhin <code>http://localhost:8080</code> im Produktions-Build verwendet würde.</li>
 <li><strong>DigitalOcean-Zugangsdaten</strong> für die <code>.env</code>-Datei – diese sind selbst einzutragen und sollten nirgends als Klartext weitergegeben werden.</li>
 </ul></body></html><!--EndFragment-->
 </body>
