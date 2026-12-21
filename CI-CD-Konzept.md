@@ -50,11 +50,11 @@ chown -R ghrunner:ghrunner /opt/studienplaner /var/www/studienplaner
 <p><strong><code>.env</code>-Datei für die Backend-Zugangsdaten</strong> (wird nicht von der Pipeline verwaltet, sondern bleibt dauerhaft und manuell gepflegt auf dem Server):</p>
 <pre><code>nano /opt/studienplaner/backend/.env
 </code></pre>
-<p>Inhalt (Platzhalter durch die tatsächlichen DigitalOcean-Zugangsdaten ersetzen):</p>
-<pre><code>POSTGRESQL_URL=jdbc:postgresql://&lt;digitalocean-host&gt;:25060/studyplannerdb?sslmode=require
-POSTGRESQL_USERNAME=&lt;user&gt;
-POSTGRESQL_PASSWORD=&lt;passwort&gt;
-JWT_SECRET=&lt;mind. 32 Zeichen, zufällig generiert&gt;
+<p>Inhalt:</p>
+<pre><code>POSTGRESQL_URL=
+POSTGRESQL_USERNAME=
+POSTGRESQL_PASSWORD=
+JWT_SECRET=
 SERVER_ADDRESS=127.0.0.1
 </code></pre>
 <pre><code>chown ghrunner:ghrunner /opt/studienplaner/backend/.env
@@ -122,10 +122,7 @@ ProxyPassReverse "/api" "http://127.0.0.1:8080/api"
 <hr>
 <h2>4. Offene Punkte</h2>
 <ul>
-<li><del>Frontend-Workflows: Node-Version, Test-Runner, <code>dist/</code>-Ausgabeordner</del> → geklärt: Node.js 24, Testausführung über Vitest (<code>@angular/build:unit-test</code>, Befehl <code>ng test --watch=false</code>, kein Browser-Flag nötig), Build-Output liegt unter <code>dist/frontend/browser/</code> (nicht direkt unter <code>dist/frontend/</code>).</li>
-<li><del>Bestätigung zu "Backend im Server: localhost"</del> → bestätigt und wie oben umgesetzt (Backend lauscht nur auf <code>127.0.0.1</code>, Apache als Reverse-Proxy, Frontend-<code>API_URL</code> wird für Produktion auf <code>/api</code> umgestellt).</li>
 <li><strong>Noch umzusetzen:</strong> <code>api.config.prod.ts</code> und das <code>fileReplacements</code>-Mapping in <code>angular.json</code> existieren im Code noch nicht (siehe Abschnitt 3) – ohne diese Änderung funktioniert der erste echte Produktiv-Deploy des Frontends nicht, da weiterhin <code>http://localhost:8080</code> im Produktions-Build verwendet würde.</li>
-<li><strong>DigitalOcean-Zugangsdaten</strong> für die <code>.env</code>-Datei – diese sind selbst einzutragen und sollten nirgends als Klartext weitergegeben werden.</li>
 </ul></body></html><!--EndFragment-->
 </body>
 </html>
