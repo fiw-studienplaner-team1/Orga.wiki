@@ -27,10 +27,10 @@ nano /opt/studienplaner/backend/.env
  
 Inhalt (eure echten DigitalOcean-Werte eintragen):
 ```
-POSTGRESQL_URL=jdbc:postgresql://<digitalocean-host>:25060/studyplannerdb?sslmode=require
-POSTGRESQL_USERNAME=<user>
-POSTGRESQL_PASSWORD=<passwort>
-JWT_SECRET=<mind. 32 zufällige Zeichen>
+POSTGRESQL_URL=
+POSTGRESQL_USERNAME=
+POSTGRESQL_PASSWORD=
+JWT_SECRET=
 SERVER_ADDRESS=127.0.0.1
 ```
 *Hinweis zu `SERVER_ADDRESS=127.0.0.1`:* `127.0.0.1` ist keine individuelle, nachzuschlagende Adresse, sondern die feststehende Loopback-Adresse ("diese Maschine selbst") – identisch mit `localhost`, auf jedem Server der Welt gleich. Das sorgt dafür, dass das Backend nur für Programme auf demselben Server (wie Apache) erreichbar ist, nicht übers Netzwerk.
