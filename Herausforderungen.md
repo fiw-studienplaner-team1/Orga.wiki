@@ -9,6 +9,7 @@
 ## Produkt
 
 - kein SSO über HTW möglich 
+- US mit Lehrenden und Statistiken: wie aufteilen und entwickeln, die Vorgehensweise ist unklar
 
 
 
