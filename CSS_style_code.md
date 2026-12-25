@@ -1,3 +1,71 @@
+Diese Seite enthält das Stylesheet des planIT Design Systems (Stand: Dezember 2026). Es legt fest, wie Farben, Schrift, Abstände und Bausteine im Studienplaner aussehen. Siehe auch: [[Design_System]]
+
+## Einbinden
+
+```html
+<link rel="stylesheet" href="planit.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+```
+
+## So benutzt du es
+
+**Variablen** speichern Werte zentral. Ändert sich das Grün, passen wir nur eine Stelle an.
+
+```css
+/* richtig */
+color: var(--pi-green-text);
+
+/* falsch */
+color: #3F6600;
+```
+
+**Klassen** sind fertige Bausteine fürs HTML. `pi-btn` ist die Grundform, der Teil nach `--` die Variante.
+
+```html
+<button class="pi-btn pi-btn--primary">Speichern</button>
+<button class="pi-btn pi-btn--secondary">Abbrechen</button>
+<span class="pi-mod-code pi-mod--M05">M05</span>
+```
+
+## Regeln
+
+- Immer Variablen benutzen, nie Hex-Werte direkt in Komponenten.
+- Höchstens ein Primär-Button pro Bereich.
+- Status nie nur über Farbe zeigen, immer mit Icon und Text.
+- Vor dem Löschen immer eine Sicherheitsabfrage.
+- Icon-Buttons brauchen immer ein `aria-label`.
+- Pink sparsam einsetzen.
+
+## Welche Klasse wofür?
+
+| Ich brauche … | Klasse |
+|---|---|
+| Hauptaktion | `pi-btn pi-btn--primary` |
+| Nebenaktion | `pi-btn pi-btn--secondary` |
+| Löschen | `pi-btn pi-btn--danger` |
+| Karte | `pi-card` |
+| Liste oder Tabelle | `pi-list`, `pi-table` |
+| Formularfeld | `pi-field` mit `pi-input`, `pi-select` oder `pi-textarea` |
+| Status | `pi-chip` mit `pi-chip--success`, `--info`, `--neutral`, `--warning` oder `--error` |
+| Hinweis im Inhalt | `pi-alert` mit `pi-alert--success`, `--info`, `--warning` oder `--error` |
+| Pop-up | `pi-overlay` und `pi-dialog` |
+| Kurze Rückmeldung | `pi-toast` |
+| Modulfarbe | `pi-mod--M01` bis `pi-mod--M14` |
+| Untereinander / nebeneinander | `pi-stack` / `pi-row` |
+| Raster | `pi-grid-2`, `pi-grid-3`, `pi-grid-5` |
+
+## Der CSS-Code
+
+Der Code ist in 10 Abschnitte geteilt. Zum Aufklappen auf „Code anzeigen“ klicken. Alle Abschnitte der Reihe nach ergeben zusammen die vollständige Datei `planit.css`.
+
+### 1. Design Tokens (Variablen)
+
+Alle Farben, Schriftgrößen, Abstände, Radien und Schatten als benannte Variablen. Änderungen am Design passieren zuerst hier.
+
+<details>
+<summary>Code anzeigen</summary>
+
+```css
 /* ==========================================================================
    planIT Design System – Stylesheet
    Studienplaner für den FIW · HTW Berlin · Team 1
@@ -92,6 +160,18 @@
 }
 
 
+```
+
+</details>
+
+### 2. Basis
+
+Grundeinstellungen für die ganze Seite: Schrift, Überschriften, Links und der sichtbare Fokusrahmen für die Tastaturbedienung.
+
+<details>
+<summary>Code anzeigen</summary>
+
+```css
 /* --------------------------------------------------------------------------
    2. BASIS
    -------------------------------------------------------------------------- */
@@ -137,6 +217,18 @@ a:hover { color: var(--pi-pink-dark); }
 }
 
 
+```
+
+</details>
+
+### 3. Layout
+
+Seitenaufbau: Sidebar, Kopfzeile, Inhalt, Footer und Banner. Auf schmalen Bildschirmen (bis 700px) wird die Sidebar ausgeblendet, dafür gibt es die Bottom-Navigation.
+
+<details>
+<summary>Code anzeigen</summary>
+
+```css
 /* --------------------------------------------------------------------------
    3. LAYOUT
    <div class="pi-app">
@@ -280,6 +372,18 @@ a:hover { color: var(--pi-pink-dark); }
 }
 
 
+```
+
+</details>
+
+### 4. Buttons
+
+Primär für die Hauptaktion, Sekundär für Nebenaktionen, Danger zum Löschen. Dazu kleine Buttons und Icon-Buttons.
+
+<details>
+<summary>Code anzeigen</summary>
+
+```css
 /* --------------------------------------------------------------------------
    4. BUTTONS
    Primär = Hauptaktion (max. 1 pro Bereich), Sekundär = Nebenaktion,
@@ -354,6 +458,18 @@ a:hover { color: var(--pi-pink-dark); }
 }
 
 
+```
+
+</details>
+
+### 5. Karten, Listen, Tabellen
+
+Bausteine für Inhalte: Karten, Kennzahl-Kacheln, Listen, Tabellen, Modul-Kürzel und Fortschrittsbalken.
+
+<details>
+<summary>Code anzeigen</summary>
+
+```css
 /* --------------------------------------------------------------------------
    5. KARTEN, LISTEN, TABELLEN
    -------------------------------------------------------------------------- */
@@ -425,6 +541,18 @@ a:hover { color: var(--pi-pink-dark); }
 .pi-progress__bar { height: 100%; border-radius: inherit; background: var(--pi-green); }
 
 
+```
+
+</details>
+
+### 6. Formulare
+
+Eingabefelder, Dropdowns, Suchfeld und Fehlermeldungen.
+
+<details>
+<summary>Code anzeigen</summary>
+
+```css
 /* --------------------------------------------------------------------------
    6. FORMULARE
    <label class="pi-field">E-Mail
@@ -483,6 +611,18 @@ a:hover { color: var(--pi-pink-dark); }
 }
 
 
+```
+
+</details>
+
+### 7. Status-Chips und Meldungen
+
+Kleine Status-Labels (Chips) und größere Hinweise im Inhalt (Alerts).
+
+<details>
+<summary>Code anzeigen</summary>
+
+```css
 /* --------------------------------------------------------------------------
    7. STATUS-CHIPS & MELDUNGEN
    Regel: Farbe NIE allein – immer Icon + Text.
@@ -525,6 +665,18 @@ a:hover { color: var(--pi-pink-dark); }
 .pi-alert--success { background: var(--pi-success-bg); color: var(--pi-success-fg); }
 
 
+```
+
+</details>
+
+### 8. Dialog und Toast
+
+Pop-up für Sicherheitsabfragen und kurze Rückmeldung wie „Gespeichert.“
+
+<details>
+<summary>Code anzeigen</summary>
+
+```css
 /* --------------------------------------------------------------------------
    8. DIALOG (Sicherheitsabfrage, Pop-up) & TOAST
    <div class="pi-overlay">
@@ -588,6 +740,18 @@ a:hover { color: var(--pi-pink-dark); }
 }
 
 
+```
+
+</details>
+
+### 9. Modulfarben
+
+Eine feste Pastellfarbe pro Modul (M01 bis M14), dazu eine hellere Tönung für Flächen.
+
+<details>
+<summary>Code anzeigen</summary>
+
+```css
 /* --------------------------------------------------------------------------
    9. MODULFARBEN (Pastell, Text immer #1F1F1F)
    <span class="pi-mod-code pi-mod--M05">M05</span>
@@ -628,6 +792,18 @@ a:hover { color: var(--pi-pink-dark); }
 .pi-mod-tint--M13 { --pi-mod: var(--pi-mod-M13); } .pi-mod-tint--M14 { --pi-mod: var(--pi-mod-M14); }
 
 
+```
+
+</details>
+
+### 10. Hilfsklassen
+
+Kleine Helfer zum Anordnen: untereinander, nebeneinander oder im Raster.
+
+<details>
+<summary>Code anzeigen</summary>
+
+```css
 /* --------------------------------------------------------------------------
    10. HILFSKLASSEN
    -------------------------------------------------------------------------- */
@@ -646,3 +822,6 @@ a:hover { color: var(--pi-pink-dark); }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
+```
+
+</details>
